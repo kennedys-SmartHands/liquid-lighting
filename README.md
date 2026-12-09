@@ -2,7 +2,7 @@
 
 > **Development status.** Liquid Lighting is under active development and is provided for development and testing purposes only. It is not a certified or finished consumer product, and APIs, config formats and features may change without notice. Use it at your own risk, and don't rely on it for anything safety-critical (for example emergency or egress lighting). It is not affiliated with or endorsed by WLED, Govee or Home Assistant.
 
-Segmented, room-based lighting control for Android. Organise lights into rooms and segments, drive WLED, Govee, E1.31/sACN DMX and MQTT from one app, and plug straight into Home Assistant and other smart-home setups. Started as a personal project for our own home and grew into a general-purpose controller.
+Segmented, room-based lighting control for Android. Organize lights into rooms and segments, drive WLED, Govee, E1.31/sACN DMX and MQTT from one app, and plug straight into Home Assistant and other smart-home setups. Started as a personal project for our own home and grew into a general-purpose controller.
 
 One web app, two interchangeable hubs (ESP32 or Raspberry Pi), speaking WLED, Govee (LAN-first with cloud fallback), E1.31/sACN DMX, and MQTT.
 
