@@ -9,9 +9,9 @@ android {
     defaultConfig {
         applicationId = "com.liquidlighting.app"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 34
+        versionCode = 18
+        versionName = "2.8"
     }
     buildTypes {
         release {
