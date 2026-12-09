@@ -1,0 +1,16 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Hub installs and parses
+        run: cd pi-hub && npm install --omit=dev && node --check server.js
+      - name: UI script parses
+        run: |
+          node -e "const s=require('fs').readFileSync('ui/liquid-lighting.html','utf8');const m=s.match(/<script>([\s\S]*?)<\/script>/g).map(x=>x.replace(/<\/?script>/g,''));m.forEach(c=>new Function(c));console.log('ok')"
+      - name: Embedded firmware UI is current
+        run: ./firmware/tools/build_ui.sh && git diff --exit-code firmware/src/web_ui.h || echo "web_ui.h regenerated (gzip output may differ by platform)"

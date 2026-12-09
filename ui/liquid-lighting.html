@@ -1,0 +1,2636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src * data: blob:; media-src * data: blob:; connect-src *; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#f3efe8" id="themeColor">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#173c4a">
+<title>Liquid Lighting</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAGyUlEQVR42u3dPW4bSRCG4VbDiQMDDpg40wWUb0JA0A063MSp7uFbbCos4HBusCDAZLMNeAgnyje0ExuQbFkSZ6qq6+f9ooXXls3uZz7WDMnhxbv3l18bIUnSWQICaEIATQigCQE0ATQhgCYE0IQAmhBAE0ATAmjyinz6+z8WAdC5MIMa0IQA2vOoQUsDmhBAez4RpKUBTQigPbYzLQ1oQgDtuZ1paUATAmjP7UxLAzodZgJoDgQCaFACmnBAABqMBNCEAwPQeRGCGtCEANpzm9LSgCaktdbaBXfwPy83t3f71lq73l8dtf+uw/G0b621f/76eGTlAS0K+GEsMD8E/XMADuhNgGeBfg41wAG9GbI15teCBjagz0I8E/S5qKvjLgl6DeRZmNeCrgq7FOi1kGeD3oq6EuwSoLdCno1ZAnQV2KlBS0D2AloSdWbYKUFLQvaCWRp0VtgdzHGicWBlW680Da21MV7aWbOlM7V1B3MczNr/pgxt3cHM6JFpPcOOHNoL77GdrUaPyCNIBzMtnWmdO5jjtTPlkWTkMMK8a60tgfZwHI6ne8aPYKANZubd9/+MhLm11saDufq+OuoQoDUxP4DcgoJ+hFobtnfU7kErXmPePfHLETH/AlobtmfUHcwpslg+Ts8nim4bWmPRXtjgJTjq8dz/1Ghrj03dwZwC84uPQaOtPTa1u4ZWeOvnbiuGLC2t1daemrqDOQ3mVz8W6bb21NS9OOayyYq6F9+sJeHDXyof9C5maKmje8UGZQR91jwtPVfPnqc7mIlkW88ePXpRzBWyVEQdfoZeuQm0c9JymAaaN+n7bOno+9sjP1jamXk6zcgBZt3HHHX0MActdJ85TgKDNLV1S/dCi1x51Fhmok4LmhNBThBpaNqZedojaIGbjYM5MGqrlu5sHqgzxQT0pHYGs/D6RGhp9w3NJTr2wxXoSVc2aGen66TtoSdsAzA7Hz0084bG8Zk//3j75alf//zv/x+U1m1kWDfVT6xseXqp2s6/g2wA+2zQWz7lovXJlkyX7cpgPvf3Vnp2UwM9oZ3LYFZEbbZPWieHWRp6qYZZCXX4ls7+SiEpFnegq316W6JhZ7a0t/FQBTRvEyWznEQfOXgRhXV9FFcvrES5unE4nl56HKX0X++vdhZfXBQOdHTIP/++arBTztCG8/NiCfm1mM/9cxKv+Cm+HB5ujuaynVAra/8MEgy0x/lZEuJzP2tLwyq1c9j9i9rQSyTMWqgNMIe72sHIYTwiSKH20szewlWOCfPu4Xj67RWQH1CN3w8NaIsz1sqpBPfm9m4v9f5oFyOHlxMKy6sRGa98eNjHiDM0L3ez3pwUemxMrk8DmhBAE0AzbjB2AJoQQBMCaEIATQBNCKAJATQhgCYkAWjx+xjP/HR2gE+GD0CfGS/3dCDx91EUtNZNrEnuSLphhp741M+NaJihCUkJWuVExbIxg7TzADQnhpwQArrWLM3sHAi04ZWOERFcIMwm44a0FxraEB7NXGzk8DZHSwLMjNnTvkVv6BEBdUDMYb8mWQV0tlcMr/dXq1Cu/XNVouHEXUOvePoa3mAHhzyU90s13H2UeZiTQma+tBmAVpiPeNUwRrbsk9Z5Vqbr0LQ066cLmpamnS3bOVtD09Ksm2/QK1sA1Mrr5fnZUx30pBdZQO10nbQ9uB85mKXZD3egtx6VjB45Rg2LZ+vOpoE5U8xAT2ppUAutR4R2DtfQoI6JOWVDWx6loPb1+C33PdwMvbEtBpjztvMU0BJHK6jjYLZ+Vg57lUMA9SgAuUwzTwUtddQKLPpIjLnNxjzjnGlaQzv63OEAc579Df/CilCbZBhBRB5D9LcaXLx7f/l15j/g5vZuL/FzrvdXO8F/1lKxkSOPGm5AO0btHbboM0oGzG5AS6IuANslZC/nRSlvY3A4nu6FUY/JuIfWOmXbezcNLd3SSk1t2dxD+6CX/Hlerlq5Ah0UtQRy0yssWTG7BK2BehJsl6OY9M/0dh9Dl9ehNRap+ke5KmB229CaTV2trbUOZK93mHX9SqHWolVp62qY3Te0dlNnbWvNA9b7vb9DgNZGnQW29jNPhBvZhwFtgToqbIsRKsq3MoQCbYU6Am7L84BIXzESDrQ1ak+4Z5zMRvu+nJCgZ6G2Bj77akzEL38KC9oLbCnkni4lRv4Ws/CgvaGOnuhfydfZBJJpHVM0NG0N5FQNTVuzXmkbmraufeCnBg3ses9gJUADu84oVgp0RdjVzilKgq4Au+rJcWnQ2XBzhQfQKWADGdChgQMY0KGBAxjQIaEDF9CEPEpnCQigCQE0Ifr5BuXanNQCtQD4AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAGyUlEQVR42u3dPW4bSRCG4VbDiQMDDpg40wWUb0JA0A063MSp7uFbbCos4HBusCDAZLMNeAgnyje0ExuQbFkSZ6qq6+f9ooXXls3uZz7WDMnhxbv3l18bIUnSWQICaEIATQigCQE0ATQhgCYE0IQAmhBAE0ATAmjyinz6+z8WAdC5MIMa0IQA2vOoQUsDmhBAez4RpKUBTQigPbYzLQ1oQgDtuZ1paUATAmjP7UxLAzodZgJoDgQCaFACmnBAABqMBNCEAwPQeRGCGtCEANpzm9LSgCaktdbaBXfwPy83t3f71lq73l8dtf+uw/G0b621f/76eGTlAS0K+GEsMD8E/XMADuhNgGeBfg41wAG9GbI15teCBjagz0I8E/S5qKvjLgl6DeRZmNeCrgq7FOi1kGeD3oq6EuwSoLdCno1ZAnQV2KlBS0D2AloSdWbYKUFLQvaCWRp0VtgdzHGicWBlW680Da21MV7aWbOlM7V1B3MczNr/pgxt3cHM6JFpPcOOHNoL77GdrUaPyCNIBzMtnWmdO5jjtTPlkWTkMMK8a60tgfZwHI6ne8aPYKANZubd9/+MhLm11saDufq+OuoQoDUxP4DcgoJ+hFobtnfU7kErXmPePfHLETH/AlobtmfUHcwpslg+Ts8nim4bWmPRXtjgJTjq8dz/1Ghrj03dwZwC84uPQaOtPTa1u4ZWeOvnbiuGLC2t1daemrqDOQ3mVz8W6bb21NS9OOayyYq6F9+sJeHDXyof9C5maKmje8UGZQR91jwtPVfPnqc7mIlkW88ePXpRzBWyVEQdfoZeuQm0c9JymAaaN+n7bOno+9sjP1jamXk6zcgBZt3HHHX0MActdJ85TgKDNLV1S/dCi1x51Fhmok4LmhNBThBpaNqZedojaIGbjYM5MGqrlu5sHqgzxQT0pHYGs/D6RGhp9w3NJTr2wxXoSVc2aGen66TtoSdsAzA7Hz0084bG8Zk//3j75alf//zv/x+U1m1kWDfVT6xseXqp2s6/g2wA+2zQWz7lovXJlkyX7cpgPvf3Vnp2UwM9oZ3LYFZEbbZPWieHWRp6qYZZCXX4ls7+SiEpFnegq316W6JhZ7a0t/FQBTRvEyWznEQfOXgRhXV9FFcvrES5unE4nl56HKX0X++vdhZfXBQOdHTIP/++arBTztCG8/NiCfm1mM/9cxKv+Cm+HB5ujuaynVAra/8MEgy0x/lZEuJzP2tLwyq1c9j9i9rQSyTMWqgNMIe72sHIYTwiSKH20szewlWOCfPu4Xj67RWQH1CN3w8NaIsz1sqpBPfm9m4v9f5oFyOHlxMKy6sRGa98eNjHiDM0L3ez3pwUemxMrk8DmhBAE0AzbjB2AJoQQBMCaEIATQBNCKAJATQhgCYkAWjx+xjP/HR2gE+GD0CfGS/3dCDx91EUtNZNrEnuSLphhp741M+NaJihCUkJWuVExbIxg7TzADQnhpwQArrWLM3sHAi04ZWOERFcIMwm44a0FxraEB7NXGzk8DZHSwLMjNnTvkVv6BEBdUDMYb8mWQV0tlcMr/dXq1Cu/XNVouHEXUOvePoa3mAHhzyU90s13H2UeZiTQma+tBmAVpiPeNUwRrbsk9Z5Vqbr0LQ066cLmpamnS3bOVtD09Ksm2/QK1sA1Mrr5fnZUx30pBdZQO10nbQ9uB85mKXZD3egtx6VjB45Rg2LZ+vOpoE5U8xAT2ppUAutR4R2DtfQoI6JOWVDWx6loPb1+C33PdwMvbEtBpjztvMU0BJHK6jjYLZ+Vg57lUMA9SgAuUwzTwUtddQKLPpIjLnNxjzjnGlaQzv63OEAc579Df/CilCbZBhBRB5D9LcaXLx7f/l15j/g5vZuL/FzrvdXO8F/1lKxkSOPGm5AO0btHbboM0oGzG5AS6IuANslZC/nRSlvY3A4nu6FUY/JuIfWOmXbezcNLd3SSk1t2dxD+6CX/Hlerlq5Ah0UtQRy0yssWTG7BK2BehJsl6OY9M/0dh9Dl9ehNRap+ke5KmB229CaTV2trbUOZK93mHX9SqHWolVp62qY3Te0dlNnbWvNA9b7vb9DgNZGnQW29jNPhBvZhwFtgToqbIsRKsq3MoQCbYU6Am7L84BIXzESDrQ1ak+4Z5zMRvu+nJCgZ6G2Bj77akzEL38KC9oLbCnkni4lRv4Ws/CgvaGOnuhfydfZBJJpHVM0NG0N5FQNTVuzXmkbmraufeCnBg3ses9gJUADu84oVgp0RdjVzilKgq4Au+rJcWnQ2XBzhQfQKWADGdChgQMY0KGBAxjQIaEDF9CEPEpnCQigCQE0Ifr5BuXanNQCtQD4AAAAAElFTkSuQmCC">
+<style>
+/* ===== Liquid Lighting — "Low tide" palette: #C8D5C7 #86B1AC #3E767E #173C4A #0A1A24 ===== */
+:root{
+  --bg:#e6ede5;--surface:#f6f9f5;--surface-2:#c8d5c7;--line:#b0c3b1;
+  --ink:#0a1a24;--ink-dim:#3d5760;--accent:#173c4a;--accent-ink:#f6f9f5;
+  --ok:#2c7d5a;--danger:#b23a34;--radius:18px;--glow:#86b1ac;
+  --hl:rgba(255,255,255,.8);--sh1:rgba(10,26,36,.10);--sh2:rgba(10,26,36,.24);--scrim:rgba(10,26,36,.38);
+  --wave:rgba(62,118,126,.09);
+}
+:root[data-theme="dark"]{
+  --bg:#0a1a24;--surface:#10293a;--surface-2:#173c4a;--line:#2a5563;
+  --ink:#e6ede5;--ink-dim:#9db5b2;--accent:#86b1ac;--accent-ink:#0a1a24;
+  --ok:#5cc79a;--danger:#e8736c;
+  --hl:rgba(200,213,199,.07);--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.6);--scrim:rgba(0,0,0,.55);
+  --wave:rgba(134,177,172,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1a24;--surface:#10293a;--surface-2:#173c4a;--line:#2a5563;
+    --ink:#e6ede5;--ink-dim:#9db5b2;--accent:#86b1ac;--accent-ink:#0a1a24;
+    --ok:#5cc79a;--danger:#e8736c;
+    --hl:rgba(200,213,199,.07);--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.6);--scrim:rgba(0,0,0,.55);
+    --wave:rgba(134,177,172,.07);
+  }
+}
+/* wave-lines backdrop, 14px pitch */
+body{background-image:repeating-linear-gradient(180deg,transparent 0 13px,var(--wave) 13px 14px);background-attachment:fixed}
+:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;font-size:15.5px;line-height:1.35;overscroll-behavior:none;padding-bottom:env(safe-area-inset-bottom)}
+.mono{font-family:ui-monospace,Menlo,monospace}
+#app{max-width:680px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
+svg{display:block}
+header{display:flex;align-items:center;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top)) 16px 10px;position:sticky;top:0;z-index:20;background:linear-gradient(180deg,var(--bg) 80%,transparent)}
+.brand{display:flex;align-items:center;gap:10px;cursor:pointer}
+.mark{width:36px;height:36px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px -2px var(--sh2)}
+.brand .name{font-weight:700;font-size:17px;letter-spacing:-.01em;line-height:1.1}
+.brand .sub{font-size:12px;color:var(--ink-dim);margin-top:1px}
+#allOff,#micBtn{font-family:inherit;color:var(--ink);cursor:pointer;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 6px 14px -10px var(--sh2)}
+#allOff{padding:0 16px;height:42px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px}
+#micBtn{width:42px;height:42px;display:flex;align-items:center;justify-content:center;color:var(--ink-dim)}
+#micBtn.live{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#allOff:active,#micBtn:active{transform:translateY(1px);box-shadow:inset 0 2px 5px var(--sh2)}
+main{flex:1;padding:2px 16px 110px;animation:fade .18s ease-out}
+@keyframes fade{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){main,#sheet{animation:none!important}}
+.hero{padding:10px 2px 4px}
+.hero .big{font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.hero .big b{font-weight:800}
+.hero .whisper{font-size:13.5px;color:var(--ink-dim);margin-top:4px}
+.sect{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}
+.sect h2{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-dim)}
+.sect .mini{border:0;background:none;color:var(--ink);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}
+.scenes{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}
+.scenes::-webkit-scrollbar{display:none}
+.scene{flex:none;display:flex;align-items:center;gap:9px;color:var(--ink);border-radius:999px;padding:0 16px;height:44px;font-family:inherit;font-size:14.5px;font-weight:600;cursor:pointer;background:var(--surface);border:1px solid var(--line);box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 6px 14px -10px var(--sh2)}
+.scene:active{transform:translateY(1px);box-shadow:inset 0 2px 5px var(--sh2)}
+.scene .swirl{width:14px;height:14px;border-radius:50%;background:var(--sc,#888);box-shadow:0 0 8px var(--sc,#888)}
+.scene .x{color:var(--danger);font-weight:800;margin-left:2px}
+.scene .star{margin-left:2px}
+.scene.ghost{border-style:dashed;color:var(--ink-dim);font-weight:500;box-shadow:none;background:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.roomcard{position:relative;border-radius:var(--radius);padding:14px;cursor:pointer;overflow:hidden;min-height:126px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--surface) var(--img,none) center/cover;border:1px solid var(--line);box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 10px 22px -14px var(--sh2);transition:transform .08s}
+.roomcard:active{transform:scale(.985)}
+.roomcard .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.62) 85%);display:none}
+.roomcard.photo .shade{display:block}
+.roomcard.photo h3,.roomcard.photo .meta{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.roomcard>*{position:relative}
+.roomcard .icon{position:absolute;top:12px;left:14px;width:34px;height:34px;color:var(--c,var(--ink-dim))}
+.roomcard.off .icon{color:var(--ink-dim);opacity:.6}
+.roomcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--c,transparent);opacity:0}
+.roomcard.on::after{opacity:1}
+.roomcard.on{box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 12px 26px -14px var(--c,var(--sh2))}
+.roomcard h3{font-size:16px;font-weight:700;margin-bottom:2px;padding-right:56px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.roomcard .meta{font-size:12.5px;color:var(--ink-dim)}
+.roomcard .tog{position:absolute;top:12px;right:12px}
+.banner{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:150px;margin-top:10px;display:flex;align-items:flex-end;background:var(--surface) var(--img,none) center/cover;box-shadow:0 10px 22px -14px var(--sh2)}
+.banner .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.7))}
+.banner h1{position:relative;font-size:24px;font-weight:700;padding:14px 16px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:12px;overflow:hidden;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 8px 18px -12px var(--sh2)}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c,transparent);opacity:0}
+.card.on::before{opacity:1}
+.card.on{box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 12px 26px -14px var(--c,var(--sh2))}
+.card.off{opacity:.6}
+.card.off .tog{filter:grayscale(1)}
+.row1{display:flex;align-items:center;gap:12px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--line);flex:none}
+.dot.live{background:var(--ok)} .dot.err{background:var(--danger)}
+.title{flex:1;min-width:0;cursor:pointer}
+.title h3{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.title .meta{font-size:12px;color:var(--ink-dim);margin-top:1px}
+.chip{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:7px;padding:3px 7px;flex:none;background:var(--surface-2);color:var(--ink-dim)}
+.chip.wled{color:#2b5fb8;background:rgba(43,95,184,.12)}
+.chip.govee{color:#a1661a;background:rgba(161,102,26,.14)}
+.chip.dmx{color:#1e7f76;background:rgba(30,127,118,.14)}
+.tog{position:relative;width:58px;height:34px;flex:none;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);cursor:pointer;transition:background .18s;box-shadow:inset 0 2px 4px var(--sh1)}
+.tog::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:left .18s;box-shadow:0 1px 1px rgba(0,0,0,.25),0 3px 6px -2px rgba(0,0,0,.35),inset 0 -2px 3px rgba(0,0,0,.08)}
+.tog.on{background:var(--c,var(--ok));border-color:transparent}
+.tog.on::after{left:27px}
+.tog.big{width:70px;height:40px}
+.tog.big::after{width:32px;height:32px}
+.tog.big.on::after{left:33px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:16px;border-radius:9px;background:var(--track,linear-gradient(90deg,var(--surface-2),var(--ink-dim)));box-shadow:inset 0 2px 4px var(--sh1);border:1px solid var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-8px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.12);box-shadow:0 1px 1px rgba(0,0,0,.2),0 4px 8px -2px rgba(0,0,0,.35),inset 0 -3px 4px rgba(0,0,0,.08)}
+input[type=range]::-moz-range-track{height:16px;border-radius:9px;background:var(--track,linear-gradient(90deg,var(--surface-2),var(--ink-dim)))}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.12)}
+.bri{display:flex;align-items:center;gap:10px;margin-top:8px}
+.bri svg{flex:none;color:var(--ink-dim)}
+.bri .pct{width:42px;text-align:right;font-size:13px;font-weight:700;color:var(--ink-dim);font-variant-numeric:tabular-nums}
+.backrow{display:flex;align-items:center;gap:10px;padding:6px 0 2px}
+.backrow .back{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1)}
+.backrow .spacer{flex:1}
+.master{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:12px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 10px 22px -14px var(--sh2)}
+.master.on{box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 12px 26px -14px var(--c,var(--sh2))}
+.master::after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c,transparent)}
+.master .mrow1{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.master .mrow1 span{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:var(--ink-dim)}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-dim);margin:16px 0 6px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.sw{width:42px;height:42px;border-radius:14px;border:1px solid rgba(0,0,0,.12);cursor:pointer;box-shadow:inset 0 2px 3px rgba(255,255,255,.35),inset 0 -3px 4px rgba(0,0,0,.18),0 2px 5px -2px var(--sh2);position:relative}
+.sw:active{transform:scale(.94)}
+.sw.fav::after{content:"★";position:absolute;right:-4px;top:-6px;font-size:12px;color:var(--ink);background:var(--surface);border-radius:50%;width:16px;height:16px;line-height:16px;text-align:center;box-shadow:0 1px 3px var(--sh2)}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;min-height:46px;padding:0 18px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 6px 14px -10px var(--sh2);transition:transform .08s,box-shadow .08s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:active{transform:translateY(1px) scale(.985);box-shadow:inset 0 2px 5px var(--sh2)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 2px 4px var(--sh1),0 8px 18px -10px var(--sh2)}
+.btn.small{min-height:38px;padding:0 14px;font-size:13.5px;border-radius:11px}
+.btn.danger{color:var(--danger)}
+.btn:disabled{opacity:.5}
+a.btn{text-decoration:none}
+.empty{border:1.5px dashed var(--line);border-radius:var(--radius);padding:28px 18px;text-align:center;color:var(--ink-dim);font-size:14px;line-height:1.6}
+.empty .btn{margin-top:14px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center;gap:6px;padding:8px 12px calc(10px + env(safe-area-inset-bottom));background:var(--surface);backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 18px -12px var(--sh2)}
+nav button{flex:1;max-width:170px;border:0;background:transparent;color:var(--ink-dim);font-family:inherit;font-size:12px;font-weight:700;padding:8px 0 6px;border-radius:14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
+nav button.active{color:var(--ink);background:var(--surface-2);box-shadow:inset 0 1px 3px var(--sh1)}
+#sheetWrap{position:fixed;inset:0;z-index:40;display:none}
+#sheetWrap.open{display:block}
+#sheetBg{position:absolute;inset:0;background:var(--scrim)}
+#sheet{position:absolute;left:0;right:0;bottom:0;max-width:680px;margin:0 auto;background:var(--bg);border-radius:24px 24px 0 0;border:1px solid var(--line);border-bottom:0;padding:10px 20px calc(24px + env(safe-area-inset-bottom));max-height:88vh;overflow-y:auto;animation:up .22s ease-out;box-shadow:0 -12px 40px -16px var(--sh2)}
+@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+#sheet .handle{padding:6px 0 10px;touch-action:none;cursor:grab;margin:-6px -20px 4px;}
+#sheet .grip{width:44px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 0}
+#sheet.dragging{transition:none}
+.peekrow{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
+.peekrow canvas{flex:1;height:14px;border-radius:7px;border:1px solid var(--line);box-shadow:inset 0 1px 2px var(--sh1);background:var(--surface-2)}
+.peekrow .peekLbl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim)}
+.slots{display:flex;gap:10px;margin-top:6px}
+.slot{flex:1;height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.15);cursor:pointer;font-family:inherit;font-weight:800;font-size:13px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);box-shadow:inset 0 2px 3px rgba(255,255,255,.35),inset 0 -3px 4px rgba(0,0,0,.18),0 2px 5px -2px var(--sh2)}
+.slot.active{outline:3px solid var(--ink);outline-offset:2px}
+.pallist{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.palhead{font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-dim);margin:12px 2px 0}
+.pal{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 12px 12px;cursor:pointer;text-align:left;font-family:inherit;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 6px 14px -10px var(--sh2);display:flex;flex-direction:column;gap:8px;width:100%}
+.pal:active{box-shadow:inset 0 2px 5px var(--sh2)}
+.pal .top{display:flex;align-items:center;gap:8px}
+.pal .nm{flex:1;font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pal .dots{display:flex;gap:4px}
+.pal .dots i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,.25);display:block}
+.pal .chk{width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:none;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.pal.active{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 8px 18px -10px var(--sh2)}
+.pal.active .chk{display:flex}
+.pal .bar{height:20px;border-radius:10px;border:1px solid rgba(0,0,0,.12);box-shadow:inset 0 2px 3px rgba(255,255,255,.3),inset 0 -2px 3px rgba(0,0,0,.15)}
+.quick{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 14px 8px;margin:6px 0 4px;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 8px 18px -12px var(--sh2)}
+.qrow{display:flex;align-items:center;gap:10px}
+.qrow .ql{width:76px;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-dim)}
+.qrow input[type=range]{height:36px}
+.qrow .pct{width:42px;text-align:right;font-size:13px;font-weight:700;color:var(--ink-dim);font-variant-numeric:tabular-nums}
+.pslist{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.psrow{display:flex;gap:8px;align-items:stretch}
+.psmain{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:14px;min-height:52px;padding:0 14px;font-family:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left;display:flex;align-items:center;justify-content:space-between;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 6px 14px -10px var(--sh2)}
+.psmain small{font-weight:600;color:var(--ink-dim);font-size:12px}
+.psmain:active{box-shadow:inset 0 2px 5px var(--sh2)}
+.psrow.active .psmain{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.psrow.active .psmain small{color:var(--accent-ink);opacity:.75}
+.psmenu{width:52px;border:1px solid var(--line);background:var(--surface);border-radius:14px;font-size:22px;color:var(--ink-dim);cursor:pointer;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1)}
+.roompanel{grid-column:1/-1;animation:fade .18s ease-out}
+.roompanel .master{margin-top:0}
+.roomcard.expanded{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 10px 22px -14px var(--sh2)}
+.sect.collapsible{cursor:pointer;user-select:none}
+.sect .chev{font-size:14px;color:var(--ink-dim);transition:transform .15s}
+.sect.open .chev{transform:rotate(180deg)}
+#homeTabs{margin:18px 0 12px}
+.rowhead{display:flex;justify-content:flex-end;margin:-4px 2px 10px}
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:12px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 10px 22px -14px var(--sh2)}
+.gcard::after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c,transparent)}
+.gcard.on{box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1),0 12px 26px -14px var(--c,var(--sh2))}
+.gcard .members{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.gcard .members span{font-size:12px;font-weight:600;color:var(--ink-dim);background:var(--surface-2);border-radius:8px;padding:3px 8px}
+.gcard .fxrow{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+.gcard .fxrow::-webkit-scrollbar{display:none}
+.gcard .fxrow .btn{flex:none}
+.adv{text-align:center;font-size:13px;color:var(--ink-dim);margin-top:14px}
+.adv a{color:var(--ink-dim);font-weight:600}
+#sheet h2{font-size:21px;font-weight:700;letter-spacing:-.01em}
+#sheet .meta{font-size:12.5px;color:var(--ink-dim);margin-bottom:12px}
+#wheelBox{display:flex;justify-content:center;margin:6px 0 2px}
+#wheel{border-radius:50%;touch-action:none;box-shadow:0 0 0 6px var(--surface),0 6px 20px -6px var(--sh2),0 0 42px -12px var(--glow)}
+.fxlist{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.fx{border:1px solid var(--line);background:var(--surface);border-radius:12px;min-height:42px;padding:8px 12px;font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1)}
+.fx:active{box-shadow:inset 0 2px 5px var(--sh2)}
+.fx.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.search{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 14px;font-family:inherit;font-size:15px;margin-top:8px;box-shadow:inset 0 2px 4px var(--sh1)}
+.search:focus{outline:2px solid var(--ink);outline-offset:-1px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.shpane{display:none}.shpane.active{display:block}
+#shTabs{margin:12px 0 4px}
+.modal{position:fixed;inset:0;z-index:50;background:var(--scrim);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.mbox{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:20px;width:100%;max-width:430px;max-height:86vh;overflow-y:auto;box-shadow:0 20px 50px -20px var(--sh2)}
+.mbox h3{font-size:19px;font-weight:700;margin-bottom:14px;letter-spacing:-.01em}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:6px}
+.field input,.field select{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:13px 14px;font-family:inherit;font-size:15.5px;box-shadow:inset 0 2px 4px var(--sh1);min-height:48px}
+.field input:focus,.field select:focus{outline:2px solid var(--ink);outline-offset:-1px}
+.mrow{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.mrow .btn{flex:1 1 auto;min-width:max-content}
+.seg{display:flex;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px;background:var(--surface-2);box-shadow:inset 0 2px 4px var(--sh1);padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;color:var(--ink-dim);padding:11px 6px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:11px}
+.seg button.active{background:var(--surface);color:var(--ink);box-shadow:inset 0 1px 0 var(--hl),0 1px 3px var(--sh2)}
+.note{font-size:13px;color:var(--ink-dim);line-height:1.55;margin-top:8px}
+.note code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--ink);background:var(--surface-2);padding:1px 5px;border-radius:5px;word-break:break-all}
+pre.worker{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;line-height:1.5;overflow-x:auto;margin-top:8px;color:var(--ink-dim)}
+.checkline{display:flex;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:15px;min-height:48px}
+.checkline input[type=checkbox],.checkline input[type=radio]{width:22px;height:22px;accent-color:var(--ink)}
+.iconpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:6px}
+.iconpick button{aspect-ratio:1;border:1px solid var(--line);background:var(--surface);border-radius:12px;color:var(--ink-dim);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:inset 0 1px 0 var(--hl),0 1px 2px var(--sh1)}
+.iconpick button.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.iconpick svg{width:24px;height:24px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:60;background:var(--accent);color:var(--accent-ink);padding:12px 18px;border-radius:14px;font-size:14px;font-weight:600;display:none;max-width:90vw;box-shadow:0 10px 24px -10px var(--sh2)}
+#toast.err{background:var(--danger);color:#fff}
+#snack{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:61;background:var(--accent);color:var(--accent-ink);padding:8px 8px 8px 18px;border-radius:16px;font-size:14px;font-weight:600;display:none;align-items:center;gap:14px;max-width:92vw;box-shadow:0 10px 24px -10px var(--sh2)}
+#snack button{border:0;background:var(--accent-ink);color:var(--accent);font-family:inherit;font-weight:800;font-size:14px;border-radius:11px;padding:9px 14px;cursor:pointer}
+.demoTag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#a1661a;background:rgba(161,102,26,.14);border-radius:7px;padding:3px 8px;margin-left:8px;vertical-align:middle}
+#onb{position:fixed;inset:0;z-index:70;background:var(--bg);display:none;flex-direction:column;justify-content:center;padding:28px 24px calc(28px + env(safe-area-inset-bottom))}
+#onb.open{display:flex}
+#onb .mark{width:64px;height:64px;border-radius:20px;margin-bottom:18px}
+#onb h1{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+#onb p{color:var(--ink-dim);font-size:16px;line-height:1.5;margin-bottom:22px;max-width:36ch}
+#onb .steps{display:flex;gap:6px;margin-bottom:22px}
+#onb .steps i{width:26px;height:5px;border-radius:3px;background:var(--line)}
+#onb .steps i.on{background:var(--ink)}
+#onb .btn{width:100%;min-height:52px;font-size:16px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand" id="profileBtn" title="Switch profile">
+      <div class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c-.4 0-.7.2-.9.5C9 6 5.5 10.6 5.5 14a6.5 6.5 0 0 0 13 0c0-3.4-3.5-8-5.6-11a1.1 1.1 0 0 0-.9-.5z"/></svg></div>
+      <div><div class="name">Liquid Lighting</div><div class="sub" id="subLoc">Home</div></div>
+    </div>
+    <span style="display:flex;gap:8px;align-items:center">
+      <button id="micBtn" title="Sound reactive"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8"/></svg></button>
+      <button id="allOff"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v9"/><path d="M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>All off</button>
+    </span>
+  </header>
+  <main id="main"></main>
+  <nav>
+    <button data-tab="home" class="active"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</button>
+    <button data-tab="lights"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Devices</button>
+    <button data-tab="setup"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h9M18 6h2M4 12h2M11 12h9M4 18h11M20 18h0"/><circle cx="15" cy="6" r="2.2"/><circle cx="8" cy="12" r="2.2"/><circle cx="17" cy="18" r="2.2"/></svg>Setup</button>
+  </nav>
+</div>
+
+<div id="sheetWrap"><div id="sheetBg"></div><div id="sheet"></div></div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div id="toast"></div>
+<div id="snack"><span>Applied</span><button id="undoBtn">Undo</button></div>
+<div id="onb"></div>
+
+<script>
+"use strict";
+/* ---------------- icons ---------------- */
+const ICONS={
+  sofa:'<path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v6H2z"/><path d="M4 18v2M20 18v2"/>',
+  bed:'<path d="M3 18v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8"/><path d="M3 14h18"/><path d="M6 10V7a1 1 0 0 1 1-1h4v4M13 6h4a1 1 0 0 1 1 1v3"/><path d="M3 18v2M21 18v2"/>',
+  desk:'<path d="M3 9h18M5 9v11M19 9v11"/><path d="M9 9v4h6V9"/><path d="M8 4h8v5H8z"/>',
+  stairs:'<path d="M3 20h5v-4h4v-4h4V8h5"/><path d="M3 20V4"/>',
+  kitchen:'<path d="M6 3v7M9 3v7M6 10h3M7.5 10v11"/><path d="M16 3c-2 0-3 3-3 6s1 4 2 4v8"/>',
+  patio:'<circle cx="12" cy="8" r="3.5"/><path d="M12 12v9M8 21h8"/><path d="M12 2v1M5 8H4M20 8h-1M6.5 3.5l.7.7M17.5 3.5l-.7.7"/>',
+  game:'<path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/><path d="M7 7h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4l-2-2H9l-2 2a4 4 0 0 1-4-4v-3a4 4 0 0 1 4-4z"/>',
+  bath:'<path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M7 19l-1 2M17 19l1 2"/>',
+  hall:'<path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16"/><path d="M2 21h20"/><path d="M15 12h.01"/>',
+  house:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/>'
+};
+const ICON=(k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%">${ICONS[k]||ICONS.bulb}</svg>`;
+function guessIcon(name){
+  const n=String(name||"").toLowerCase();
+  if(/bed|master|guest/.test(n)) return "bed";
+  if(/living|family|lounge|den|tv/.test(n)) return "sofa";
+  if(/office|desk|study/.test(n)) return "desk";
+  if(/stair|hall|entry|foyer/.test(n)) return "stairs";
+  if(/kitchen|dining|bar/.test(n)) return "kitchen";
+  if(/lanai|patio|porch|deck|pool|yard|garden|outdoor|garage/.test(n)) return "patio";
+  if(/game|theater|media|play/.test(n)) return "game";
+  if(/bath|shower/.test(n)) return "bath";
+  if(/exterior|eave|roof|front|house/.test(n)) return "house";
+  return "bulb";
+}
+/* ---------------- device prefs: theme, haptics ---------------- */
+const PREF={
+  get(k,d){try{return localStorage.getItem("ll-"+k)??d;}catch(e){return d;}},
+  set(k,v){try{localStorage.setItem("ll-"+k,v);}catch(e){}}
+};
+function applyTheme(){
+  const t=PREF.get("theme","system");
+  if(t==="system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme",t);
+  const dark = t==="dark" || (t==="system" && matchMedia("(prefers-color-scheme: dark)").matches);
+  const m=document.getElementById("themeColor"); if(m) m.setAttribute("content",dark?"#151311":"#f3efe8");
+}
+applyTheme();
+document.addEventListener("pointerdown",e=>{
+  if(PREF.get("haptics","on")==="off") return;
+  if(e.target.closest(".btn,.tog,.sw,.scene,.fx,nav button,#allOff,#micBtn,.roomcard,.seg button,.back,.mini"))
+    try{ navigator.vibrate && navigator.vibrate(9); }catch(x){}
+},{passive:true});
+/* ---------------- state: profiles ---------------- */
+const KEY="liquid-lighting-v2";
+const newProfile=()=>({devices:[],rooms:[],scenes:[],guides:[],schedules:[],groups:[],favColors:[],use:{},lat:"",lng:"",hubUrl:"",hubToken:"",goveeKey:"",goveeProxy:"",scanBase:"",demo:false});
+let DB={active:"Home",profiles:{}};
+let HUB = null;          // {hub,version,ip,base} — same-origin hub or S.hubUrl
+const hubBase=()=>(HUB&&HUB.base)||"";
+/* Attach the optional hub token to every request that targets the hub. */
+(()=>{const f=window.fetch.bind(window);window.fetch=(u,o={})=>{try{const b=hubBase();if(b&&S&&S.hubToken&&String(u).startsWith(b+"/api/")){o=Object.assign({},o,{headers:Object.assign({},o.headers,{Authorization:"Bearer "+S.hubToken})});}else if(!b&&S&&S.hubToken&&String(u).startsWith("/api/")){o=Object.assign({},o,{headers:Object.assign({},o.headers,{Authorization:"Bearer "+S.hubToken})});}}catch(e){}return f(u,o);};})();
+let HUB_PROFILE = null;  // profile that syncs with the hub this session
+let S;                   // the active profile (same shape the rest of the app expects)
+
+
+/* Strip markup-capable characters from imported / hub-synced config so it can never inject HTML. */
+function sanitizeCfg(v,key){
+  if(Array.isArray(v)) return v.map(x=>sanitizeCfg(x,key));
+  if(v&&typeof v==="object"){const o={};for(const k of Object.keys(v)){if(k==="__proto__"||k==="constructor"||k==="prototype")continue;o[k]=sanitizeCfg(v[k],k);}return o;}
+  if(typeof v!=="string") return v;
+  if(key==="id") return v.replace(/[^\w.:-]/g,"").slice(0,64);
+  if(key==="img") return /^(data:image\/(png|jpe?g|webp|gif);base64,[A-Za-z0-9+\/=]+|https?:\/\/[^\s"'<>`]+)$/.test(v)?v:"";
+  return v.replace(/[<>"`]/g,"");
+}
+const store = {
+  load(){
+    try{
+      const v2=JSON.parse(localStorage.getItem(KEY));
+      if(v2 && v2.profiles && v2.active){DB=sanitizeCfg(v2);}
+      else{
+        let old=null;
+        try{old=JSON.parse(localStorage.getItem("liquid-lighting"))||JSON.parse(localStorage.getItem("plumbago"));}catch(e){}
+        DB={active:"Home",profiles:{"Home":Object.assign(newProfile(),old||{})}};
+      }
+    }catch(e){DB={active:"Home",profiles:{"Home":newProfile()}};}
+    if(!DB.profiles[DB.active]) DB.active=Object.keys(DB.profiles)[0]||"Home";
+    activate(DB.active);
+  },
+  save(){
+    try{localStorage.setItem(KEY,JSON.stringify(DB));}catch(e){}
+    throttle("natsync",syncNative,500);
+    if(HUB && HUB_PROFILE===DB.active && !S.demo)
+      throttle("hubsync",()=>{const c=JSON.parse(JSON.stringify(S));delete c.goveeKey;delete c.hubToken;(c.rooms||[]).forEach(r=>{if(r.img&&r.img.startsWith("data:"))r.img="";});fetch(hubBase()+"/api/appconfig",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(c)}).catch(()=>{});},800);
+  },
+  stash(){ try{localStorage.setItem(KEY+"-backup",JSON.stringify(S));}catch(e){} },
+  unstash(){ try{const b=localStorage.getItem(KEY+"-backup");return b?JSON.parse(b):null;}catch(e){return null;} }
+};
+function syncNative(){
+  if(typeof LLNative==="undefined" || !LLNative.syncState) return;
+  try{
+    const hosts=[...new Set(S.devices.filter(d=>d.kind==="wled"&&!d.demo).map(d=>d.host))];
+    const favs=S.scenes.filter(s=>s.fav).map(s=>s.name);
+    const names=favs.length?favs:S.scenes.map(s=>s.name);
+    LLNative.syncState(JSON.stringify({hub:hubBase(),wled:hosts,scenes:names.slice(0,3)}));
+  }catch(e){}
+}
+window.__nativeAction=(json)=>{ try{ const a=typeof json==="string"?JSON.parse(json):json; runAction(a); toast(a.scene?`Scene: ${a.scene}`:"All lights off"); }catch(e){} };
+function activate(name){
+  DB.active=name;
+  if(!DB.profiles[name]) DB.profiles[name]=newProfile();
+  S=DB.profiles[name];
+}
+store.load();
+let view = {name:"home"};
+let HT = "rooms";           // Home tab: rooms | lights | sync
+let expandedRoom = null;    // room unfolded inline on Home
+function bump(d){ if(!d) return; S.use=S.use||{}; S.use[d.id]=(S.use[d.id]||0)+1; throttle("usesave",()=>store.save(),4000); }
+let sheetDev = null;
+let sceneEdit = false;
+const live = {};
+const t = {};
+
+const $ = s=>document.querySelector(s);
+const uid = ()=>Math.random().toString(36).slice(2,9);
+const rgbCss = c=>`rgb(${c[0]},${c[1]},${c[2]})`;
+const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg,err){const el=$("#toast");el.textContent=msg;el.className=err?"err":"";el.style.display="block";clearTimeout(t._toast);t._toast=setTimeout(()=>el.style.display="none",3200);}
+function throttle(key,fn,ms){clearTimeout(t[key]);t[key]=setTimeout(fn,ms||250);}
+
+/* ---------------- demo home ---------------- */
+const PX = id=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=800`;
+const DEMO_FX = ["Solid","Blink","Breathe","Wipe","Rainbow","Scan","Theater","Twinkle","Sparkle","Chase","Colorloop","Aurora","Pacifica","Fireworks","Meteor","Ripple","Plasma","Lake","Candle","Fire 2012","Sunrise","Flow","Dancing Shadows","Colorwaves","Noise"];
+const DEMO_PAL = ["Default","Random Cycle","Rainbow","Party","Ocean","Forest","Sunset","Lava","Icefire","Aurora","Pastel","Beach","Tiamat","Orangery","C9"];
+function demoConfig(){
+  const D=(id,kind,name,extra)=>Object.assign({id,kind,name,demo:true},extra);
+  const devices=[
+    D("lv1","wled","TV Backlight",{host:"192.168.4.21"}),
+    D("lv2","wled","Shelf Strip",{host:"192.168.4.22"}),
+    D("lv3","govee","Corner Lamp",{sku:"H6072",mac:"A4:C1:38:5D:21:0B"}),
+    D("ln1","wled","Lanai Perimeter",{host:"192.168.4.30"}),
+    D("ln2","govee","Café Strings",{sku:"H7021",mac:"A4:C1:38:77:42:9C"}),
+    D("ln3","dmx","Pool Deck Wash",{universe:1,start:1,count:6}),
+    D("of1","wled","Desk Strip",{host:"192.168.4.40"}),
+    D("of2","govee","Monitor Glow",{sku:"H6047",mac:"A4:C1:38:12:F0:3E"}),
+    D("bd1","govee","Headboard Glow",{sku:"H6159",mac:"A4:C1:38:9A:55:D1"}),
+    D("bd2","wled","Cove Strip",{host:"192.168.4.50"}),
+    D("gm1","wled","Ceiling Grid",{host:"192.168.4.60"}),
+    D("gm2","govee","Hex Wall Panels",{sku:"H6061",mac:"A4:C1:38:E3:08:77"}),
+    D("kt1","wled","Under-Cabinet",{host:"192.168.4.70"}),
+    D("kt2","wled","Toe-Kick Strip",{host:"192.168.4.71"}),
+    D("hw1","wled","Stair Treads",{host:"192.168.4.80"}),
+    D("hw2","wled","Hallway Baseboard",{host:"192.168.4.81"}),
+    D("hw3","wled","Stairs · Lower flight",{host:"192.168.4.80",seg:0}),
+    D("hw4","wled","Stairs · Upper flight",{host:"192.168.4.80",seg:1})
+  ];
+  const rooms=[
+    {id:"r-lv",name:"Living Room",members:["lv1","lv2","lv3"],img:PX(16217490)},
+    {id:"r-ln",name:"Lanai",members:["ln1","ln2","ln3"],img:PX(19465364)},
+    {id:"r-of",name:"Office",members:["of1","of2"],img:PX(19836698)},
+    {id:"r-bd",name:"Bedroom",members:["bd1","bd2"],img:PX(8357320)},
+    {id:"r-gm",name:"Game Room",members:["gm1","gm2"],img:PX(13071304)},
+    {id:"r-kt",name:"Kitchen",members:["kt1","kt2"],img:PX(7005452)},
+    {id:"r-hw",name:"Hallway & Stairs",members:["hw1","hw2","hw3","hw4"]}
+  ];
+  const guides=[
+    {id:"g1",name:"Stairway night guide",room:"r-hw",start:"21:00",end:"06:30",bri:45,rgb:[255,170,90],hold:15,armed:true}
+  ];
+  const st=(on,bri,rgb,fx)=>({on,bri,rgb,fx});
+  const scenes=[
+    {id:"sc1",name:"Movie Night",color:"#7c5cff",states:{
+      lv1:st(true,60,[124,92,255],2),lv2:st(true,40,[80,60,200],0),lv3:st(true,35,[124,92,255]),
+      kt1:st(false,0,[255,214,160]),kt2:st(true,25,[255,180,120],0),
+      gm1:st(false,0,[143,180,239]),gm2:st(false,0,[143,180,239]),
+      of1:st(false,0,[143,180,239]),of2:st(false,0,[143,180,239]),
+      ln1:st(false,0,[143,180,239]),ln2:st(false,0,[143,180,239]),
+      bd1:st(false,0,[143,180,239]),bd2:st(false,0,[143,180,239])}},
+    {id:"sc2",name:"Florida Sunset",color:"#ff8c3b",states:{
+      lv1:st(true,180,[255,140,59],0),lv2:st(true,160,[255,77,94],0),lv3:st(true,150,[255,160,90]),
+      ln1:st(true,200,[255,120,60],21),ln2:st(true,180,[255,190,120]),ln3:st(true,220,[255,90,60]),
+      kt1:st(true,140,[255,170,100],0),kt2:st(true,120,[255,150,80],0),
+      bd1:st(true,90,[255,140,90]),bd2:st(true,80,[255,120,70],0),
+      gm1:st(false,0,[143,180,239]),gm2:st(false,0,[143,180,239]),
+      of1:st(false,0,[143,180,239]),of2:st(false,0,[143,180,239])}},
+    {id:"sc3",name:"Focus",color:"#cfe4ff",states:{
+      of1:st(true,255,[240,246,255],0),of2:st(true,220,[220,235,255]),
+      kt1:st(true,200,[255,244,229],0),kt2:st(false,0,[255,244,229]),
+      lv1:st(false,0,[143,180,239]),lv2:st(false,0,[143,180,239]),lv3:st(false,0,[143,180,239]),
+      ln1:st(false,0,[143,180,239]),ln2:st(false,0,[143,180,239]),
+      bd1:st(false,0,[143,180,239]),bd2:st(false,0,[143,180,239]),
+      gm1:st(false,0,[143,180,239]),gm2:st(false,0,[143,180,239])}},
+    {id:"sc4",name:"Party",color:"#57e6a8",states:{
+      lv1:st(true,255,[87,230,168],4),lv2:st(true,255,[193,92,255],13),lv3:st(true,255,[59,125,255]),
+      gm1:st(true,255,[255,60,120],16),gm2:st(true,255,[87,230,168]),
+      kt1:st(true,220,[193,92,255],10),kt2:st(true,220,[59,125,255],10),
+      ln1:st(true,255,[255,77,94],9),ln2:st(true,200,[255,214,160]),ln3:st(true,255,[59,125,255]),
+      of1:st(false,0,[143,180,239]),of2:st(false,0,[143,180,239]),
+      bd1:st(false,0,[143,180,239]),bd2:st(false,0,[143,180,239])}},
+    {id:"sc5",name:"Goodnight",color:"#ffd9a0",states:{
+      bd1:st(true,25,[255,180,110]),bd2:st(true,18,[255,160,90],18),
+      lv1:st(false,0,[143,180,239]),lv2:st(false,0,[143,180,239]),lv3:st(false,0,[143,180,239]),
+      ln1:st(false,0,[143,180,239]),ln2:st(false,0,[143,180,239]),
+      of1:st(false,0,[143,180,239]),of2:st(false,0,[143,180,239]),
+      gm1:st(false,0,[143,180,239]),gm2:st(false,0,[143,180,239]),
+      kt1:st(false,0,[143,180,239]),kt2:st(false,0,[143,180,239])}}
+  ];
+  const groups=[{id:"grp1",name:"Living room strips",members:["lv1","lv2"],inStep:true}];
+  return {devices,rooms,scenes,guides,groups,goveeKey:"",goveeProxy:"",scanBase:"",demo:true};
+}
+function seedDemoLive(){
+  const seed={
+    lv1:{on:true,bri:170,rgb:[124,92,255],fx:2},lv2:{on:true,bri:120,rgb:[80,120,255],fx:0},lv3:{on:false,bri:120,rgb:[255,170,110]},
+    ln1:{on:true,bri:210,rgb:[255,140,60],fx:21},ln2:{on:true,bri:180,rgb:[255,200,130]},ln3:{on:true,bri:200,rgb:[60,160,255]},
+    of1:{on:true,bri:255,rgb:[235,244,255],fx:0},of2:{on:false,bri:200,rgb:[220,235,255]},
+    bd1:{on:false,bri:60,rgb:[255,170,110]},bd2:{on:false,bri:50,rgb:[255,150,90],fx:18},
+    gm1:{on:true,bri:230,rgb:[87,230,168],fx:16},gm2:{on:true,bri:240,rgb:[193,92,255]},
+    kt1:{on:true,bri:190,rgb:[255,235,205],fx:0},kt2:{on:false,bri:140,rgb:[255,220,180],fx:0},
+    hw1:{on:false,bri:45,rgb:[255,170,90],fx:0},hw2:{on:false,bri:40,rgb:[255,170,90],fx:0},
+    hw3:{on:false,bri:45,rgb:[255,180,100],fx:0},hw4:{on:false,bri:45,rgb:[255,150,80],fx:0}
+  };
+  S.devices.forEach(d=>{
+    const s=seed[d.id]||{on:false,bri:128,rgb:[143,180,239]};
+    live[d.id]={on:s.on,bri:s.bri,rgb:s.rgb.slice(),fx:s.fx||0,sx:140,ix:160,pal:0,status:"live",
+      effects:d.kind==="wled"?DEMO_FX.slice():[],palettes:d.kind==="wled"?DEMO_PAL.slice():[]};
+  });
+}
+function loadDemo(){
+  if(S.devices.length && !S.demo && !confirm("Load the demo home? Your current setup will be backed up and restored when you exit the demo.")) return;
+  if(!S.demo) store.stash();
+  S=demoConfig(); DB.profiles[DB.active]=S; store.save(); seedDemoLive();
+  view={name:"home"}; render();
+  toast("Demo home loaded — nothing here touches real hardware");
+}
+function exitDemo(){
+  const prev=store.unstash();
+  S=Object.assign(newProfile(),prev||{},{demo:false});
+  DB.profiles[DB.active]=S; store.save(); view={name:"home"}; render();
+  toast("Demo cleared");
+}
+
+/* ---------------- WLED ---------------- */
+function wledBase(d){return `http://${d.host.replace(/^https?:\/\//,"").replace(/\/$/,"")}`;}
+function ingestWled(d,j){ // j = full /json payload or a WS frame with {state:…}
+  const stt=j.state||j;
+  if(!stt || stt.on===undefined) return;
+  const segs=stt.seg||[];
+  const sg = d.seg!==undefined ? (segs.find(x=>x&&x.id===d.seg)||{}) : (segs[0]||{});
+  const l = live[d.id] = Object.assign(live[d.id]||{},{
+    status:"live",
+    on: d.seg!==undefined ? !!(stt.on && sg.on!==false) : !!stt.on,
+    bri: d.seg!==undefined ? (sg.bri!==undefined?sg.bri:stt.bri) : stt.bri,
+    rgb:(sg.col&&sg.col[0])?sg.col[0].slice(0,3):(live[d.id]?live[d.id].rgb:[143,180,239]),
+    cols:(sg.col&&sg.col.length)?[0,1,2].map(i=>(sg.col[i]||[0,0,0]).slice(0,3)):(live[d.id]&&live[d.id].cols)||[[143,180,239],[0,0,0],[0,0,0]],
+    fx:sg.fx||0, sx:sg.sx!==undefined?sg.sx:128, ix:sg.ix!==undefined?sg.ix:128,
+    pal:sg.pal||0, ps:stt.ps
+  });
+  if(j.effects) l.effects=j.effects;
+  if(j.palettes) l.palettes=j.palettes;
+}
+async function wledPull(d){
+  if(d.demo){L(d).status="live";return;}
+  const r = await fetch(wledBase(d)+"/json",{signal:AbortSignal.timeout(4000)});
+  ingestWled(d, await r.json());
+}
+function wledPush(d,body){
+  if(d.demo){L(d).status="live";return Promise.resolve();}
+  return fetch(wledBase(d)+"/json/state",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(4000)})
+    .then(()=>{L(d).status="live";})
+    .catch(()=>{L(d).status="err";toast(`${d.name}: unreachable`,1);});
+}
+
+/* ---------------- Govee cloud v2 ---------------- */
+function goveeUrl(p){const base=S.goveeProxy?S.goveeProxy.replace(/\/$/,""):"https://openapi.api.govee.com";return base+p;}
+async function goveeFetchDevices(){
+  if(HUB){
+    const r = await fetch(hubBase()+"/api/govee/devices",{signal:AbortSignal.timeout(10000)});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    return ((await r.json()).data)||[];
+  }
+  const r = await fetch(goveeUrl("/router/api/v1/user/devices"),{headers:{"Govee-API-Key":S.goveeKey},signal:AbortSignal.timeout(8000)});
+  if(!r.ok) throw new Error("HTTP "+r.status);
+  return ((await r.json()).data)||[];
+}
+let goveeQueue = Promise.resolve();
+function goveeControl(d,type,instance,value){
+  if(d.demo){L(d).status="live";return Promise.resolve();}
+  if(HUB){ // hub relays over Govee LAN when possible, cloud otherwise
+    let body;
+    if(instance==="powerSwitch") body={cmd:"power",value:value};
+    else if(instance==="brightness") body={cmd:"brightness",value:value};
+    else if(instance==="colorRgb") body={cmd:"color",value:{r:(value>>16)&255,g:(value>>8)&255,b:value&255}};
+    else body={cmd:"ct",value:value};
+    body.device=d.mac; body.sku=d.sku;
+    return fetch(hubBase()+"/api/govee",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(8000)})
+      .then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);L(d).status="live";})
+      .catch(e=>{L(d).status="err";toast(`${d.name}: ${e.message}`,1);});
+  }
+  goveeQueue = goveeQueue.then(()=>new Promise(res=>setTimeout(res,180))).then(()=>
+    fetch(goveeUrl("/router/api/v1/device/control"),{
+      method:"POST",headers:{"Content-Type":"application/json","Govee-API-Key":S.goveeKey},
+      body:JSON.stringify({requestId:uid(),payload:{sku:d.sku,device:d.mac,capability:{type,instance,value}}}),
+      signal:AbortSignal.timeout(8000)
+    }).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);L(d).status="live";})
+      .catch(e=>{L(d).status="err";toast(`${d.name}: ${/Failed to fetch/.test(e.message)?"blocked by CORS — set a proxy in Setup":e.message}`,1);})
+  );
+  return goveeQueue;
+}
+
+/* ---------------- DMX (E1.31/sACN via hub) ---------------- */
+function dmxSend(d){
+  if(d.demo){L(d).status="live";return;}
+  if(!HUB){L(d).status="err";toast(`${d.name}: DMX needs the hub (open this page from liquid.local)`,1);return;}
+  const l=L(d);
+  const px=l.on?l.rgb.map(v=>Math.round(v*l.bri/255)):[0,0,0];
+  const data=[]; for(let i=0;i<(d.count||1);i++) data.push(...px);
+  fetch(hubBase()+"/api/dmx",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({universe:d.universe||1,start:d.start||1,data}),signal:AbortSignal.timeout(4000)})
+    .then(r=>{L(d).status=r.ok?"live":"err";})
+    .catch(()=>{L(d).status="err";toast(`${d.name}: hub unreachable`,1);});
+}
+
+/* ---------------- unified commands ---------------- */
+function L(d){ return live[d.id] || (live[d.id]={on:false,bri:128,rgb:[143,180,239],fx:0,sx:128,ix:128,pal:0,status:"?"}); }
+// One door for all WLED writes: whole-controller devices get root props,
+// segment devices (d.seg set) get them wrapped into seg:[{id:…}].
+function wledSet(d,master,segProps){
+  if(d.seg===undefined){
+    const body=Object.assign({},master||{});
+    if(segProps&&Object.keys(segProps).length) body.seg=[segProps];
+    return wledPush(d,body);
+  }
+  const sp=Object.assign({id:d.seg},segProps||{});
+  const body={};
+  if(master){
+    if(master.on!==undefined) sp.on=master.on;
+    if(master.on===true) body.on=true;            // master must be on for any segment to show
+    if(master.bri!==undefined) sp.bri=master.bri; // per-segment brightness
+  }
+  body.seg=[sp];
+  return wledPush(d,body);
+}
+function setPower(d,on,quiet){
+  L(d).on=on; bump(d); if(!quiet) renderLite();
+  if(d.kind==="wled") wledSet(d,{on});
+  else if(d.kind==="dmx") dmxSend(d);
+  else goveeControl(d,"devices.capabilities.on_off","powerSwitch",on?1:0);
+}
+function setBri(d,v){
+  L(d).bri=v;
+  throttle("bri"+d.id,()=>{
+    if(d.kind==="wled") wledSet(d,{bri:v,on:v>0});
+    else if(d.kind==="dmx"){L(d).on=v>0;dmxSend(d);}
+    else goveeControl(d,"devices.capabilities.range","brightness",Math.max(1,Math.round(v/255*100)));
+  },280);
+}
+function setColor(d,rgb){
+  L(d).rgb=rgb; L(d).on=true; bump(d);
+  throttle("col"+d.id,()=>{
+    if(d.kind==="wled") wledSet(d,{on:true},{col:[rgb]});
+    else if(d.kind==="dmx") dmxSend(d);
+    else goveeControl(d,"devices.capabilities.color_setting","colorRgb",(rgb[0]<<16)|(rgb[1]<<8)|rgb[2]);
+  },280);
+}
+function setTemp(d,k){
+  throttle("ct"+d.id,()=>{
+    if(d.kind==="wled"){const rgb=kelvinToRgb(k);L(d).rgb=rgb;wledSet(d,{on:true},{fx:0,col:[rgb]});}
+    else if(d.kind==="dmx"){L(d).rgb=kelvinToRgb(k);dmxSend(d);}
+    else{L(d).rgb=kelvinToRgb(k);goveeControl(d,"devices.capabilities.color_setting","colorTemperatureK",k);}
+    L(d).on=true; renderLite();
+  },280);
+}
+function setEffect(d,fx){ L(d).fx=fx; if(d.kind==="wled") wledSet(d,{on:true},{fx}); }
+function setFxParam(d,key,v){ L(d)[key]=v; throttle(key+d.id,()=>wledSet(d,null,{[key]:v}),280); }
+function setPalette(d,pal){ L(d).pal=pal; wledSet(d,null,{pal}); }
+function kelvinToRgb(k){
+  k/=100;let r,g,b;
+  r=k<=66?255:Math.min(255,329.7*Math.pow(k-60,-0.1332));
+  g=k<=66?Math.min(255,99.47*Math.log(k)-161.12):Math.min(255,288.12*Math.pow(k-60,-0.0755));
+  b=k>=66?255:(k<=19?0:Math.min(255,138.52*Math.log(k-10)-305.04));
+  return [Math.max(0,Math.round(r)),Math.max(0,Math.round(g)),Math.max(0,Math.round(b))];
+}
+function roomDevices(r){ return S.devices.filter(d=>r.members.includes(d.id)); }
+function ungrouped(){ const g=new Set(S.rooms.flatMap(r=>r.members)); return S.devices.filter(d=>!g.has(d.id)); }
+
+/* ---------------- undo ---------------- */
+let UNDO=null;
+function snapshotAll(label){
+  UNDO={label,states:S.devices.map(d=>({id:d.id,on:L(d).on,bri:L(d).bri,rgb:L(d).rgb.slice(),fx:L(d).fx}))};
+  const s=$("#snack"); s.querySelector("span").textContent=label; s.style.display="flex";
+  clearTimeout(t._snack); t._snack=setTimeout(()=>s.style.display="none",7000);
+}
+function undo(){
+  if(!UNDO) return;
+  UNDO.states.forEach(p=>{
+    const d=S.devices.find(x=>x.id===p.id); if(!d) return;
+    if(p.on){ L(d).fx=p.fx; setBri(d,p.bri); setColor(d,p.rgb.slice()); if(d.kind==="wled"&&p.fx) setEffect(d,p.fx); setPower(d,true,true); }
+    else setPower(d,false,true);
+  });
+  UNDO=null; $("#snack").style.display="none"; render(); toast("Restored");
+}
+$("#undoBtn").onclick=undo;
+function showSnack(label,btnText,handler,ms){
+  const s=$("#snack"), b=$("#undoBtn");
+  s.querySelector("span").textContent=label; b.textContent=btnText||"Undo";
+  b.onclick=()=>{ s.style.display="none"; b.textContent="Undo"; b.onclick=undo; handler&&handler(); };
+  s.style.display="flex";
+  clearTimeout(t._snack); t._snack=setTimeout(()=>{s.style.display="none";b.textContent="Undo";b.onclick=undo;},ms||8000);
+}
+// While sound mode is pulsing, switched-off lights come straight back on the next beat.
+// Instead of failing silently, offer to stop listening and then turn them off.
+function offGuard(devs,doOff){
+  if(!AUDIO.on || AUDIO.mode==="reactive") return false;
+  const targets=new Set(audioTargets().map(d=>d.id));
+  if(!devs.some(d=>targets.has(d.id))) return false;
+  showSnack("Listening — these lights follow the sound and can't stay off.","Stop & turn off",()=>{soundStop();doOff();});
+  return true;
+}
+
+/* ---------------- scenes ---------------- */
+function captureScene(name){
+  const states={};
+  S.devices.forEach(d=>{const l=L(d);const w=d.kind==="wled";states[d.id]={on:l.on,bri:l.bri,rgb:l.rgb.slice(),fx:w?l.fx:undefined,pal:w?l.pal:undefined,ps:(w&&d.seg===undefined&&l.ps>0)?l.ps:undefined};});
+  const rep = S.devices.find(d=>L(d).on);
+  S.scenes.push({id:uid(),name,color:rep?rgbCss(L(rep).rgb):"#8fb4ef",states});
+  store.save();
+}
+function applyScene(sc){
+  snapshotAll(`Scene: ${sc.name}`);
+  S.devices.forEach(d=>{
+    const st=sc.states[d.id]; if(!st) return;
+    const l=L(d); l.on=st.on; l.bri=st.bri; l.rgb=st.rgb.slice(); if(st.fx!==undefined)l.fx=st.fx;
+    if(d.kind==="wled"){
+      if(st.ps && d.seg===undefined) wledPush(d,{on:st.on,bri:st.bri,ps:st.ps});
+      else wledSet(d,{on:st.on,bri:st.bri},{col:[st.rgb],...(st.fx!==undefined?{fx:st.fx}:{}),...(st.pal!==undefined?{pal:st.pal}:{})});
+    }else if(d.kind==="dmx"){
+      dmxSend(d);
+    }else{
+      goveeControl(d,"devices.capabilities.on_off","powerSwitch",st.on?1:0);
+      if(st.on){
+        goveeControl(d,"devices.capabilities.range","brightness",Math.max(1,Math.round(st.bri/255*100)));
+        goveeControl(d,"devices.capabilities.color_setting","colorRgb",(st.rgb[0]<<16)|(st.rgb[1]<<8)|st.rgb[2]);
+      }
+    }
+  });
+  toast(`Scene: ${sc.name}`); render();
+}
+
+/* ---------------- views ---------------- */
+function render(){
+  $("#subLoc").textContent = DB.active + (Object.keys(DB.profiles).length>1 ? " ▾" : "");
+  document.querySelectorAll("nav button").forEach(b=>{
+    const active = b.dataset.tab===view.name || (b.dataset.tab==="home"&&view.name==="room");
+    b.classList.toggle("active",active);
+  });
+  const m=$("#main");
+  if(view.name==="home") m.innerHTML=viewHome();
+  else if(view.name==="room") m.innerHTML=viewRoom(view.id);
+  else if(view.name==="lights") m.innerHTML=viewLights();
+  else m.innerHTML=viewSetup();
+  bindMain();
+}
+function renderLite(){ if(!$("#modal").classList.contains("open") && !document.activeElement.matches("input")) render(); }
+
+function heroHTML(){
+  const on=S.devices.filter(d=>L(d).on).length, total=S.devices.length;
+  const line = total===0 ? `Welcome home.` : on===0 ? `All quiet.` : `<b>${on}</b> of ${total} lights on`;
+  const sub = total===0 ? "Add your first light under the Lights tab — or try the demo below." :
+              on===0 ? "Tap a scene or a room to bring the house up." : "Tap a room to fine-tune, or a scene to set the mood.";
+  return `<div class="hero"><div class="big">${line}${S.demo?`<span class="demoTag">demo</span>`:""}</div><div class="whisper">${sub}</div></div>`;
+}
+function sceneChips(){
+  let h=`<div class="sect"><h2>Scenes</h2>${S.scenes.length?`<button class="mini" id="scEdit">${sceneEdit?"Done":"Edit"}</button>`:""}</div><div class="scenes">`;
+  [...S.scenes].sort((a,b)=>(b.fav?1:0)-(a.fav?1:0)).forEach(sc=>{
+    h+=`<button class="scene" data-scene="${sc.id}" style="--sc:${sc.color}"><span class="swirl"></span>${esc(sc.name)}${sc.fav&&!sceneEdit?`<span class="star">★</span>`:""}${sceneEdit?`<span class="star" data-scfav="${sc.id}">${sc.fav?"★":"☆"}</span><span class="x" data-scdel="${sc.id}">✕</span>`:""}</button>`;
+  });
+  h+=`<button class="scene ghost" id="scSave">+ Save current look</button></div>`;
+  return h;
+}
+function roomCardHTML(r){
+  const ds=roomDevices(r), onCount=ds.filter(d=>L(d).on).length;
+  const rep=ds.find(d=>L(d).on)||ds[0];
+  const c=rep?rgbCss(L(rep).rgb):"var(--accent)";
+  const img=r.img?`--img:url('${esc(r.img)}');`:"";
+  return `<div class="roomcard ${onCount?"on":"off"} ${r.img?"photo":""}" style="--c:${c};${img}" data-room="${r.id}" data-roomglow="${r.id}">
+    ${r.img?`<div class="shade"></div>`:`<div class="icon">${ICON(r.icon||guessIcon(r.name))}</div>`}
+    <h3>${esc(r.name)}</h3>
+    <div class="meta">${ds.length} light${ds.length!==1?"s":""}${onCount?` · ${onCount} on`:""}</div>
+    <div class="tog ${onCount?"on":""}" style="--c:${c}" data-roomtog="${r.id}"></div>
+  </div>`;
+}
+function deviceRowHTML(d){
+  const l=L(d),c=rgbCss(l.rgb),off=l.status==="err";
+  return `<div class="card ${l.on&&!off?"on":""} ${off?"off":""}" style="--c:${c}" data-dev="${d.id}">
+    <div class="row1">
+      <span class="dot ${l.status==="live"?"live":off?"err":""}"></span>
+      <div class="title" data-open="${d.id}">
+        <h3>${esc(d.name)}</h3><div class="meta mono">${d.kind==="wled"?esc(d.host)+(d.seg!==undefined?` · S${d.seg}`:""):d.kind==="dmx"?`U${d.universe} ch${d.start} ×${d.count||1}`:esc(d.sku||"")}${off?' · <span style="color:var(--danger)">offline</span>':l.status==="live"?" · online":""}</div>
+      </div>
+      <span class="chip ${d.kind}">${d.kind}</span>
+      <div class="tog ${l.on?"on":""}" style="--c:${c}" data-tog="${d.id}"></div>
+    </div>
+    <div class="bri">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+      <input type="range" min="0" max="255" value="${l.bri}" data-bri="${d.id}" style="--track:linear-gradient(90deg,var(--surface-2),${c})">
+      <span class="pct">${Math.round(l.bri/255*100)}%</span>
+    </div>
+  </div>`;
+}
+
+function roomPanelHTML(r){
+  const ds=roomDevices(r), onCount=ds.filter(d=>L(d).on).length;
+  const rep=ds.find(d=>L(d).on)||ds[0];
+  const c=rep?rgbCss(L(rep).rgb):"var(--ink-dim)";
+  return `<div class="roompanel">
+    <div class="master ${onCount?"on":""}" style="--c:${c}" data-roomglow="${r.id}">
+      <div class="mrow1"><span>Whole room</span><div class="tog big ${onCount?"on":""}" style="--c:${c}" data-roomtog="${r.id}"></div></div>
+      <div class="lbl">Brightness</div>
+      <div class="bri" style="margin-top:0"><input type="range" min="0" max="255" value="${rep?L(rep).bri:180}" data-roombri="${r.id}" style="--track:linear-gradient(90deg,var(--surface-2),${c})"><span class="pct">${Math.round((rep?L(rep).bri:180)/255*100)}%</span></div>
+      <div class="lbl">Warmth</div>
+      <input type="range" min="2000" max="6500" step="100" value="4000" data-roomtemp="${r.id}" style="--track:linear-gradient(90deg,#ff9d3d,#fff6e8,#cfe4ff)">
+      <div class="lbl">Room color</div>
+      <div class="swatches">
+        ${(S.favColors||[]).map(x=>`<div class="sw fav" style="background:${x}" data-roomcol="${r.id}" data-hex="${x}"></div>`).join("")}
+        ${["#ffffff","#ffd9a0","#ff8c3b","#ff4d5e","#c15cff","#8fb4ef","#3b7dff","#57e6a8"].map(x=>`<div class="sw" style="background:${x}" data-roomcol="${r.id}" data-hex="${x}"></div>`).join("")}
+      </div>
+    </div>
+    ${ds.length?ds.map(deviceRowHTML).join(""):`<div class="empty">No lights in this room yet.</div>`}
+    <div class="mrow" style="justify-content:flex-start;margin:0 0 6px"><button class="btn small" data-editroom="${r.id}">Edit room</button><button class="btn small" data-collapse="${r.id}">Collapse</button></div>
+  </div>`;
+}
+function collapsibleSect(key,title,count,inner,addBtn){
+  const open=PREF.get("sec-"+key,"closed")==="open";
+  return `<div class="sect collapsible ${open?"open":""}" data-sec="${key}"><h2>${title}${count?` · ${count}`:""}</h2><span class="chev">▾</span></div>
+    ${open?`${addBtn?`<div class="rowhead">${addBtn}</div>`:""}${inner}`:""}`;
+}
+function listeningHTML(){
+  if(!AUDIO.on) return "";
+  const what = AUDIO.mode==="reactive" ? "Streaming sound to the lights" : "Lights are following the sound";
+  const tgt = AUDIO.target==="all" ? "all lights" : AUDIO.target.startsWith("g:") ? ((S.groups||[]).find(g=>g.id===AUDIO.target.slice(2))||{}).name : (S.rooms.find(r=>r.id===AUDIO.target)||{}).name;
+  return `<div class="card on" style="--c:var(--accent);margin-top:10px"><div class="row1">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8"/></svg>
+    <div class="title" id="listenOpen"><h3>${what}</h3><div class="meta">${esc(tgt||"")} · ${AUDIO.mode==="reactive"?"":"switched-off lights come back on the next beat — "}stop to take control</div></div>
+    <button class="btn small primary" id="listenStop">Stop</button>
+  </div></div>`;
+}
+function viewHome(){
+  let h=heroHTML()+listeningHTML()+nudgeHTML()+sceneChips();
+  h+=`<div class="seg" id="homeTabs">
+    <button data-ht="rooms" class="${HT==="rooms"?"active":""}">Rooms</button>
+    <button data-ht="lights" class="${HT==="lights"?"active":""}">Lights</button>
+    <button data-ht="sync" class="${HT==="sync"?"active":""}">Synced</button>
+  </div>`;
+  if(HT==="rooms"){
+    h+=`<div class="rowhead"><button class="mini" id="addRoom">+ New room</button></div>`;
+    if(S.rooms.length){
+      h+=`<div class="grid">`;
+      S.rooms.forEach(r=>{
+        h+=roomCardHTML(r).replace('class="roomcard ',`class="roomcard ${expandedRoom===r.id?"expanded":""} `);
+        if(expandedRoom===r.id) h+=roomPanelHTML(r);
+      });
+      h+=`</div>`;
+    } else h+=`<div class="empty">Make rooms — porch, lanai, office —<br>and this page stays calm no matter how many strips you hang.<br><button class="btn" id="demoBtn">Load the demo home</button></div>`;
+    const ug=ungrouped();
+    if(ug.length) h+=collapsibleSect("ungrouped","Not in a room",ug.length,ug.map(deviceRowHTML).join(""));
+    if(S.rooms.length){
+      h+=collapsibleSect("guides","Night guides",(S.guides||[]).length,
+        (S.guides&&S.guides.length) ? S.guides.map(g=>{
+          const r=S.rooms.find(x=>x.id===g.room); const c=rgbCss(g.rgb||[255,170,90]);
+          return `<div class="card ${g.armed!==false?"":"off"}" style="--c:${c}"><div class="row1"><div class="title" data-gedit="${g.id}"><h3>${esc(g.name)}</h3><div class="meta">${r?esc(r.name):"no room"} · ${esc(g.start||"21:00")}–${esc(g.end||"06:30")} · ${Math.round((g.bri||45)/255*100)}% for ${g.hold||20}s</div></div><button class="btn small" data-gtest="${g.id}">Test</button><div class="tog ${g.armed!==false?"on":""}" style="--c:${c}" data-garm="${g.id}"></div></div></div>`;
+        }).join("") : `<div class="empty">Guides light a hallway or stairway softly when motion hits at night, then fade back off.</div>`,
+        `<button class="mini" id="addGuide">+ New guide</button>`);
+      h+=collapsibleSect("sched","Schedules",(S.schedules||[]).length,
+        (S.schedules&&S.schedules.length) ? S.schedules.map(sc=>`<div class="card ${sc.enabled===false?"off":""}"><div class="row1"><div class="title" data-scedit="${sc.id}"><h3>${esc(schedActionLabel(sc.action))}</h3><div class="meta">${esc(schedWhenLabel(sc))} · ${(sc.days&&sc.days.length)?sc.days.map(i=>DAYS[i]).join(""):"every day"}</div></div><div class="tog ${sc.enabled!==false?"on":""}" data-scarm="${sc.id}"></div></div></div>`).join("")
+        : `<div class="empty">Porch on at sunset, everything off at 11 — schedules run on the hub, so they work with every phone asleep.</div>`,
+        `<button class="mini" id="addSched">+ New schedule</button>`);
+    }
+  } else if(HT==="lights"){
+    const use=S.use||{};
+    const ds=[...S.devices].sort((a,b)=>(use[b.id]||0)-(use[a.id]||0));
+    h+= ds.length ? `<div class="note" style="margin:-4px 2px 10px">Your most-used lights first. Tap a name for full control.</div>`+ds.map(deviceRowHTML).join("")
+      : `<div class="empty">No lights yet — add some under <b>Devices</b>.</div>`;
+  } else {
+    h+=viewSync();
+  }
+  return h;
+}
+
+/* ---------------- Synced: groups that act as one light ---------------- */
+function groupDevices(g){ return S.devices.filter(d=>g.members.includes(d.id)); }
+function groupCardHTML(g){
+  const ds=groupDevices(g), onCount=ds.filter(d=>L(d).on).length;
+  const rep=ds.find(d=>L(d).on)||ds[0];
+  const c=rep?rgbCss(L(rep).rgb):"var(--ink-dim)";
+  const hasW=ds.some(d=>d.kind==="wled");
+  return `<div class="gcard ${onCount?"on":""}" style="--c:${c}" data-groupglow="${g.id}">
+    <div class="row1">
+      <div class="title" data-gredit="${g.id}"><h3>${esc(g.name)}</h3><div class="meta">${ds.length} light${ds.length!==1?"s":""}${g.inStep&&hasW?" · in step":""}${onCount?` · ${onCount} on`:""}</div></div>
+      <div class="tog big ${onCount?"on":""}" style="--c:${c}" data-grtog="${g.id}"></div>
+    </div>
+    <div class="members">${ds.map(d=>`<span>${esc(d.name)}</span>`).join("")||"<span>no lights yet</span>"}</div>
+    <div class="lbl">Brightness</div>
+    <div class="bri" style="margin-top:0"><input type="range" min="0" max="255" value="${rep?L(rep).bri:180}" data-grbri="${g.id}" style="--track:linear-gradient(90deg,var(--surface-2),${c})"><span class="pct">${Math.round((rep?L(rep).bri:180)/255*100)}%</span></div>
+    <div class="lbl">Color</div>
+    <div class="swatches">
+      ${(S.favColors||[]).map(x=>`<div class="sw fav" style="background:${x}" data-grcol="${g.id}" data-hex="${x}"></div>`).join("")}
+      ${["#ffffff","#ffd9a0","#ff8c3b","#ff4d5e","#c15cff","#8fb4ef","#3b7dff","#57e6a8"].map(x=>`<div class="sw" style="background:${x}" data-grcol="${g.id}" data-hex="${x}"></div>`).join("")}
+    </div>
+    ${hasW?`<div class="lbl">Effect on all of them</div>
+    <div class="fxrow">
+      ${["Solid","Breathe","Rainbow","Colorloop","Twinkle","Candle","Aurora","Pacifica"].map(n=>`<button class="btn small" data-grfx="${g.id}" data-fx="${esc(n)}">${n}</button>`).join("")}
+      <button class="btn small" data-grfxpick="${g.id}">More…</button>
+    </div>`:""}
+  </div>`;
+}
+function viewSync(){
+  let h=`<div class="note" style="margin:-4px 2px 10px">A sync group is several lights that behave as one — one switch, one color, one effect. Perfect for a strip that got split across two controllers, or every light in an open-plan room.</div>`;
+  h+=`<div class="rowhead" style="gap:14px"><button class="mini" id="syncAllW">Sync all WLED lights</button><button class="mini" id="addGroup">+ New group</button></div>`;
+  h+= (S.groups&&S.groups.length) ? S.groups.map(groupCardHTML).join("")
+    : `<div class="empty">Nothing synced yet.<br><b>+ New group</b> → tick the lights → name it. Done in twenty seconds.</div>`;
+  return h;
+}
+function groupApply(g,fn){ groupDevices(g).forEach(fn); }
+async function groupEffect(g,name){
+  for(const d of groupDevices(g).filter(x=>x.kind==="wled")){
+    const l=L(d);
+    if(!(l.effects||[]).length && !d.demo){ try{await wledPull(d);}catch(e){} }
+    const idx=(l.effects||[]).findIndex(n=>n.toLowerCase()===name.toLowerCase());
+    if(idx>=0) setEffect(d,idx); else if(name==="Solid") setEffect(d,0);
+  }
+  toast(`${g.name}: ${name}`);
+}
+// WLED native sync: every WLED member sends + receives on the same UDP group bit, so a change
+// made anywhere (wall, WLED app, another phone) propagates on its own.
+function groupInStep(g,on){
+  const idx=Math.max(0,S.groups.findIndex(x=>x.id===g.id));
+  const bit=1<<(idx%8);
+  groupDevices(g).filter(d=>d.kind==="wled"&&d.seg===undefined).forEach(d=>{
+    wledPush(d,{udpn:{send:on,recv:on,sgrp:on?bit:0,rgrp:on?bit:0}});
+  });
+}
+function groupModal(id){
+  const g = id ? S.groups.find(x=>x.id===id) : {id:uid(),name:"",members:[],inStep:true};
+  if(!g) return;
+  modal(`
+    <h3>${id?"Edit sync group":"New sync group"}</h3>
+    <div class="field"><label>Name</label><input id="grName" value="${esc(g.name)}" placeholder="Living room strips"></div>
+    <div class="field"><label>Lights that act as one</label>
+      ${S.devices.length?S.devices.map(d=>`<div class="checkline"><input type="checkbox" data-gm="${d.id}" ${g.members.includes(d.id)?"checked":""}><span>${esc(d.name)}</span><span class="chip ${d.kind}" style="margin-left:auto">${d.kind}</span></div>`).join(""):`<div class="note">Add some lights first.</div>`}
+    </div>
+    <div class="checkline" style="border:0"><input type="checkbox" id="grStep" ${g.inStep!==false?"checked":""}><span>Keep WLED lights in step on their own</span></div>
+    <div class="note">In step means the controllers talk to each other directly, so changing one from anywhere changes all — even with this app closed. Govee and DMX lights follow when you use the group here.</div>
+    <div class="mrow">
+      ${id?`<button class="btn danger" id="grDel" style="margin-right:auto">Delete</button>`:""}
+      <button class="btn" id="grCancel">Cancel</button>
+      <button class="btn primary" id="grSave">${id?"Save":"Create group"}</button>
+    </div>`);
+  $("#grCancel").onclick=closeModal;
+  if(id) $("#grDel").onclick=()=>{groupInStep(g,false);S.groups=S.groups.filter(x=>x.id!==id);store.save();closeModal();render();};
+  $("#grSave").onclick=()=>{
+    g.name=$("#grName").value.trim()||"Sync group";
+    g.members=[...document.querySelectorAll("[data-gm]")].filter(c=>c.checked).map(c=>c.dataset.gm);
+    g.inStep=$("#grStep").checked;
+    if(!g.members.length) return toast("Tick at least one light",1);
+    if(!id){S.groups=S.groups||[];S.groups.push(g);}
+    store.save(); closeModal(); render();
+    groupInStep(g,g.inStep!==false);
+    toast(g.inStep!==false?`“${g.name}” is synced and in step`:`“${g.name}” created`);
+  };
+}
+function groupFxPicker(g){
+  const w=groupDevices(g).find(d=>d.kind==="wled"); if(!w) return;
+  const go=()=>{
+    const names=L(w).effects||[];
+    modal(`<h3>Effect for ${esc(g.name)}</h3><input class="search" id="gfxq" placeholder="Search ${names.length} effects…"><div class="fxlist" id="gfxList"></div><div class="mrow"><button class="btn" id="gfxClose">Close</button></div>`);
+    const rend=q=>{ $("#gfxList").innerHTML=names.filter(n=>!q||n.toLowerCase().includes(q)).map(n=>`<button class="fx" data-n="${esc(n)}">${esc(n)}</button>`).join("");
+      $("#gfxList").querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{groupEffect(g,b.dataset.n);closeModal();}); };
+    rend(""); $("#gfxq").oninput=e=>rend(e.target.value.toLowerCase()); $("#gfxClose").onclick=closeModal;
+  };
+  if((L(w).effects||[]).length||w.demo) go(); else wledPull(w).then(go).catch(()=>toast("Couldn't reach the controller",1));
+}
+
+function viewRoom(id){
+  const r=S.rooms.find(x=>x.id===id);
+  if(!r){view={name:"home"};return viewHome();}
+  const ds=roomDevices(r), onCount=ds.filter(d=>L(d).on).length;
+  const rep=ds.find(d=>L(d).on)||ds[0];
+  const c=rep?rgbCss(L(rep).rgb):"var(--accent)";
+  let h=`<div class="backrow">
+      <button class="back" id="back">←</button>
+      ${r.img?`<span class="spacer"></span>`:`<h1 style="font-size:21px;font-weight:500;flex:1">${esc(r.name)}</h1>`}
+      <button class="btn small" data-editroom="${r.id}">Edit</button>
+    </div>`;
+  if(r.img) h+=`<div class="banner" style="--img:url('${esc(r.img)}')"><div class="shade"></div><h1>${esc(r.name)}</h1></div>`;
+  h+=`<div class="master ${onCount?"on":""}" style="--c:${c}">
+      <div class="mrow1"><span>Whole room</span><div class="tog big ${onCount?"on":""}" style="--c:${c}" data-roomtog="${r.id}"></div></div>
+      <div class="lbl">Brightness</div>
+      <div class="bri" style="margin-top:0"><input type="range" min="0" max="255" value="${rep?L(rep).bri:180}" data-roombri="${r.id}" style="--track:linear-gradient(90deg,var(--surface-2),${c})"><span class="pct">${Math.round((rep?L(rep).bri:180)/255*100)}%</span></div>
+      <div class="lbl">Warmth</div>
+      <input type="range" min="2000" max="6500" step="100" value="4000" data-roomtemp="${r.id}" style="--track:linear-gradient(90deg,#ff9d3d,#fff6e8,#cfe4ff)">
+      <div class="lbl">Room color</div>
+      <div class="swatches">
+        ${(S.favColors||[]).map(x=>`<div class="sw fav" style="background:${x}" data-roomcol="${r.id}" data-hex="${x}"></div>`).join("")}
+        ${["#ffffff","#ffd9a0","#ff8c3b","#ff4d5e","#c15cff","#8fb4ef","#3b7dff","#57e6a8"].map(x=>`<div class="sw" style="background:${x}" data-roomcol="${r.id}" data-hex="${x}"></div>`).join("")}
+      </div>
+    </div>
+    <div class="sect"><h2>Each light</h2></div>`;
+  h+= ds.length ? ds.map(deviceRowHTML).join("") : `<div class="empty">No lights in this room yet — tap Edit to assign some.</div>`;
+  return h;
+}
+
+function viewLights(){
+  let h=`<div class="sect"><h2>All devices</h2><span><button class="btn small" id="scanDev" style="margin-right:6px">Scan network</button><button class="btn small primary" id="addDev">+ Add</button></span></div>`;
+  h+= S.devices.length ? S.devices.map(deviceRowHTML).join("")
+    : `<div class="empty">No lights yet.<br><b>Scan network</b> finds every WLED controller on the WiFi automatically —<br>or add one by IP, or connect Govee in <b>Setup</b>.</div>`;
+  return h;
+}
+
+function viewSetup(){
+  const NATIVE = typeof LLNative!=="undefined";
+  return `
+  ${NATIVE?`
+  <div class="sect"><h2>Share with a friend</h2></div>
+  <div class="card">
+    <div id="shareOff">
+      <button class="btn primary" id="shStart">Start sharing on this WiFi</button>
+      <div class="note">Runs a tiny server on this phone. Anyone on the same WiFi opens the link and gets the web app instantly, plus a button to download this APK. Stays up while the app is open.</div>
+    </div>
+    <div id="shareOn" style="display:none">
+      <div class="note" style="margin:0 0 8px">Sharing at:</div>
+      <div class="mono" id="shUrl" style="font-size:19px;color:var(--accent);word-break:break-all"></div>
+      <div class="mrow" style="justify-content:flex-start">
+        <button class="btn primary" id="shSend">Send link</button>
+        <button class="btn" id="shStop">Stop sharing</button>
+      </div>
+      <div class="note">Same WiFi only. Serves just this app and its APK — nothing else on the phone.</div>
+    </div>
+  </div>`:""}
+  <div class="sect"><h2>Appearance</h2></div>
+  <div class="card">
+    <div class="seg" id="themeSeg" style="margin-bottom:8px">
+      ${["system","light","dark"].map(t=>`<button data-theme="${t}" class="${PREF.get("theme","system")===t?"active":""}">${t[0].toUpperCase()+t.slice(1)}</button>`).join("")}
+    </div>
+    <div class="checkline" style="border:0"><input type="checkbox" id="hapticsChk" ${PREF.get("haptics","on")!=="off"?"checked":""}><span>Vibrate on taps</span></div>
+  </div>
+  <div class="sect"><h2>Hub</h2></div>
+  <div class="card">
+    <div class="field"><label>Hub address (ESP32 or Pi)</label><input id="hubUrl" value="${esc(S.hubUrl||"")}" placeholder="http://liquid.local"></div>
+    <div class="field"><label>Hub token (if you set one)</label><input id="hubToken" type="password" autocomplete="off" value="${esc(S.hubToken||"")}" placeholder="optional"></div>
+    <div class="mrow" style="justify-content:flex-start;margin:0 0 10px"><button class="btn small" id="hubConnect">Connect</button></div>
+    ${HUB?`
+    <div class="note" style="margin:0 0 10px">Connected to hub: <code>${esc(HUB.hub||"hub")} v${esc(String(HUB.version||""))}</code> — Govee relay (LAN-first), E1.31/sACN DMX out, MQTT, and shared config are active. Your devices, rooms, and scenes sync to the hub so the phone and tablet stay identical, and MQTT automations keep working with every screen off.</div>
+    <div class="field"><label>MQTT broker host</label><input id="mqHost" placeholder="192.168.1.10 (blank = MQTT off)"></div>
+    <div class="duo">
+      <div class="field"><label>Port</label><input id="mqPort" type="number" value="1883"></div>
+      <div class="field"><label>Base topic</label><input id="mqTopic" value="liquid"></div>
+    </div>
+    <div class="duo">
+      <div class="field"><label>Username</label><input id="mqUser" placeholder="optional"></div>
+      <div class="field"><label>Password</label><input id="mqPass" type="password" placeholder="optional"></div>
+    </div>
+    <div class="mrow" style="justify-content:flex-start">
+      <button class="btn primary" id="hubSave">Save to hub</button>
+    </div>
+    <div class="note">Command topic <code>liquid/set</code> takes JSON like <code>{"scene":"Movie Night"}</code>, <code>{"room":"Lanai","on":false}</code>, or <code>{"device":"Desk Strip","bri":120,"rgb":[255,140,60]}</code>. State publishes on <code>liquid/state</code>.</div>
+    `:`
+    <div class="note" style="margin:0">No hub detected. Open this page from the hub (<code>http://liquid.local</code>) to unlock the Govee LAN relay, E1.31/sACN DMX output, MQTT control, and config that syncs between your phone and the tablet. Firmware for ESP32 and a Node hub for Pi are in the project folder.</div>`}
+  </div>
+  <div class="sect"><h2>Demo</h2></div>
+  <div class="card">
+    <div class="mrow" style="justify-content:flex-start;margin-top:0">
+      ${S.demo?`<button class="btn" id="demoExit">Exit demo, restore my setup</button>`:`<button class="btn" id="demoBtn">Load demo home</button>`}
+    </div>
+    <div class="note">Fake rooms, lights, and scenes with photos — fully interactive, never touches the network. Your real setup is backed up and restored on exit.</div>
+  </div>
+  <div class="sect"><h2>Govee account</h2></div>
+  <div class="card">
+    <div class="field"><label>Govee API key</label><input id="gKey" type="text" value="${esc(S.goveeKey)}" placeholder="Govee Home app → profile → Apply for API Key"></div>
+    <div class="field"><label>Proxy base URL (optional)</label><input id="gProxy" type="text" value="${esc(S.goveeProxy)}" placeholder="https://your-worker.workers.dev"></div>
+    <div class="mrow" style="justify-content:flex-start">
+      <button class="btn primary" id="gSave">Save</button>
+      <button class="btn" id="gSync">Import Govee devices</button>
+    </div>
+    <div class="note">Govee's cloud API doesn't allow browser calls directly (CORS). If import fails, deploy this one-file Cloudflare Worker (free) and paste its URL above:</div>
+    <pre class="worker">export default { async fetch(req) {
+  const u = new URL(req.url);
+  const r = await fetch("https://openapi.api.govee.com"+u.pathname+u.search, {
+    method: req.method,
+    headers: {"Content-Type":"application/json","Govee-API-Key":req.headers.get("Govee-API-Key")||""},
+    body: ["GET","HEAD"].includes(req.method)?undefined:await req.text()
+  });
+  const res = new Response(await r.text(), {status:r.status});
+  res.headers.set("Access-Control-Allow-Origin","*");
+  res.headers.set("Access-Control-Allow-Headers","*");
+  return req.method==="OPTIONS" ? new Response(null,{headers:res.headers}) : res;
+}}</pre>
+  </div>
+  <div class="sect"><h2>Location (for sunset schedules)</h2></div>
+  <div class="card">
+    <div style="display:flex;gap:10px;align-items:flex-end">
+      <div class="field" style="flex:1;margin:0"><label>ZIP code</label><input id="locZip" inputmode="numeric" maxlength="10" value="${esc(S.zip||"")}" placeholder="34446"></div>
+      <button class="btn" id="locLookup" style="min-height:48px">Look up</button>
+    </div>
+    <div class="note" id="locStatus" style="margin-top:10px">${S.lat&&S.lng?`Using ${esc(S.place||"saved location")} · ${esc(S.lat)}, ${esc(S.lng)}`:"No location saved yet — sunset math falls back to the Homosassa area."}</div>
+    <details style="margin-top:8px"><summary class="note" style="cursor:pointer;margin:0">Enter coordinates manually</summary>
+      <div class="duo" style="margin-top:8px">
+        <div class="field"><label>Latitude</label><input id="locLat" value="${esc(S.lat||"")}" placeholder="28.80"></div>
+        <div class="field"><label>Longitude</label><input id="locLng" value="${esc(S.lng||"")}" placeholder="-82.61"></div>
+      </div>
+      <button class="btn small" id="locSave">Save coordinates</button>
+    </details>
+  </div>
+  <div class="sect"><h2>Backup</h2></div>
+  <div class="card">
+    <div class="mrow" style="justify-content:flex-start;margin-top:0">
+      <button class="btn" id="expo">Export config</button>
+      <button class="btn" id="impo">Import config</button>
+    </div>
+    <div class="note">Set up once on your phone, export, import on the tablet. Devices, rooms, scenes, and room photos all travel with it.</div>
+  </div>
+  <div class="sect"><h2>Hosting note</h2></div>
+  <div class="card"><div class="note" style="margin:0">
+    WLED is LAN-only over <code>http://</code>, so serve this file over plain http on your network
+    (<code>python -m http.server</code> on any always-on box works) or open the file directly on the device.
+    Then "Add to Home Screen" in Chrome. Serving over https will block WLED calls (mixed content).
+  </div></div>`;
+}
+
+/* ---------------- peek (live LED strip) ---------------- */
+// WLED 0.14+: send {"lv":true} on /ws → binary frames 'L', version, [w,h if v2], then RGB triples.
+const PEEK={host:null,timer:0,gotFrame:false,fallback:0};
+function drawPeek(colors){
+  const cv=document.getElementById("peek"); if(!cv) return;
+  const w=cv.clientWidth||300; if(cv.width!==w) cv.width=w;
+  const ctx=cv.getContext("2d"); ctx.clearRect(0,0,w,14);
+  const n=colors.length; if(!n) return;
+  const step=w/n;
+  for(let i=0;i<n;i++){ ctx.fillStyle="#"+colors[i]; ctx.fillRect(i*step,0,Math.ceil(step)+1,14); }
+}
+function peekFrame(host,u8){
+  if(PEEK.host!==host || u8.length<5 || u8[0]!==0x4C) return;
+  let pos = u8[1]===2 ? 4 : 2;
+  const out=[];
+  for(;pos+2<u8.length;pos+=3) out.push(((1<<24)|(u8[pos]<<16)|(u8[pos+1]<<8)|u8[pos+2]).toString(16).slice(1));
+  PEEK.gotFrame=true; drawPeek(out);
+}
+function startPeek(d){
+  stopPeek();
+  if(d.kind!=="wled") return;
+  if(d.demo){
+    const l=L(d);
+    PEEK.timer=setInterval(()=>{
+      const t=Date.now()/600, n=60, out=[];
+      for(let i=0;i<n;i++){
+        const [h,s]=rgbToHs(l.rgb); const v=l.on?(l.fx?0.6+0.4*Math.sin(t+i/4):1):0.06;
+        const c=hsvToRgb(l.fx?(h+i*3+t*20)%360:h,Math.max(s,.4),v*(l.bri/255)*0.9+0.05);
+        out.push(c.map(x=>x.toString(16).padStart(2,"0")).join(""));
+      }
+      drawPeek(out);
+    },120);
+    return;
+  }
+  PEEK.host=d.host; PEEK.gotFrame=false;
+  wsEnsure();
+  const w=WS[d.host];
+  if(w && w.readyState===1){ try{w.send('{"lv":true}');}catch(e){} }
+  // Older firmware without the WS stream: poll /json/live instead
+  PEEK.fallback=setTimeout(()=>{
+    if(PEEK.gotFrame || PEEK.host!==d.host) return;
+    let fails=0;
+    PEEK.timer=setInterval(async()=>{
+      try{
+        const r=await fetch(wledBase(d)+"/json/live",{signal:AbortSignal.timeout(1200)});
+        const j=await r.json(); drawPeek(j.leds||[]); fails=0;
+      }catch(e){ if(++fails>4){ const row=document.querySelector(".peekrow"); if(row) row.style.display="none"; stopPeek(); } }
+    },200);
+  },2500);
+}
+function stopPeek(){
+  clearInterval(PEEK.timer); PEEK.timer=0; clearTimeout(PEEK.fallback);
+  if(PEEK.host){ const w=WS[PEEK.host]; if(w&&w.readyState===1){ try{w.send('{"lv":false}');}catch(e){} } }
+  PEEK.host=null; PEEK.gotFrame=false;
+}
+function demoPalData(){
+  const g=(...s)=>s.map((c,i)=>[Math.round(i/(s.length-1)*255),...c]);
+  return {0:["c1","c1"],1:["r","r","r","r"],2:g([255,0,0],[255,255,0],[0,255,0],[0,255,255],[0,0,255],[255,0,255],[255,0,0]),
+    3:g([255,0,80],[255,120,0],[0,200,255],[160,0,255]),4:g([0,20,80],[0,120,180],[0,200,200],[200,255,255]),
+    5:g([0,60,20],[40,140,40],[200,220,120]),6:g([120,0,80],[255,80,0],[255,200,60]),7:g([0,0,0],[120,0,0],[255,80,0],[255,220,80]),
+    8:g([0,0,60],[0,120,255],[255,255,255],[255,140,0],[120,0,0]),9:g([0,20,60],[0,180,120],[120,255,180],[0,60,120]),
+    10:g([255,180,200],[200,220,255],[255,255,200],[200,255,220]),11:g([250,220,150],[120,200,220],[40,120,200]),
+    12:g([0,0,40],[60,0,120],[200,40,160],[255,120,80]),13:g([255,120,0],[255,200,0],[255,80,0]),14:g([255,0,0],[0,255,0],[0,0,255],[255,255,255])};
+}
+
+/* ---------------- device sheet ---------------- */
+let sheetTab="color";
+let renderPalRef=null;
+let renderFxRef=null;
+function openSheet(id,silent){
+  const d=S.devices.find(x=>x.id===id); if(!d) return;
+  sheetDev=id;
+  if(!silent){ sheetTab="color"; bump(d); }
+  const l=L(d);
+  const isW = d.kind==="wled";
+  document.documentElement.style.setProperty("--glow",rgbCss(l.rgb));
+  const colorPane=`
+    <div id="wheelBox"><canvas id="wheel" width="240" height="240"></canvas></div>
+    <div class="lbl">Warmth (white)</div>
+    <input type="range" min="2000" max="6500" step="100" value="4000" id="shTemp" style="--track:linear-gradient(90deg,#ff9d3d,#fff6e8,#cfe4ff)">
+    ${isW?`<div class="lbl">Color slots — effects use 1, 2 and 3</div>
+    <div class="slots">${[0,1,2].map(i=>`<button type="button" class="slot ${i===0?"active":""}" data-slot="${i}" style="background:${rgbCss((l.cols||[l.rgb])[i]||[0,0,0])}">${i+1}</button>`).join("")}</div>`:""}
+    <div class="lbl" style="display:flex;justify-content:space-between;align-items:center">Colors <button class="btn small" id="favSave" type="button" style="text-transform:none;letter-spacing:0">☆ Save this color</button></div>
+    <div class="swatches">
+      ${(S.favColors||[]).map(x=>`<div class="sw fav" style="background:${x}" data-hex="${x}" data-fav="1" title="Hold to remove"></div>`).join("")}
+      ${["#ffffff","#ffd9a0","#ff8c3b","#ff4d5e","#c15cff","#8fb4ef","#3b7dff","#57e6a8"].map(x=>`<div class="sw" style="background:${x}" data-hex="${x}"></div>`).join("")}
+    </div>`;
+  $("#sheet").innerHTML=`
+    <div class="handle"><div class="grip"></div></div>
+    <h2>${esc(d.name)}</h2>
+    <div class="meta mono">${isW?esc(d.host)+(d.seg!==undefined?` · segment ${d.seg}`:""):d.kind==="dmx"?`sACN · universe ${d.universe} · ch ${d.start} · ${d.count||1} px`:esc((d.sku||"")+"  "+(d.mac||""))}</div>
+    ${isW?`<div class="peekrow"><span class="peekLbl">Live</span><canvas id="peek" height="14"></canvas></div>`:""}
+    <div class="quick">
+      <div class="qrow"><span class="ql">Bright</span><input type="range" min="0" max="255" value="${l.bri}" id="qBri" style="--track:linear-gradient(90deg,var(--surface-2),${rgbCss(l.rgb)})"><span class="pct" id="qBriV">${Math.round(l.bri/255*100)}%</span></div>
+      ${isW?`
+      <div class="qrow"><span class="ql">Speed</span><input type="range" min="0" max="255" value="${l.sx}" id="qSx"><span class="pct" id="qSxV">${Math.round(l.sx/255*100)}%</span></div>
+      <div class="qrow"><span class="ql">Intensity</span><input type="range" min="0" max="255" value="${l.ix}" id="qIx"><span class="pct" id="qIxV">${Math.round(l.ix/255*100)}%</span></div>`:""}
+    </div>
+    ${isW?`
+    <div class="seg" id="shTabs">
+      <button data-t="color">Color</button>
+      <button data-t="fx">Effects</button>
+      <button data-t="pal">Palette</button>
+      ${d.seg===undefined?`<button data-t="ps">Presets</button>`:""}
+    </div>
+    <div class="shpane" id="pane-color">${colorPane}</div>
+    <div class="shpane" id="pane-fx">
+      <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+        <input class="search" id="fxSearch" placeholder="Search ${(l.effects||[]).length} effects…" style="margin-top:0;flex:1">
+        <button class="btn small" id="fxSolid">Solid</button>
+      </div>
+      <div class="fxlist" id="fxList"></div>
+      <div class="note">Speed and intensity for the running effect are the sliders above — they stay put on every tab.</div>
+    </div>
+    <div class="shpane" id="pane-pal">
+      <input class="search" id="palSearch" placeholder="Search palettes…">
+      <div class="pallist" id="palList"></div>
+    </div>
+    <div class="shpane" id="pane-ps">
+      <button class="btn primary" id="psSave" style="width:100%;margin-top:10px">＋ Save current look as a preset</button>
+      <div class="note">Presets are stored on this controller (color, effect, palette, speed, brightness) — they work from WLED's own panel too. Tap ⋯ to rename, overwrite, or delete. For whole-house looks across every light, use Scenes on Home.</div>
+      <div class="pslist" id="psList"></div>
+    </div>`
+    :colorPane}
+    <div class="mrow">
+      <button class="btn danger" id="delDev">Remove</button>
+      <button class="btn" id="editDev">Edit</button>
+      <button class="btn" id="closeSheet">Done</button>
+    </div>
+    ${isW&&d.seg===undefined?`<div class="adv">Advanced: <a href="#" id="advSeg">split into segments</a> · <a href="http://${esc(d.host)}/" target="_blank" rel="noopener">open WLED panel</a></div>`:""}`;
+  $("#sheetWrap").classList.add("open");
+  $("#sheet").style.transform="";
+  if($("#advSeg")) $("#advSeg").onclick=e=>{e.preventDefault();closeSheet();segmentsModal(d.id);};
+  // color slot selection
+  let slot=0;
+  document.querySelectorAll("#sheet .slot").forEach(b=>b.onclick=()=>{slot=+b.dataset.slot;document.querySelectorAll("#sheet .slot").forEach(x=>x.classList.toggle("active",x===b));});
+  const paintSlot=(i,rgb)=>{const b=document.querySelector(`#sheet .slot[data-slot="${i}"]`);if(b)b.style.background=rgbCss(rgb);};
+  const pickColor=rgb=>{
+    if(isW && slot>0){
+      l.cols=l.cols||[l.rgb.slice(),[0,0,0],[0,0,0]]; l.cols[slot]=rgb.slice(); paintSlot(slot,rgb);
+      throttle("cols"+d.id,()=>wledSet(d,{on:true},{col:l.cols.map(c=>c.slice())}),280);
+    }else{
+      setColor(d,rgb); if(isW){l.cols=l.cols||[[0,0,0],[0,0,0],[0,0,0]];l.cols[0]=rgb.slice();paintSlot(0,rgb);}
+    }
+  };
+  startPeek(d);
+
+  if(isW){
+    const selectTab=t=>{
+      sheetTab=t;
+      document.querySelectorAll("#shTabs button").forEach(b=>b.classList.toggle("active",b.dataset.t===t));
+      ["color","fx","pal","ps"].forEach(p=>$("#pane-"+p).classList.toggle("active",p===t));
+      if(t==="ps") loadPresets();
+      if(t==="pal" && typeof renderPalRef==="function") renderPalRef();
+    };
+    document.querySelectorAll("#shTabs button").forEach(b=>b.onclick=()=>selectTab(b.dataset.t));
+    selectTab(sheetTab);
+  }
+
+  drawWheel(l.rgb);
+  const wheel=$("#wheel");
+  const pick=e=>{
+    const r=wheel.getBoundingClientRect();
+    const x=e.clientX-r.left-120, y=e.clientY-r.top-120;
+    const dist=Math.min(1,Math.hypot(x,y)/120);
+    const hue=((Math.atan2(y,x)*180/Math.PI)+360)%360;
+    const rgb=hsvToRgb(hue,dist,1);
+    pickColor(rgb); drawWheel(rgb);
+    document.documentElement.style.setProperty("--glow",rgbCss(rgb));
+    $("#qBri").style.setProperty("--track",`linear-gradient(90deg,var(--surface-2),${rgbCss(rgb)})`);
+  };
+  let drag=false;
+  wheel.addEventListener("pointerdown",e=>{drag=true;pick(e);});
+  wheel.addEventListener("pointermove",e=>{if(drag)pick(e);});
+  addEventListener("pointerup",()=>drag=false);
+
+  $("#qBri").oninput=e=>{setBri(d,+e.target.value);$("#qBriV").textContent=Math.round(e.target.value/255*100)+"%";};
+  if($("#qSx")) $("#qSx").oninput=e=>{setFxParam(d,"sx",+e.target.value);$("#qSxV").textContent=Math.round(e.target.value/255*100)+"%";};
+  if($("#qIx")) $("#qIx").oninput=e=>{setFxParam(d,"ix",+e.target.value);$("#qIxV").textContent=Math.round(e.target.value/255*100)+"%";};
+  const syncQuick=()=>{ // after a preset/effect changes controller state
+    if(!$("#qBri")) return;
+    $("#qBri").value=l.bri; $("#qBriV").textContent=Math.round(l.bri/255*100)+"%";
+    if($("#qSx")){$("#qSx").value=l.sx;$("#qSxV").textContent=Math.round(l.sx/255*100)+"%";$("#qIx").value=l.ix;$("#qIxV").textContent=Math.round(l.ix/255*100)+"%";}
+    $("#qBri").style.setProperty("--track",`linear-gradient(90deg,var(--surface-2),${rgbCss(l.rgb)})`);
+  };
+  $("#shTemp").oninput=e=>setTemp(d,+e.target.value);
+  document.querySelectorAll("#sheet .sw").forEach(el=>{
+    el.onclick=()=>{const rgb=hexRgb(el.dataset.hex);pickColor(rgb);drawWheel(rgb);};
+    if(el.dataset.fav){ // hold to remove a favorite
+      let hold;
+      el.onpointerdown=()=>{hold=setTimeout(()=>{S.favColors=S.favColors.filter(x=>x!==el.dataset.hex);store.save();openSheet(id,true);toast("Favorite removed");},650);};
+      el.onpointerup=el.onpointerleave=()=>clearTimeout(hold);
+    }
+  });
+  if($("#favSave")) $("#favSave").onclick=()=>{
+    const c=L(d).rgb, hex="#"+c.map(v=>v.toString(16).padStart(2,"0")).join("");
+    S.favColors=S.favColors||[];
+    if(S.favColors.includes(hex)) return toast("Already a favorite");
+    S.favColors.unshift(hex); S.favColors=S.favColors.slice(0,8); store.save(); openSheet(id,true); toast("Saved to favorites");
+  };
+  $("#closeSheet").onclick=closeSheet;
+  $("#editDev").onclick=()=>{closeSheet();editDeviceModal(d.id);};
+  $("#delDev").onclick=()=>{if(confirm(`Remove ${d.name}?`)){
+    S.devices=S.devices.filter(x=>x.id!==d.id);
+    S.rooms.forEach(r=>r.members=r.members.filter(m=>m!==d.id));
+    S.scenes.forEach(sc=>delete sc.states[d.id]);
+    store.save();closeSheet();}};
+
+  function loadPresets(force){
+    const box=$("#psList");
+    const rend=()=>{
+      const ps=l.presets||{};
+      const keys=Object.keys(ps).sort((a,b)=>+a-+b);
+      box.innerHTML = keys.length
+        ? keys.map(k=>`<div class="psrow ${+k===l.ps?"active":""}"><button class="psmain" data-ps="${k}"><span>${esc(ps[k])}</span><small>#${k}</small></button><button class="psmenu" data-psmenu="${k}" title="Rename, overwrite, delete">⋯</button></div>`).join("")
+        : `<div class="note">No presets on this controller yet — set the look you want, then save it above.</div>`;
+      box.querySelectorAll("[data-ps]").forEach(b=>b.onclick=()=>{
+        l.ps=+b.dataset.ps; l.on=true;
+        if(!d.demo){ wledPush(d,{ps:l.ps,on:true}); setTimeout(()=>wledPull(d).then(()=>{syncQuick();renderFxRef&&renderFxRef();}).catch(()=>{}),500); }
+        rend(); toast(`Preset: ${ps[b.dataset.ps]}`);
+      });
+      box.querySelectorAll("[data-psmenu]").forEach(b=>b.onclick=()=>presetMenu(+b.dataset.psmenu));
+    };
+    const fetchPresets=()=>{
+      if(d.demo){ if(!l.presets){l.presets={"1":"Warm evening","2":"Rainbow party","3":"TV ambient","4":"Max white"};l.ps=1;} return rend(); }
+      box.innerHTML=`<div class="note">Loading presets…</div>`;
+      fetch(wledBase(d)+"/presets.json",{signal:AbortSignal.timeout(4000)})
+        .then(r=>r.json())
+        .then(j=>{const ps={};Object.entries(j||{}).forEach(([k,v])=>{if(v&&v.n)ps[k]=v.n;});l.presets=ps;rend();})
+        .catch(()=>{box.innerHTML=`<div class="note">Couldn't load presets — device offline?</div>`;});
+    };
+    const nextId=()=>{const ks=Object.keys(l.presets||{}).map(Number);let i=1;while(ks.includes(i))i++;return i;};
+    const savePreset=(id,name,includeBri)=>{
+      if(d.demo){ l.presets=l.presets||{}; l.presets[id]=name; l.ps=id; rend(); return Promise.resolve(); }
+      return wledPush(d,{psave:id,n:name,ib:!!includeBri,sb:true}).then(()=>{l.presets=null;setTimeout(()=>{l.ps=id;fetchPresets();},900);});
+    };
+    $("#psSave").onclick=()=>{
+      modal(`
+        <h3>Save as preset</h3>
+        <div class="field"><label>Name</label><input id="psName" placeholder="Evening amber"></div>
+        <div class="checkline" style="border:0"><input type="checkbox" id="psIb" checked><span>Include current brightness</span></div>
+        <div class="note">Saves exactly what the controller is doing right now — color slots, effect, palette, speed, intensity — as preset #${nextId()}.</div>
+        <div class="mrow"><button class="btn" id="psCancel">Cancel</button><button class="btn primary" id="psOk">Save preset</button></div>`);
+      $("#psCancel").onclick=closeModal;
+      $("#psOk").onclick=()=>{const n=$("#psName").value.trim();if(!n)return toast("Give it a name",1);const id=nextId();savePreset(id,n,$("#psIb").checked);closeModal();toast(`Saved preset “${n}”`);};
+    };
+    function presetMenu(id){
+      const name=(l.presets||{})[id]||("#"+id);
+      modal(`
+        <h3>${esc(name)} <small style="color:var(--ink-dim);font-weight:600">#${id}</small></h3>
+        <div class="field"><label>Rename</label><input id="psRen" value="${esc(name)}"></div>
+        <div class="mrow" style="justify-content:flex-start;margin-top:4px"><button class="btn small" id="psRenOk">Save name</button></div>
+        <div class="lbl">Replace</div>
+        <button class="btn" id="psOver" style="width:100%">Overwrite with the current look</button>
+        <div class="note">Keeps the name and number, replaces what's in it.</div>
+        <div class="mrow"><button class="btn danger" id="psDel" style="margin-right:auto">Delete</button><button class="btn" id="psClose">Close</button></div>`);
+      $("#psClose").onclick=closeModal;
+      $("#psRenOk").onclick=()=>{
+        const n=$("#psRen").value.trim(); if(!n) return;
+        if(d.demo){ l.presets[id]=n; rend(); closeModal(); return; }
+        // rename = load it, then save it back under the new name
+        wledPush(d,{ps:id}).then(()=>setTimeout(()=>savePreset(id,n,true),400)); closeModal(); toast("Renamed");
+      };
+      $("#psOver").onclick=()=>{savePreset(id,name,true);closeModal();toast(`Overwrote “${name}”`);};
+      $("#psDel").onclick=()=>{
+        if(!confirm(`Delete preset “${name}” from the controller?`)) return;
+        if(d.demo){ delete l.presets[id]; rend(); closeModal(); return; }
+        wledPush(d,{pdel:id}).then(()=>{l.presets=null;setTimeout(fetchPresets,700);}); closeModal(); toast("Deleted");
+      };
+    }
+    if(l.presets && !force) return rend();
+    fetchPresets();
+  }
+
+  if(isW){
+    const renderFx=q=>{
+      const list=(l.effects||[]).map((n,i)=>({n,i})).filter(x=>!q||x.n.toLowerCase().includes(q));
+      $("#fxList").innerHTML=list.map(x=>`<button class="fx ${x.i===l.fx?"active":""}" data-fx="${x.i}">${esc(x.n)}</button>`).join("")||`<div class="note">No effects loaded — check the green dot, then reopen.</div>`;
+      document.querySelectorAll("#fxList .fx").forEach(b=>b.onclick=()=>{setEffect(d,+b.dataset.fx);renderFx(q);});
+    };
+    const RANDOM_BAR="linear-gradient(90deg,#ff7a7a,#ffc36b,#9be07a,#6bd6ff,#a48bff,#ff7ad9,#ff7a7a)";
+    const palCss=(entries)=>{
+      const cols=l.cols||[l.rgb,[0,0,0],[0,0,0]];
+      const hex=c=>rgbCss(c);
+      if(!entries||!entries.length) return RANDOM_BAR;
+      if(typeof entries[0]==="string"){ // slot-based palettes: "c1","c2","c3","r"
+        if(entries.every(e=>e==="r")) return RANDOM_BAR;
+        const stops=entries.map(e=>e==="c1"?hex(cols[0]):e==="c2"?hex(cols[1]):e==="c3"?hex(cols[2]):"#bbb");
+        return `linear-gradient(90deg,${stops.length>1?stops.join(","):stops[0]+","+stops[0]})`;
+      }
+      return `linear-gradient(90deg,${entries.map(e=>`rgb(${e[1]},${e[2]},${e[3]}) ${Math.round(e[0]/255*100)}%`).join(",")})`;
+    };
+    const usesSlots=(entries)=>Array.isArray(entries)&&entries.some(e=>typeof e==="string"&&e!=="r");
+    const slotDots=(entries)=>{
+      if(!usesSlots(entries)) return "";
+      const cols=l.cols||[l.rgb,[0,0,0],[0,0,0]];
+      const used=[...new Set(entries.filter(e=>typeof e==="string"&&e!=="r"))].sort();
+      return `<span class="dots">${used.map(e=>`<i style="background:${rgbCss(cols[+e[1]-1]||[0,0,0])}"></i>`).join("")}</span>`;
+    };
+    const renderPal=(q)=>{
+      q=(q||"").toLowerCase();
+      const pd=l.palData||{}, names=l.palettes||[];
+      const row=i=>`<button class="pal ${i===l.pal?"active":""}" data-pal="${i}">
+          <div class="top"><span class="nm">${esc(names[i])}</span>${slotDots(pd[i])}<span class="chk">✓</span></div>
+          <div class="bar" style="background:${palCss(pd[i])}"></div></button>`;
+      const all=names.map((n,i)=>i).filter(i=>!q||names[i].toLowerCase().includes(q));
+      const slotOnes=all.filter(i=>usesSlots(pd[i]));
+      const rest=all.filter(i=>!usesSlots(pd[i]));
+      let h="";
+      if(slotOnes.length) h+=`<div class="palhead">Uses your color slots</div>`+slotOnes.map(row).join("");
+      if(rest.length) h+=`<div class="palhead">Built-in palettes</div>`+rest.map(row).join("");
+      $("#palList").innerHTML=h||`<div class="note">No palette matches.</div>`;
+      document.querySelectorAll("#palList .pal").forEach(b=>b.onclick=()=>{setPalette(d,+b.dataset.pal);renderPal(q);toast(`Palette: ${names[+b.dataset.pal]}`);});
+    };
+    $("#palSearch").oninput=e=>renderPal(e.target.value);
+    const loadPalData=async()=>{
+      if(l.palData) return renderPal();
+      if(d.demo){ l.palData=demoPalData(); return renderPal(); }
+      try{
+        const pd={}; let pages=1;
+        for(let pg=0;pg<pages&&pg<12;pg++){
+          const r=await fetch(wledBase(d)+"/json/palx?page="+pg,{signal:AbortSignal.timeout(4000)});
+          const j=await r.json(); pages=j.m||1;
+          Object.entries(j.p||{}).forEach(([k,v])=>pd[+k]=v);
+        }
+        l.palData=pd;
+      }catch(e){ l.palData={}; }
+      renderPal();
+    };
+    renderPalRef=()=>renderPal($("#palSearch")?$("#palSearch").value:"");
+    renderFxRef=()=>renderFx($("#fxSearch")?$("#fxSearch").value.toLowerCase():"");
+    renderFx(""); renderPal(); loadPalData();
+    $("#fxSearch").oninput=e=>renderFx(e.target.value.toLowerCase());
+    $("#fxSolid").onclick=()=>{setEffect(d,0);renderFx($("#fxSearch").value.toLowerCase());toast("Solid color");};
+    if(!(l.effects||[]).length && !silent) wledPull(d).then(()=>openSheet(id,true)).catch(()=>{});
+  }
+}
+function closeSheet(){stopPeek();sheetDev=null;$("#sheetWrap").classList.remove("open");$("#sheet").style.transform="";render();}
+$("#sheetBg").onclick=closeSheet;
+(function(){
+  const sh=$("#sheet"); let sy=0,dy=0,drag=false;
+  sh.addEventListener("pointerdown",e=>{
+    if(!e.target.closest(".handle, #sheet > h2, #sheet > .meta")) return;
+    drag=true; sy=e.clientY; dy=0; sh.classList.add("dragging"); try{sh.setPointerCapture(e.pointerId);}catch(x){}
+  });
+  sh.addEventListener("pointermove",e=>{ if(!drag) return; dy=Math.max(0,e.clientY-sy); sh.style.transform=`translateY(${dy}px)`; });
+  const end=()=>{ if(!drag) return; drag=false; sh.classList.remove("dragging");
+    if(dy>110){ closeSheet(); } else { sh.style.transition="transform .18s"; sh.style.transform=""; setTimeout(()=>sh.style.transition="",200); } dy=0; };
+  sh.addEventListener("pointerup",end); sh.addEventListener("pointercancel",end);
+})();
+
+function drawWheel(sel){
+  const cv=$("#wheel"); if(!cv) return;
+  const ctx=cv.getContext("2d"),R=120;
+  const img=ctx.createImageData(240,240);
+  for(let y=0;y<240;y++)for(let x=0;x<240;x++){
+    const dx=x-R,dy=y-R,dist=Math.hypot(dx,dy),idx=(y*240+x)*4;
+    if(dist>R){img.data[idx+3]=0;continue;}
+    const hue=((Math.atan2(dy,dx)*180/Math.PI)+360)%360;
+    const [r,g,b]=hsvToRgb(hue,Math.min(1,dist/R),1);
+    img.data[idx]=r;img.data[idx+1]=g;img.data[idx+2]=b;
+    img.data[idx+3]=dist>R-1.5?Math.max(0,(R-dist)/1.5*255):255;
+  }
+  ctx.putImageData(img,0,0);
+  if(sel){
+    const [h,s]=rgbToHs(sel),a=h*Math.PI/180,x=R+Math.cos(a)*s*R,y=R+Math.sin(a)*s*R;
+    ctx.beginPath();ctx.arc(x,y,8,0,7);ctx.strokeStyle="#0a1a24";ctx.lineWidth=4;ctx.stroke();
+    ctx.beginPath();ctx.arc(x,y,8,0,7);ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.stroke();
+  }
+}
+function hsvToRgb(h,s,v){const f=n=>{const k=(n+h/60)%6;return Math.round(255*v*(1-s*Math.max(0,Math.min(k,4-k,1))));};return [f(5),f(3),f(1)];}
+function rgbToHs(c){const r=c[0]/255,g=c[1]/255,b=c[2]/255,mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;if(d){h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360;}return [h,mx?d/mx:0];}
+function hexRgb(x){x=x.replace("#","");return [parseInt(x.slice(0,2),16),parseInt(x.slice(2,4),16),parseInt(x.slice(4,6),16)];}
+
+/* ---------------- network scan ---------------- */
+let scanAbort = false;
+function guessBase(){
+  if(S.scanBase) return S.scanBase;
+  if(HUB && HUB.ip){const p=HUB.ip.split(".");if(p.length===4)return p.slice(0,3).join(".");}
+  const wl=S.devices.find(d=>d.kind==="wled"&&/^\d+\.\d+\.\d+\.\d+$/.test(d.host||""));
+  if(wl) return wl.host.split(".").slice(0,3).join(".");
+  return "192.168.1";
+}
+function scanModal(){
+  modal(`
+    <h3>Scan the network</h3>
+    <div class="field"><label>Subnet (first three octets)</label><input id="snBase" value="${esc(guessBase())}" placeholder="192.168.1"></div>
+    <div class="note" style="margin:0 0 6px">Probes .1–.254 for WLED controllers right from this browser${HUB?", plus asks the hub for mDNS and Govee LAN devices":""}. Govee discovery without a hub isn't possible from a browser (it's UDP) — those import via Setup instead.</div>
+    <div id="snProg" class="note" style="display:none"></div>
+    <div id="snDiag" class="note" style="display:none;color:var(--ink)"></div>
+    <div id="snResults"></div>
+    <div class="mrow">
+      <button class="btn" id="snCancel">Close</button>
+      <button class="btn" id="snFind">Detect subnet</button>
+      <button class="btn" id="snAddSel" style="display:none">Add selected</button>
+      <button class="btn primary" id="snGo">Start scan</button>
+    </div>`);
+  const results=[]; // {kind,ip,name,detail,mac,sku,checked}
+  const renderResults=()=>{
+    const box=$("#snResults");
+    if(!results.length){box.innerHTML="";return;}
+    box.innerHTML = results.map((r,i)=>{
+      const dup = r.kind==="wled" ? S.devices.some(d=>d.kind==="wled"&&d.host===r.ip)
+                                  : S.devices.some(d=>d.kind==="govee"&&d.mac===r.mac);
+      return `<div class="checkline">
+        <input type="checkbox" data-sn="${i}" ${dup?"disabled":(r.checked?"checked":"")}>
+        <span style="flex:1;min-width:0"><b>${esc(r.name)}</b><br><span class="note" style="margin:0">${esc(r.detail)}${dup?" · already added":""}</span></span>
+        <span class="chip ${r.kind}">${r.kind}</span>
+      </div>`;
+    }).join("");
+    box.querySelectorAll("[data-sn]").forEach(c=>c.onchange=()=>{results[+c.dataset.sn].checked=c.checked;
+      $("#snAddSel").style.display=results.some(x=>x.checked)?"":"none";});
+    $("#snAddSel").style.display=results.some(x=>x.checked)?"":"none";
+  };
+  $("#snCancel").onclick=()=>{scanAbort=true;closeModal();};
+
+  // Gateway sniffing: probe .1 of common home subnets with opaque no-cors fetches.
+  // A resolved fetch (even opaque) means something answered at that gateway.
+  const COMMON_BASES=["192.168.0","192.168.1","192.168.2","192.168.3","192.168.4","192.168.10","192.168.50","192.168.68","192.168.86","192.168.100","192.168.178","10.0.0","10.0.1","10.1.1","172.16.0"];
+  async function gatewayAnswers(base,ms){
+    try{await fetch(`http://${base}.1/`,{mode:"no-cors",cache:"no-store",signal:AbortSignal.timeout(ms||1500)});return true;}
+    catch(e){return false;}
+  }
+  $("#snFind").onclick=async()=>{
+    const diag=$("#snDiag");diag.style.display="block";diag.textContent="Sniffing for gateways on common subnets…";
+    $("#snFind").disabled=true;
+    const hits=[];
+    await Promise.all(COMMON_BASES.map(async b=>{if(await gatewayAnswers(b,1800))hits.push(b);}));
+    $("#snFind").disabled=false;
+    if(!hits.length){
+      diag.innerHTML="No gateway answered on any common subnet. That usually means this page's environment blocks plain-http entirely (browser mixed-content / private-network rules) — the network itself is probably fine. Use the Android app, or host this file on the hub or a WLED's <b>/edit</b> page.";
+    }else{
+      diag.innerHTML=`Gateways answered on: ${hits.map(h=>`<a href="#" data-base="${h}" style="color:var(--accent)">${h}.x</a>`).join(" · ")} — tap one, then Start scan.`;
+      diag.querySelectorAll("[data-base]").forEach(a=>a.onclick=e=>{e.preventDefault();$("#snBase").value=a.dataset.base;});
+      if(hits.length===1) $("#snBase").value=hits[0];
+    }
+  };
+
+  // Zero-result triage: separates "environment blocks http" from "wrong subnet" from "isolation".
+  async function diagnoseZero(base){
+    const diag=$("#snDiag");diag.style.display="block";diag.textContent="Nothing found — diagnosing…";
+    const routerOk=await gatewayAnswers(base,2500);
+    let httpOk=routerOk;
+    if(!httpOk){ // try a guaranteed plain-http public endpoint (needs internet)
+      try{await fetch("http://neverssl.com/",{mode:"no-cors",cache:"no-store",signal:AbortSignal.timeout(4000)});httpOk=true;}catch(e){}
+    }
+    if(!httpOk){
+      diag.innerHTML="<b>Diagnosis: this environment is blocking plain-http requests.</b> That's the browser/viewer, not his network — a preview pane or any https page will do this silently. Fix: run the Android app, or upload this file to a WLED at <b>http://&lt;wled-ip&gt;/edit</b> and open it from there.";
+    }else if(!routerOk){
+      diag.innerHTML=`<b>Diagnosis: http works, but nothing answered at ${esc(base)}.1.</b> Wrong subnet is most likely — check the phone's own IP under WiFi details (it shares the lights' subnet only if they're on the same SSID), or tap <b>Detect subnet</b>.`;
+    }else{
+      diag.innerHTML=`<b>Diagnosis: the network at ${esc(base)}.x is reachable, but no WLED replied.</b> Usual suspects, in order: the phone is on a different SSID/band than the lights (ESP32s are 2.4&nbsp;GHz-only — many routers give IoT gear its own SSID or VLAN); AP/client isolation is on for this SSID; or the lights sit on another subnet. Open his WLED app, note one light's IP, and try <b>http://&lt;that-ip&gt;/json/info</b> in the address bar — if that loads, tell me the IP's subnet and scan it.`;
+    }
+  }
+
+  $("#snAddSel").onclick=()=>{
+    let n=0;
+    results.filter(r=>r.checked).forEach(r=>{
+      if(r.kind==="wled"){
+        if(S.devices.some(d=>d.kind==="wled"&&d.host===r.ip)) return;
+        const d={id:uid(),kind:"wled",name:r.name,host:r.ip};
+        S.devices.push(d);n++;
+        wledPull(d).then(()=>renderLite()).catch(()=>{});
+      }else{
+        if(S.devices.some(x=>x.mac===r.mac)) return;
+        S.devices.push({id:uid(),kind:"govee",name:r.name,sku:r.sku,mac:r.mac});n++;
+      }
+    });
+    store.save();closeModal();render();
+    toast(n?`Added ${n} device${n>1?"s":""}`:"Nothing new to add");
+  };
+  $("#snGo").onclick=async()=>{
+    const base=$("#snBase").value.trim().replace(/\.$/,"");
+    if(!/^\d+\.\d+\.\d+$/.test(base)) return toast("Subnet like 192.168.1",1);
+    S.scanBase=base;store.save();
+    scanAbort=false;results.length=0;renderResults();
+    $("#snDiag").style.display="none";
+    $("#snGo").disabled=true;$("#snGo").textContent="Scanning…";
+    const prog=$("#snProg");prog.style.display="block";
+
+    const seen=new Set();
+    const addResult=r=>{const k=r.kind+(r.ip||r.mac);if(seen.has(k))return;seen.add(k);results.push(r);renderResults();};
+
+    // hub-assisted: mDNS + Govee LAN table (fast, runs first)
+    if(HUB){
+      fetch(hubBase()+"/api/discover",{signal:AbortSignal.timeout(9000)}).then(r=>r.json()).then(j=>{
+        (j.wled||[]).forEach(w=>addResult({kind:"wled",ip:w.ip,name:w.name||"WLED",detail:`${w.ip}${w.leds?` · ${w.leds} LEDs`:""}${w.ver?` · v${w.ver}`:""}`,checked:true}));
+        (j.govee||[]).forEach(g=>addResult({kind:"govee",mac:g.mac,sku:g.sku,name:(g.sku||"Govee")+" (LAN)",detail:`${g.mac}${g.ip?` · ${g.ip}`:""}`,checked:true}));
+      }).catch(()=>{});
+    }
+
+    // browser subnet sweep for WLED
+    const ips=[];for(let i=1;i<255;i++)ips.push(`${base}.${i}`);
+    let done=0;
+    const worker=async()=>{
+      while(ips.length && !scanAbort){
+        const ip=ips.shift();
+        try{
+          const r=await fetch(`http://${ip}/json/info`,{signal:AbortSignal.timeout(2000)});
+          if(r.ok){
+            const j=await r.json();
+            if(j&&j.ver!==undefined&&j.leds)
+              addResult({kind:"wled",ip,name:j.name||"WLED",detail:`${ip} · ${j.leds.count} LEDs · v${j.ver}`,checked:true});
+          }
+        }catch(e){}
+        done++;
+        if(done%10===0||done===254) prog.textContent=`Probing ${base}.1–254 … ${done}/254 · found ${results.length}`;
+      }
+    };
+    await Promise.all([...Array(24)].map(worker));
+    prog.textContent = scanAbort?"Scan stopped.":`Done — ${results.length} device${results.length!==1?"s":""} found on ${base}.x`;
+    $("#snGo").disabled=false;$("#snGo").textContent="Scan again";
+    if(!results.length && !scanAbort) diagnoseZero(base);
+  };
+}
+
+function profileModal(){
+  const names=Object.keys(DB.profiles);
+  modal(`
+    <h3>Profiles</h3>
+    <div class="note" style="margin:0 0 10px">One profile per place — your house, a friend's, the shop. Each keeps its own devices, rooms, scenes, and subnet. On open, the app probes each profile's lights and switches to whichever network it's actually on.</div>
+    ${names.map(n=>{
+      const p=DB.profiles[n];
+      return `<div class="checkline" data-prof="${esc(n)}" style="cursor:pointer">
+        <input type="radio" name="prof" ${n===DB.active?"checked":""} style="width:18px;height:18px;accent-color:var(--ink)">
+        <span style="flex:1"><b>${esc(n)}</b><br><span class="note" style="margin:0">${(p.devices||[]).length} devices · ${(p.rooms||[]).length} rooms${p.scanBase?` · ${esc(p.scanBase)}.x`:""}</span></span>
+        ${names.length>1&&n!==DB.active?`<span class="x" data-pdel="${esc(n)}" style="color:var(--danger);font-weight:700;padding:6px">✕</span>`:""}
+      </div>`;}).join("")}
+    <div class="lbl" style="margin-top:16px">New profile</div>
+    <div class="duo">
+      <div class="field"><label>Name</label><input id="pName" placeholder="Mike's place"></div>
+      <div class="field"><label>Subnet (optional)</label><input id="pBase" placeholder="192.168.0"></div>
+    </div>
+    <div class="mrow">
+      <button class="btn" id="pCancel">Close</button>
+      <button class="btn primary" id="pAdd">Create & switch</button>
+    </div>`);
+  document.querySelectorAll("[data-prof]").forEach(el=>el.onclick=e=>{
+    if(e.target.dataset.pdel){
+      const n=e.target.dataset.pdel;
+      if(confirm(`Delete profile “${n}” and everything in it?`)){delete DB.profiles[n];store.save();profileModal();render();}
+      return;
+    }
+    const n=el.dataset.prof;
+    if(n!==DB.active){activate(n);store.save();closeModal();view={name:"home"};render();poll();toast(`Profile: ${n}`);}
+  });
+  $("#pCancel").onclick=closeModal;
+  $("#pAdd").onclick=()=>{
+    const n=$("#pName").value.trim();
+    if(!n) return toast("Give the profile a name",1);
+    if(DB.profiles[n]) return toast("That name exists — tap it to switch",1);
+    activate(n);
+    S.scanBase=$("#pBase").value.trim().replace(/\.$/,"");
+    store.save();closeModal();view={name:"home"};render();
+    toast(`Profile “${n}” — scan the network to find its lights`);
+  };
+}
+$("#profileBtn").onclick=profileModal;
+
+/* ---------------- night guides ---------------- */
+const slugify=n=>String(n).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+const guideTimers={};
+function applyGuide(g,fromTest){
+  const r=S.rooms.find(x=>x.id===g.room); if(!r) return toast("Guide has no room assigned",1);
+  const ds=roomDevices(r); if(!ds.length) return toast("That room has no lights",1);
+  if(!guideTimers[g.id]) guideTimers[g.id]={prev:ds.map(d=>({id:d.id,on:L(d).on,bri:L(d).bri,rgb:L(d).rgb.slice()}))};
+  ds.forEach(d=>{setBri(d,g.bri||45);setColor(d,(g.rgb||[255,170,90]).slice());setPower(d,true,true);});
+  render();
+  clearTimeout(guideTimers[g.id].t);
+  guideTimers[g.id].t=setTimeout(()=>{
+    const st=guideTimers[g.id]; delete guideTimers[g.id];
+    st.prev.forEach(p=>{
+      const d=S.devices.find(x=>x.id===p.id); if(!d) return;
+      if(p.on){ setBri(d,p.bri); setColor(d,p.rgb.slice()); setPower(d,true,true); }
+      else setPower(d,false,true);
+    });
+    render();
+  },(g.hold||20)*1000);
+  if(fromTest) toast(`“${g.name}” — restores in ${g.hold||20}s`);
+}
+function guideModal(id){
+  const g = id ? S.guides.find(x=>x.id===id) : {id:uid(),name:"",room:(S.rooms[0]||{}).id,start:"21:00",end:"06:30",bri:45,rgb:[255,170,90],hold:20,armed:true};
+  if(!g) return;
+  const sw=["#ffaa5a","#ffd9a0","#ff8c3b","#8fb4ef","#c15cff","#57e6a8","#ffffff"];
+  modal(`
+    <h3>${id?"Edit guide":"New night guide"}</h3>
+    <div class="field"><label>Name</label><input id="gName" value="${esc(g.name)}" placeholder="Stairway night guide"></div>
+    <div class="field"><label>Room to light</label>
+      <select id="gRoom">${S.rooms.map(r=>`<option value="${r.id}" ${r.id===g.room?"selected":""}>${esc(r.name)}</option>`).join("")}</select></div>
+    <div class="duo">
+      <div class="field"><label>Active from</label><input id="gStart" type="time" value="${esc(g.start||"21:00")}"></div>
+      <div class="field"><label>Until</label><input id="gEnd" type="time" value="${esc(g.end||"06:30")}"></div>
+    </div>
+    <div class="lbl">Guide brightness — dim on purpose</div>
+    <input type="range" min="5" max="255" value="${g.bri||45}" id="gBri">
+    <div class="lbl">Guide color</div>
+    <div class="swatches">${sw.map(x=>`<div class="sw" data-ghex="${x}" style="background:${x};${JSON.stringify(hexRgb(x))===JSON.stringify(g.rgb)?"outline:2px solid var(--accent)":""}"></div>`).join("")}</div>
+    <div class="field" style="margin-top:12px"><label>Hold (seconds after motion)</label><input id="gHold" type="number" value="${g.hold||20}" min="3" max="600"></div>
+    <div class="note">Trigger it from any motion sensor by publishing anything to MQTT topic <code>liquid/motion/${slugify(g.name||"guide-name")}</code> (needs the hub). Or wire a $2 PIR straight to the WLED controller with its PIR usermod — that works with no hub at all. The hub only fires guides inside the active window.</div>
+    <div class="mrow">
+      ${id?`<button class="btn danger" id="gDel" style="margin-right:auto">Delete</button>`:""}
+      <button class="btn" id="gCancel">Cancel</button>
+      <button class="btn primary" id="gSave">Save</button>
+    </div>`);
+  let rgb=(g.rgb||[255,170,90]).slice();
+  document.querySelectorAll("[data-ghex]").forEach(el=>el.onclick=()=>{
+    rgb=hexRgb(el.dataset.ghex);
+    document.querySelectorAll("[data-ghex]").forEach(x=>x.style.outline="");
+    el.style.outline="2px solid var(--accent)";
+  });
+  $("#gCancel").onclick=closeModal;
+  if(id) $("#gDel").onclick=()=>{S.guides=S.guides.filter(x=>x.id!==id);store.save();closeModal();render();};
+  $("#gSave").onclick=()=>{
+    g.name=$("#gName").value.trim()||"Night guide";
+    g.room=$("#gRoom").value; g.start=$("#gStart").value||"21:00"; g.end=$("#gEnd").value||"06:30";
+    g.bri=+$("#gBri").value; g.rgb=rgb; g.hold=Math.max(3,+$("#gHold").value||20);
+    if(!id){ if(!S.guides) S.guides=[]; S.guides.push(g); }
+    store.save();closeModal();render();
+  };
+}
+
+/* ---------------- sound reactive (phone mic) ---------------- */
+const AUDIO={on:false,mode:"pulse",target:"all",sens:1.5,beatColor:true,hue:210,stream:null,ctx:null,an:null,buf:null,avg:0.02,lastBeat:0,timer:0};
+const NATIVE_SYNC = typeof LLNative!=="undefined" && typeof LLNative.setAudioSync==="function";
+const NATIVE_MIC = typeof LLNative!=="undefined" && typeof LLNative.micStart==="function";
+let NATLVL=0;
+window.__micLevel = v=>{ NATLVL=+v||0; };
+window.__micGranted = ()=>{ // Android permission granted mid-flow — resume automatically
+  soundStart().then(ok=>{ if(ok){ const b=$("#sndGo"); if(b)b.textContent="Stop"; toast("Listening — play something"); } });
+};
+function audioTargets(){
+  let ds=S.devices;
+  if(AUDIO.target!=="all"){
+    if(AUDIO.target.startsWith("g:")){const g=(S.groups||[]).find(x=>x.id===AUDIO.target.slice(2));ds=g?groupDevices(g):[];}
+    else {const r=S.rooms.find(x=>x.id===AUDIO.target);ds=r?roomDevices(r):[];}
+  }
+  return ds.filter(d=>d.demo||d.kind==="wled"||d.kind==="dmx");
+}
+async function soundStart(){
+  if(AUDIO.on) return true;
+  if(NATIVE_MIC){
+    let res="fail";
+    try{ res = (AUDIO.src==="media" && LLNative.mediaStart) ? LLNative.mediaStart() : LLNative.micStart(); }catch(e){}
+    if(res==="perm"){ toast("Allow the microphone in the Android prompt — it'll start on its own",1); return false; }
+    if(res!=="ok"){ toast(AUDIO.src==="media"?"Phone-audio capture isn't available on this device — use Microphone":"Couldn't open the mic",1); return false; }
+  }else{
+    try{
+      AUDIO.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+    }catch(e){ toast("Mic blocked by the browser — use the app, or serve over https",1); return false; }
+    AUDIO.ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const src=AUDIO.ctx.createMediaStreamSource(AUDIO.stream);
+    AUDIO.an=AUDIO.ctx.createAnalyser(); AUDIO.an.fftSize=512;
+    src.connect(AUDIO.an);
+    AUDIO.buf=new Uint8Array(AUDIO.an.frequencyBinCount);
+  }
+  AUDIO.on=true; AUDIO.avg=0.02;
+  if(NATIVE_SYNC){ try{LLNative.setAudioSync(AUDIO.mode==="reactive",AUDIO.sens,JSON.stringify(soundTargetsWled().map(d=>d.host)));}catch(e){} }
+  try{ if(navigator.wakeLock) navigator.wakeLock.request("screen"); }catch(e){}
+  AUDIO.timer=setInterval(soundTick,110);
+  $("#micBtn").classList.add("live");
+  if(!$("#modal").classList.contains("open")) render(); else throttle("bannerR",()=>{},0);
+  return true;
+}
+function soundStop(){
+  AUDIO.on=false; clearInterval(AUDIO.timer);
+  if(NATIVE_MIC){ try{LLNative.micStop();LLNative.mediaStop&&LLNative.mediaStop();}catch(e){} }
+  if(NATIVE_SYNC){ try{LLNative.setAudioSync(false,1,"[]");}catch(e){} }
+  try{AUDIO.stream&&AUDIO.stream.getTracks().forEach(t=>t.stop());}catch(e){}
+  try{AUDIO.ctx&&AUDIO.ctx.close();}catch(e){}
+  AUDIO.stream=null;AUDIO.ctx=null;
+  $("#micBtn").classList.remove("live");
+  toast("Sound mode off");
+  if(!$("#modal").classList.contains("open")) render();
+}
+function soundTick(){
+  if(!AUDIO.on) return;
+  if(AUDIO.mode==="reactive") return; // controllers react to the audio stream; nothing to push
+  let level;
+  if(NATIVE_MIC){
+    level=Math.min(1,NATLVL*3.0); // RMS → usable range
+  }else{
+    AUDIO.an.getByteFrequencyData(AUDIO.buf);
+    let sum=0; const n=Math.max(8,AUDIO.buf.length>>3);
+    for(let i=0;i<n;i++) sum+=AUDIO.buf[i];
+    level=(sum/n)/255;
+  }
+  AUDIO.avg=AUDIO.avg*0.93+level*0.07;
+  const now=Date.now();
+  if(level>Math.max(0.09,AUDIO.avg*1.45) && now-AUDIO.lastBeat>260){
+    AUDIO.lastBeat=now;
+    if(AUDIO.beatColor) AUDIO.hue=(AUDIO.hue+47)%360;
+  }
+  const bri=Math.max(6,Math.min(255,Math.round(level*AUDIO.sens*340)));
+  const rgb=hsvToRgb(AUDIO.hue,1,1);
+  audioTargets().forEach(d=>{
+    const l=L(d); l.on=true; l.bri=bri; l.rgb=rgb.slice(); l.status="live";
+    if(d.demo) return;
+    if(d.kind==="wled") wledSet(d,{on:true,bri},{fx:0,col:[rgb]});
+    else if(d.kind==="dmx") dmxSend(d);
+  });
+  refreshGlow();
+}
+function soundTargetsWled(){ return audioTargets().filter(d=>d.kind==="wled"&&!d.demo); }
+async function loadFxData(d){ // WLED effect metadata → which effects are sound-capable
+  const l=L(d); if(l.fxdata) return l.fxdata;
+  try{
+    if(!(l.effects||[]).length) await wledPull(d);
+    const r=await fetch(wledBase(d)+"/json/fxdata",{signal:AbortSignal.timeout(4000)});
+    l.fxdata=await r.json();
+  }catch(e){ l.fxdata=[]; }
+  return l.fxdata;
+}
+function soundFlags(meta){ // metadata "params;colors;palettes;flags;defaults" — flags carry v (volume) / f (frequency)
+  const f=(String(meta||"").split(";")[3]||"");
+  return {v:/v/.test(f),f:/f/.test(f)};
+}
+function soundModal(){
+  const wTargets=soundTargetsWled();
+  modal(`
+    <h3>Sound</h3>
+    <div class="seg" id="sndMode">
+      <button data-mode="pulse" class="${AUDIO.mode!=="reactive"?"active":""}">Pulse any light</button>
+      <button data-mode="reactive" class="${AUDIO.mode==="reactive"?"active":""}">Sound effects</button>
+    </div>
+    ${(typeof LLNative!=="undefined"&&LLNative.mediaStart)?`<div class="seg" id="sndSrc"><button data-src="mic" class="${AUDIO.src!=="media"?"active":""}">Microphone</button><button data-src="media" class="${AUDIO.src==="media"?"active":""}">Phone audio</button></div>`:""}
+    <div class="field"><label>Target</label>
+      <select id="sndTarget">
+        <option value="all" ${AUDIO.target==="all"?"selected":""}>All lights</option>
+        ${S.rooms.map(r=>`<option value="${r.id}" ${AUDIO.target===r.id?"selected":""}>${esc(r.name)}</option>`).join("")}
+        ${(S.groups||[]).map(g=>`<option value="g:${g.id}" ${AUDIO.target==="g:"+g.id?"selected":""}>Synced: ${esc(g.name)}</option>`).join("")}
+      </select></div>
+    <div class="lbl">Sensitivity</div>
+    <input type="range" min="5" max="35" value="${Math.round(AUDIO.sens*10)}" id="sndSens">
+    <div id="pulseOpts" style="${AUDIO.mode==="reactive"?"display:none":""}">
+      <div class="checkline" style="border:0"><input type="checkbox" id="sndBeat" ${AUDIO.beatColor?"checked":""}><span>Change color on beats</span></div>
+      <div class="note">The app pulses brightness and color from the phone's audio. Works with any WLED or DMX light, any effect.</div>
+    </div>
+    <div id="reactOpts" style="${AUDIO.mode==="reactive"?"":"display:none"}">
+      <div class="note" style="margin:6px 0 4px">These effects are built to react to sound. ${NATIVE_SYNC?"The app streams the phone's audio to the controllers, so they react even with no microphone wired to them.":"In a browser the controllers need their own mic or audio sync; the app version streams phone audio to them."}</div>
+      <div id="sndFx" class="fxlist" style="grid-template-columns:1fr"><div class="note">Reading effect list…</div></div>
+      <div class="lbl">Controllers</div>
+      <div id="sndStatus"><div class="note">Checking…</div></div>
+      ${NATIVE_SYNC?`<button class="btn small" id="sndEnableRx" style="margin-top:10px;width:100%">Turn on audio receive &amp; reboot lights that need it</button>
+      <div class="note">One-time setup per controller (WLED 0.14+). Enabling requires a reboot — the app does it and re-checks. Lights go dark for about ten seconds.</div>`:""}
+    </div>
+    <div class="mrow">
+      <button class="btn" id="sndClose">Close</button>
+      <button class="btn primary" id="sndGo">${AUDIO.on?"Stop":"Start"}</button>
+    </div>`);
+  document.querySelectorAll("#sndMode [data-mode]").forEach(b=>b.onclick=()=>{
+    if(AUDIO.on) soundStop();
+    AUDIO.mode=b.dataset.mode; document.querySelectorAll("#sndMode button").forEach(x=>x.classList.toggle("active",x===b));
+    $("#pulseOpts").style.display=AUDIO.mode==="reactive"?"none":""; $("#reactOpts").style.display=AUDIO.mode==="reactive"?"":"none";
+    $("#sndGo").textContent="Start"; if(AUDIO.mode==="reactive"){ renderSoundFx(); renderStatus(); }
+  });
+  document.querySelectorAll("#sndSrc [data-src]").forEach(b=>b.onclick=()=>{
+    if(AUDIO.on) soundStop();
+    AUDIO.src=b.dataset.src; document.querySelectorAll("#sndSrc button").forEach(x=>x.classList.toggle("active",x===b));
+    $("#sndGo").textContent="Start";
+  });
+  $("#sndTarget").onchange=e=>{AUDIO.target=e.target.value; if(AUDIO.mode==="reactive"){ renderSoundFx(); renderStatus(); } if(NATIVE_SYNC&&AUDIO.on) try{LLNative.setAudioSync(AUDIO.mode==="reactive",AUDIO.sens,JSON.stringify(soundTargetsWled().map(d=>d.host)));}catch(x){}};
+  $("#sndSens").oninput=e=>{AUDIO.sens=+e.target.value/10; if(NATIVE_SYNC&&AUDIO.on) try{LLNative.setAudioSync(AUDIO.mode==="reactive",AUDIO.sens,JSON.stringify(soundTargetsWled().map(d=>d.host)));}catch(x){}};
+  if($("#sndBeat")) $("#sndBeat").onchange=e=>AUDIO.beatColor=e.target.checked;
+  $("#sndClose").onclick=()=>{closeModal();render();};
+  $("#sndGo").onclick=async()=>{
+    if(AUDIO.on){ soundStop(); $("#sndGo").textContent="Start"; }
+    else if(await soundStart()){ $("#sndGo").textContent="Stop"; toast(AUDIO.mode==="reactive"?"Streaming audio to the lights":"Listening — play something"); }
+  };
+  async function audioStatus(d){ // reads the usermod config on the controller
+    try{
+      const r=await fetch(wledBase(d)+"/json/cfg",{signal:AbortSignal.timeout(4000)});
+      const j=await r.json(); const ar=(j.um||{}).AudioReactive;
+      if(!ar) return {present:false};
+      const mode=(ar.sync||{}).mode|0;
+      return {present:true,enabled:!!ar.enabled,recv:!!(mode&2),mode};
+    }catch(e){ return {present:null}; }
+  }
+  async function renderStatus(){
+    const box=$("#sndStatus"); if(!box) return;
+    const ts=soundTargetsWled();
+    if(!ts.length){ box.innerHTML=`<div class="note">No WLED lights in the target.</div>`; return; }
+    const rows=await Promise.all(ts.map(async d=>{
+      const s=await audioStatus(d);
+      let txt, ok=false;
+      if(s.present===null) txt="offline";
+      else if(!s.present) txt="no Sound Reactive in this firmware";
+      else if(s.enabled&&s.recv){ txt="ready — receiving audio"; ok=true; }
+      else if(s.enabled) txt="on, but sync not set to receive";
+      else txt="Sound Reactive is off";
+      return `<div class="checkline"><span class="dot ${ok?"live":"err"}"></span><span style="flex:1"><b>${esc(d.name)}</b><br><span class="note" style="margin:0">${txt}</span></span></div>`;
+    }));
+    box.innerHTML=rows.join("");
+  }
+  if($("#sndEnableRx")) $("#sndEnableRx").onclick=async()=>{
+    const ts=soundTargetsWled(); if(!ts.length) return toast("No WLED lights in the target",1);
+    $("#sndEnableRx").disabled=true; $("#sndEnableRx").textContent="Working…";
+    let fixed=0, rebooting=[];
+    for(const d of ts){
+      const s=await audioStatus(d);
+      if(s.present===false||s.present===null) continue;
+      if(s.enabled&&s.recv) continue;
+      try{
+        const r=await fetch(wledBase(d)+"/json/cfg",{method:"POST",headers:{"Content-Type":"application/json"},
+          body:JSON.stringify({um:{AudioReactive:{enabled:true,sync:{port:11988,mode:2}}}}),signal:AbortSignal.timeout(5000)});
+        if(!r.ok) continue;
+        fixed++; rebooting.push(d);
+      }catch(e){}
+    }
+    for(const d of rebooting){ try{ await fetch(wledBase(d)+"/json/state",{method:"POST",headers:{"Content-Type":"application/json"},body:'{"rb":true}',signal:AbortSignal.timeout(3000)}); }catch(e){} }
+    if(fixed){
+      toast(`Rebooting ${fixed} light${fixed>1?"s":""} with audio receive on…`);
+      $("#sndEnableRx").textContent="Rebooting… re-checking in 12s";
+      setTimeout(async()=>{ await renderStatus(); $("#sndEnableRx").disabled=false; $("#sndEnableRx").textContent="Turn on audio receive & reboot lights that need it"; toast("Re-checked"); },12000);
+    } else {
+      $("#sndEnableRx").disabled=false; $("#sndEnableRx").textContent="Turn on audio receive & reboot lights that need it";
+      toast("Nothing to change — already set, or firmware lacks Sound Reactive");
+    }
+  };
+  async function renderSoundFx(){
+    const box=$("#sndFx"); if(!box) return;
+    const ts=soundTargetsWled();
+    if(!ts.length){ box.innerHTML=`<div class="note">${audioTargets().some(d=>d.demo)?"Demo lights: any effect works with Pulse mode.":"No WLED lights in the target."}</div>`; return; }
+    box.innerHTML=`<div class="note">Reading effect list…</div>`;
+    const seen=new Map();
+    for(const d of ts){
+      const meta=await loadFxData(d); const names=L(d).effects||[];
+      names.forEach((n,i)=>{ const fl=soundFlags(meta[i]); if(fl.v||fl.f) seen.set(n,{v:fl.v,f:fl.f}); });
+    }
+    if(!seen.size){ box.innerHTML=`<div class="note">No sound-reactive effects reported — these controllers may be built without Sound Reactive. Pulse mode still works.</div>`; return; }
+    box.innerHTML=[...seen.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([n,fl])=>`<button class="fx" data-sfx="${esc(n)}"><span style="opacity:.6;margin-right:8px">${fl.f?"♫":"♪"}</span>${esc(n)}</button>`).join("");
+    box.querySelectorAll("[data-sfx]").forEach(b=>b.onclick=async()=>{
+      const name=b.dataset.sfx;
+      for(const d of ts){ const idx=(L(d).effects||[]).indexOf(name); if(idx>=0) setEffect(d,idx); }
+      box.querySelectorAll(".fx").forEach(x=>x.classList.toggle("active",x===b));
+      toast(`${name} on ${ts.length} light${ts.length>1?"s":""}`);
+      if(!AUDIO.on){ AUDIO.mode="reactive"; if(await soundStart()) $("#sndGo").textContent="Stop"; }
+    });
+  }
+  if(AUDIO.mode==="reactive"){ renderSoundFx(); renderStatus(); }
+}
+$("#micBtn").onclick=soundModal;
+
+/* ---------------- sun + schedules ---------------- */
+function sunTimes(lat,lng,d){
+  const rad=Math.PI/180;
+  const n=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5);
+  const lngHour=lng/15;
+  const calc=rising=>{
+    const t=n+((rising?6:18)-lngHour)/24;
+    const M=(0.9856*t)-3.289;
+    let Lx=M+(1.916*Math.sin(M*rad))+(0.020*Math.sin(2*M*rad))+282.634; Lx=(Lx+360)%360;
+    let RA=Math.atan(0.91764*Math.tan(Lx*rad))/rad; RA=(RA+360)%360;
+    RA+=(Math.floor(Lx/90)*90-Math.floor(RA/90)*90); RA/=15;
+    const sinDec=0.39782*Math.sin(Lx*rad), cosDec=Math.cos(Math.asin(sinDec));
+    const cosH=(Math.cos(90.833*rad)-(sinDec*Math.sin(lat*rad)))/(cosDec*Math.cos(lat*rad));
+    if(cosH>1||cosH<-1) return null;
+    let H=rising?360-Math.acos(cosH)/rad:Math.acos(cosH)/rad; H/=15;
+    const T=H+RA-(0.06571*t)-6.622;
+    let UT=(T-lngHour)%24; if(UT<0)UT+=24;
+    const res=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));
+    res.setUTCMinutes(Math.round(UT*60));
+    return res;
+  };
+  return {sunrise:calc(true),sunset:calc(false)};
+}
+function homeLatLng(){
+  const lat=parseFloat(S.lat), lng=parseFloat(S.lng);
+  return [isNaN(lat)?28.8:lat, isNaN(lng)?-82.6:lng]; // defaults to Homosassa area
+}
+function scheduleMinute(sc,date){
+  if(sc.when.type==="time"){const [h,m]=String(sc.when.at||"18:00").split(":");return (+h)*60+(+m||0);}
+  const [lat,lng]=homeLatLng();
+  const st=sunTimes(lat,lng,date);
+  const base=sc.when.type==="sunset"?st.sunset:st.sunrise;
+  if(!base) return null;
+  return base.getHours()*60+base.getMinutes()+(sc.when.offset||0);
+}
+function runAction(a){
+  if(!a) return;
+  if(a.scene){const s=S.scenes.find(x=>x.name.toLowerCase()===String(a.scene).toLowerCase());if(s)applyScene(s);return;}
+  if(a.all){S.devices.forEach(d=>setPower(d,String(a.all)==="on",true));render();return;}
+  if(a.room){
+    const r=S.rooms.find(x=>x.name.toLowerCase()===String(a.room).toLowerCase()||x.id===a.room); if(!r) return;
+    roomDevices(r).forEach(d=>{
+      if(a.on===false){setPower(d,false,true);return;}
+      if(a.bri!==undefined)setBri(d,a.bri);
+      if(a.rgb)setColor(d,a.rgb.slice());
+      setPower(d,true,true);
+    });
+    render();
+  }
+}
+function schedWhenLabel(sc){
+  if(sc.when.type==="time") return "at "+(sc.when.at||"18:00");
+  const off=sc.when.offset||0;
+  return (sc.when.type==="sunset"?"sunset":"sunrise")+(off?` ${off>0?"+":"−"}${Math.abs(off)}m`:"");
+}
+function schedActionLabel(a){
+  if(a.scene) return "Scene: "+a.scene;
+  if(a.all) return "All "+a.all;
+  if(a.room) return (a.on===false?"Off: ":"On: ")+a.room;
+  return "?";
+}
+const DAYS=["S","M","T","W","T","F","S"];
+const schedFired={};
+setInterval(()=>{
+  if(HUB || !S.schedules || !S.schedules.length || S.demo) return; // hub fires them when present
+  const now=new Date(), t=now.getHours()*60+now.getMinutes(), day=now.getDay(), key=now.toDateString();
+  S.schedules.forEach(sc=>{
+    if(sc.enabled===false) return;
+    if(sc.days&&sc.days.length&&!sc.days.includes(day)) return;
+    const ft=scheduleMinute(sc,now); if(ft==null) return;
+    const k=sc.id+key;
+    if(t===ft && !schedFired[k]){ schedFired[k]=true; runAction(sc.action); toast(`Schedule fired — ${schedActionLabel(sc.action)}`); }
+  });
+},20000);
+function scheduleModal(id){
+  const sc = id ? S.schedules.find(x=>x.id===id)
+               : {id:uid(),when:{type:"sunset",offset:0,at:"18:00"},days:[],action:{scene:(S.scenes[0]||{}).name},enabled:true};
+  if(!sc) return;
+  const act=sc.action||{};
+  const mode = act.scene!==undefined?"scene":act.all!==undefined?"all":(act.on===false?"roomoff":"roomon");
+  modal(`
+    <h3>${id?"Edit schedule":"New schedule"}</h3>
+    <div class="field"><label>When</label>
+      <select id="scWhen">
+        <option value="sunset" ${sc.when.type==="sunset"?"selected":""}>At sunset</option>
+        <option value="sunrise" ${sc.when.type==="sunrise"?"selected":""}>At sunrise</option>
+        <option value="time" ${sc.when.type==="time"?"selected":""}>At a set time</option>
+      </select></div>
+    <div class="duo">
+      <div class="field" id="fOff"><label>Offset (minutes, ±)</label><input id="scOff" type="number" value="${sc.when.offset||0}"></div>
+      <div class="field" id="fAt" style="display:none"><label>Time</label><input id="scAt" type="time" value="${esc(sc.when.at||"18:00")}"></div>
+    </div>
+    <div class="lbl">Days (none = every day)</div>
+    <div class="swatches" id="scDays">${DAYS.map((n,i)=>`<button type="button" class="fx ${ (sc.days||[]).includes(i)?"active":""}" data-day="${i}" style="width:38px;text-align:center">${n}</button>`).join("")}</div>
+    <div class="field" style="margin-top:12px"><label>Do</label>
+      <select id="scMode">
+        <option value="scene" ${mode==="scene"?"selected":""}>Apply a scene</option>
+        <option value="roomon" ${mode==="roomon"?"selected":""}>Turn a room on</option>
+        <option value="roomoff" ${mode==="roomoff"?"selected":""}>Turn a room off</option>
+        <option value="all" ${mode==="all"?"selected":""}>All lights off</option>
+      </select></div>
+    <div class="field" id="fScene"><label>Scene</label>
+      <select id="scScene">${S.scenes.map(s=>`<option ${act.scene===s.name?"selected":""}>${esc(s.name)}</option>`).join("")||"<option disabled>No scenes saved yet</option>"}</select></div>
+    <div class="field" id="fRoom" style="display:none"><label>Room</label>
+      <select id="scRoom">${S.rooms.map(r=>`<option value="${esc(r.name)}" ${act.room===r.name?"selected":""}>${esc(r.name)}</option>`).join("")}</select></div>
+    <div class="note">Runs on the hub (works with phones asleep). Without a hub it fires while the app is open. Sunset/sunrise use the location in Setup.</div>
+    <div class="mrow">
+      ${id?`<button class="btn danger" id="scDel" style="margin-right:auto">Delete</button>`:""}
+      <button class="btn" id="scCancel2">Cancel</button>
+      <button class="btn primary" id="scSave2">Save</button>
+    </div>`);
+  const days=new Set(sc.days||[]);
+  const sync=()=>{
+    const w=$("#scWhen").value, m=$("#scMode").value;
+    $("#fAt").style.display=w==="time"?"":"none";
+    $("#fOff").style.display=w==="time"?"none":"";
+    $("#fScene").style.display=m==="scene"?"":"none";
+    $("#fRoom").style.display=(m==="roomon"||m==="roomoff")?"":"none";
+  };
+  sync();
+  $("#scWhen").onchange=sync; $("#scMode").onchange=sync;
+  document.querySelectorAll("#scDays [data-day]").forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.day; days.has(i)?days.delete(i):days.add(i); b.classList.toggle("active");
+  });
+  $("#scCancel2").onclick=closeModal;
+  if(id) $("#scDel").onclick=()=>{S.schedules=S.schedules.filter(x=>x.id!==id);store.save();closeModal();render();};
+  $("#scSave2").onclick=()=>{
+    const w=$("#scWhen").value, m=$("#scMode").value;
+    sc.when = w==="time" ? {type:"time",at:$("#scAt").value||"18:00"} : {type:w,offset:+$("#scOff").value||0};
+    sc.days=[...days].sort();
+    if(m==="scene"){const n=$("#scScene").value;if(!n)return toast("Save a scene first",1);sc.action={scene:n};}
+    else if(m==="all") sc.action={all:"off"};
+    else sc.action={room:$("#scRoom").value,on:m==="roomon"};
+    if(!id){if(!S.schedules)S.schedules=[];S.schedules.push(sc);}
+    store.save();closeModal();render();
+  };
+}
+
+/* ---------------- live state over WebSocket ---------------- */
+const WS={};
+function wsEnsure(){
+  const hosts={};
+  S.devices.filter(d=>d.kind==="wled"&&!d.demo).forEach(d=>{(hosts[d.host]=hosts[d.host]||[]).push(d);});
+  Object.keys(hosts).forEach(host=>{
+    const cur=WS[host];
+    if(cur && cur.readyState<=1) return;
+    try{
+      const w=new WebSocket(`ws://${host.replace(/^https?:\/\//,"").replace(/\/$/,"")}/ws`);
+      w.binaryType="arraybuffer";
+      WS[host]=w;
+      w.onopen=()=>{ if(PEEK.host===host){ try{w.send('{"lv":true}');}catch(e){} } };
+      w.onmessage=ev=>{
+        if(ev.data instanceof ArrayBuffer){ peekFrame(host,new Uint8Array(ev.data)); return; }
+        try{
+          const j=JSON.parse(ev.data);
+          (hosts[host]||S.devices.filter(d=>d.kind==="wled"&&d.host===host)).forEach(d=>ingestWled(d,j));
+          throttle("wsui",()=>{ if(!sheetDev) refreshGlow(); },150);
+        }catch(e){}
+      };
+      w.onclose=()=>{ if(WS[host]===w) delete WS[host]; };
+      w.onerror=()=>{ try{w.close();}catch(e){} };
+    }catch(e){}
+  });
+  Object.keys(WS).forEach(h=>{ if(!hosts[h]){ try{WS[h].close();}catch(e){} delete WS[h]; } });
+}
+
+function segmentsModal(id){
+  const d=S.devices.find(x=>x.id===id); if(!d) return;
+  modal(`
+    <h3>Segments — ${esc(d.name)}</h3>
+    <div class="note" style="margin:0 0 10px">Segments carve one controller into independent zones — stair treads vs. handrail, shelf vs. cove — each controllable as its own light in rooms and scenes.</div>
+    <div id="segList"><div class="note">Reading segments from the controller…</div></div>
+    <div class="lbl" style="margin-top:16px">Create a new segment on the controller</div>
+    <div class="field"><label>Name</label><input id="sgName" placeholder="Handrail"></div>
+    <div class="duo">
+      <div class="field"><label>First LED</label><input id="sgStart" type="number" value="0" min="0"></div>
+      <div class="field"><label>Last LED (exclusive)</label><input id="sgStop" type="number" value="30" min="1"></div>
+    </div>
+    <div class="mrow">
+      <button class="btn" id="sgClose">Close</button>
+      <button class="btn primary" id="sgCreate">Create segment</button>
+    </div>`);
+  $("#sgClose").onclick=closeModal;
+  let segs=[];
+  const rend=()=>{
+    $("#segList").innerHTML = segs.length ? segs.map(s=>{
+      const exists=S.devices.some(x=>x.kind==="wled"&&x.host===d.host&&x.seg===s.id);
+      return `<div class="checkline">
+        <span style="flex:1"><b>S${s.id} · ${esc(s.n||("Segment "+s.id))}</b><br>
+        <span class="note" style="margin:0">LEDs ${s.start}–${s.stop-1}</span></span>
+        ${exists?`<span class="chip wled">added</span>`:`<button class="btn small primary" data-sgadd="${s.id}">Add as light</button>`}
+      </div>`;
+    }).join("") : `<div class="note">Only one default segment — create zones below, or set them up in the WLED panel.</div>`;
+    document.querySelectorAll("[data-sgadd]").forEach(b=>b.onclick=()=>{
+      const s=segs.find(x=>x.id===+b.dataset.sgadd);
+      const nd={id:uid(),kind:"wled",name:`${d.name} · ${s.n||"S"+s.id}`,host:d.host,seg:s.id,demo:d.demo};
+      S.devices.push(nd);
+      live[nd.id]=Object.assign({},L(d),{fx:0});
+      store.save(); rend(); toast(`Added “${nd.name}” — find it under Lights`);
+    });
+  };
+  const load=()=>{
+    if(d.demo){
+      segs=[{id:0,start:0,stop:60,n:"Lower flight"},{id:1,start:60,stop:120,n:"Upper flight"}];
+      return rend();
+    }
+    fetch(wledBase(d)+"/json/state",{signal:AbortSignal.timeout(4000)})
+      .then(r=>r.json())
+      .then(j=>{segs=(j.seg||[]).filter(s=>s&&s.stop>s.start).map(s=>({id:s.id,start:s.start,stop:s.stop,n:s.n}));rend();})
+      .catch(()=>{$("#segList").innerHTML=`<div class="note">Couldn't reach the controller.</div>`;});
+  };
+  load();
+  $("#sgCreate").onclick=()=>{
+    const name=$("#sgName").value.trim()||undefined;
+    const start=Math.max(0,+$("#sgStart").value||0), stop=Math.max(start+1,+$("#sgStop").value||start+1);
+    const nextId=segs.length?Math.max(...segs.map(s=>s.id))+1:1;
+    if(d.demo){segs.push({id:nextId,start,stop,n:name});rend();return toast("Segment created (demo)");}
+    wledPush(d,{seg:[{id:nextId,start,stop,...(name?{n:name}:{}),on:true}]})
+      .then(()=>{toast("Segment created on controller");setTimeout(load,600);});
+  };
+}
+
+/* ---------------- modals ---------------- */
+function modal(html){$("#mbox").innerHTML=html;$("#modal").classList.add("open");}
+function closeModal(){$("#modal").classList.remove("open");}
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal"){scanAbort=true;closeModal();}});
+
+function addDeviceModal(){
+  modal(`
+    <h3>Add a light</h3>
+    <div class="seg"><button class="active" data-k="wled">WLED</button><button data-k="govee">Govee</button><button data-k="dmx">DMX</button></div>
+    <div id="wledForm">
+      <div class="field"><label>Name</label><input id="fName" placeholder="Lanai strip"></div>
+      <div class="field"><label>IP or hostname</label><input id="fHost" placeholder="192.168.1.50"></div>
+      <div class="note">Tip: give each WLED controller a DHCP reservation so the IP never moves.</div>
+    </div>
+    <div id="goveeForm" style="display:none">
+      <div class="note" style="margin:0">Govee lights import from your account: set the API key in <b>Setup</b>, then tap <b>Import Govee devices</b> there.</div>
+    </div>
+    <div id="dmxForm" style="display:none">
+      <div class="field"><label>Name</label><input id="dName" placeholder="Patio wash"></div>
+      <div class="field"><label>Universe</label><input id="dUni" type="number" value="1" min="1" max="63999"></div>
+      <div class="field"><label>Start channel</label><input id="dStart" type="number" value="1" min="1" max="510"></div>
+      <div class="field"><label>RGB pixels</label><input id="dCount" type="number" value="1" min="1" max="170"></div>
+      <div class="note">Sent as E1.31 (sACN) multicast by the hub. Works with WLED in E1.31 receive mode, DMX gateways, or any sACN fixture.${HUB?"":" <b>Hub not detected</b> — DMX output needs the ESP32/Pi hub."}</div>
+    </div>
+    <div class="mrow"><button class="btn" id="mCancel">Cancel</button><button class="btn primary" id="mAdd">Add</button></div>`);
+  let kind="wled";
+  document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{
+    kind=b.dataset.k;
+    document.querySelectorAll(".seg button").forEach(x=>x.classList.toggle("active",x===b));
+    $("#wledForm").style.display=kind==="wled"?"block":"none";
+    $("#goveeForm").style.display=kind==="govee"?"block":"none";
+    $("#dmxForm").style.display=kind==="dmx"?"block":"none";
+    $("#mAdd").style.display=kind==="govee"?"none":"";
+  });
+  $("#mCancel").onclick=closeModal;
+  $("#mAdd").onclick=()=>{
+    if(kind==="dmx"){
+      const name=$("#dName").value.trim();
+      if(!name) return toast("Name required",1);
+      const d={id:uid(),kind:"dmx",name,universe:Math.max(1,+$("#dUni").value||1),start:Math.max(1,+$("#dStart").value||1),count:Math.min(170,Math.max(1,+$("#dCount").value||1))};
+      S.devices.push(d);store.save();closeModal();render();
+      return;
+    }
+    const name=$("#fName").value.trim(),host=$("#fHost").value.trim();
+    if(!name||!host) return toast("Name and IP required",1);
+    const d={id:uid(),kind:"wled",name,host};
+    S.devices.push(d);store.save();closeModal();render();
+    wledPull(d).then(render).catch(()=>{L(d).status="err";toast(`${name}: not reachable at ${host}`,1);render();});
+  };
+}
+
+function editDeviceModal(id){
+  const d=S.devices.find(x=>x.id===id); if(!d) return;
+  modal(`
+    <h3>Edit ${esc(d.name)}</h3>
+    <div class="field"><label>Name</label><input id="eName" value="${esc(d.name)}"></div>
+    ${d.kind==="wled"?`<div class="field"><label>IP or hostname</label><input id="eHost" value="${esc(d.host)}"></div>
+      <div class="lbl" style="margin-top:4px">Device setup (WLED's own pages)</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px">
+        <a class="btn small" href="http://${esc(d.host)}/" target="_blank" rel="noopener">Open panel</a>
+        <a class="btn small" href="http://${esc(d.host)}/settings/leds" target="_blank" rel="noopener">LED config</a>
+        <a class="btn small" href="http://${esc(d.host)}/settings/sync" target="_blank" rel="noopener">Sync / E1.31</a>
+        <a class="btn small" href="http://${esc(d.host)}/settings/wifi" target="_blank" rel="noopener">WiFi</a>
+      </div>
+      <div class="note" style="margin:0 0 8px">If the controller has a settings PIN, WLED asks for it there.</div>
+      ${d.seg===undefined?`<div class="mrow" style="justify-content:flex-start;margin-top:0"><button class="btn" id="eSegs" type="button">Segments…</button></div>`:`<div class="note" style="margin:0 0 8px">This light is segment ${d.seg} of the controller at ${esc(d.host)}.</div>`}`:""}
+    ${d.kind==="dmx"?`
+      <div class="duo">
+        <div class="field"><label>Universe</label><input id="eUni" type="number" value="${d.universe||1}"></div>
+        <div class="field"><label>Start ch</label><input id="eStart" type="number" value="${d.start||1}"></div>
+      </div>
+      <div class="field"><label>RGB pixels</label><input id="eCount" type="number" value="${d.count||1}"></div>`:""}
+    <div class="mrow"><button class="btn" id="eCancel">Cancel</button><button class="btn primary" id="eSave">Save</button></div>`);
+  $("#eCancel").onclick=closeModal;
+  if($("#eSegs")) $("#eSegs").onclick=()=>{closeModal();segmentsModal(d.id);};
+  $("#eSave").onclick=()=>{
+    d.name=$("#eName").value.trim()||d.name;
+    if(d.kind==="wled"){const h=$("#eHost").value.trim();if(h&&h!==d.host){d.host=h;delete live[d.id];wledPull(d).then(()=>renderLite()).catch(()=>{L(d).status="err";renderLite();});}}
+    if(d.kind==="dmx"){d.universe=Math.max(1,+$("#eUni").value||1);d.start=Math.max(1,+$("#eStart").value||1);d.count=Math.min(170,Math.max(1,+$("#eCount").value||1));}
+    store.save();closeModal();render();
+  };
+}
+
+function roomModal(roomId){
+  const r=roomId?S.rooms.find(x=>x.id===roomId):{id:uid(),name:"",members:[],img:""};
+  modal(`
+    <h3>${roomId?"Edit room":"New room"}</h3>
+    <div class="field"><label>Room name</label><input id="rName" value="${esc(r.name)}" placeholder="Front porch"></div>
+    <div class="field"><label>Icon</label>
+      <div class="iconpick">${Object.keys(ICONS).map(k=>`<button type="button" data-icon="${k}" class="${(r.icon||guessIcon(r.name))===k?"active":""}">${ICON(k)}</button>`).join("")}</div>
+    </div>
+    <div class="field"><label>Room photo (optional — replaces the icon)</label>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <div id="rImgPrev" style="width:84px;height:56px;border-radius:10px;border:1px solid var(--line);background:${r.img?`url('${esc(r.img)}') center/cover`:"var(--surface-2)"};flex:none"></div>
+        <button class="btn small" id="rPick" type="button">Camera / gallery</button>
+        <button class="btn small" id="rImgClear" type="button" ${r.img?"":"style='display:none'"}>Remove</button>
+        <input type="file" id="rFile" accept="image/*" style="display:none">
+      </div>
+    </div>
+    <div class="field"><label>…or photo URL</label><input id="rImg" value="${esc((r.img||"").startsWith("data:")?"":(r.img||""))}" placeholder="https://…/room.jpg"></div>
+    <div class="field"><label>Lights in this room</label>
+      ${S.devices.length?S.devices.map(d=>`
+        <div class="checkline"><input type="checkbox" data-m="${d.id}" ${r.members.includes(d.id)?"checked":""}><span>${esc(d.name)}</span><span class="chip ${d.kind}" style="margin-left:auto">${d.kind}</span></div>`).join(""):`<div class="note">Add some devices first (Lights tab).</div>`}
+    </div>
+    <div class="mrow">
+      ${roomId?`<button class="btn danger" id="rDel" style="margin-right:auto">Delete</button>`:""}
+      <button class="btn" id="rCancel">Cancel</button>
+      <button class="btn primary" id="rSave">Save</button>
+    </div>`);
+  $("#rCancel").onclick=closeModal;
+  let pickedImg = (r.img||"").startsWith("data:") ? r.img : null;
+  let pickedIcon = r.icon||"";
+  document.querySelectorAll("[data-icon]").forEach(b=>b.onclick=()=>{pickedIcon=b.dataset.icon;document.querySelectorAll("[data-icon]").forEach(x=>x.classList.toggle("active",x===b));});
+  $("#rName").oninput=()=>{ if(!pickedIcon){const g=guessIcon($("#rName").value);document.querySelectorAll("[data-icon]").forEach(x=>x.classList.toggle("active",x.dataset.icon===g));} };
+  $("#rPick").onclick=()=>$("#rFile").click();
+  $("#rImgClear").onclick=()=>{pickedImg="";$("#rImg").value="";$("#rImgPrev").style.background="var(--surface-2)";$("#rImgClear").style.display="none";};
+  $("#rFile").onchange=()=>{
+    const f=$("#rFile").files[0]; if(!f) return;
+    const rd=new FileReader();
+    rd.onload=()=>{
+      const img=new Image();
+      img.onload=()=>{
+        const mx=900, sc=Math.min(1,mx/Math.max(img.width,img.height));
+        const cv=document.createElement("canvas");
+        cv.width=Math.round(img.width*sc); cv.height=Math.round(img.height*sc);
+        cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+        pickedImg=cv.toDataURL("image/jpeg",0.78);
+        $("#rImgPrev").style.background=`url('${pickedImg}') center/cover`;
+        $("#rImgClear").style.display="";
+      };
+      img.src=rd.result;
+    };
+    rd.readAsDataURL(f);
+  };
+  if(roomId) $("#rDel").onclick=()=>{S.rooms=S.rooms.filter(x=>x.id!==roomId);store.save();closeModal();view={name:"home"};render();};
+  $("#rSave").onclick=()=>{
+    r.name=$("#rName").value.trim()||"Room";
+    r.img = pickedImg!==null ? pickedImg : $("#rImg").value.trim();
+    r.icon = pickedIcon || guessIcon(r.name);
+    r.members=[...document.querySelectorAll("[data-m]")].filter(c=>c.checked).map(c=>c.dataset.m);
+    if(!roomId) S.rooms.push(r);
+    store.save();closeModal();render();
+  };
+}
+
+function sceneModal(){
+  if(!S.devices.length) return toast("Add some lights first",1);
+  modal(`
+    <h3>Save current look as a scene</h3>
+    <div class="field"><label>Scene name</label><input id="scName" placeholder="Movie night"></div>
+    <div class="note">Captures on/off, brightness, color, and effect for every light exactly as they are right now.</div>
+    <div class="mrow"><button class="btn" id="scCancel">Cancel</button><button class="btn primary" id="scOk">Save scene</button></div>`);
+  $("#scCancel").onclick=closeModal;
+  $("#scOk").onclick=()=>{
+    const n=$("#scName").value.trim(); if(!n) return toast("Give it a name",1);
+    captureScene(n);closeModal();render();toast(`Saved “${n}”`);
+  };
+}
+
+/* ---------------- bindings ---------------- */
+function bindMain(){
+  const m=$("#main");
+  if($("#back")) $("#back").onclick=()=>{view={name:"home"};render();};
+  if($("#addDev")) $("#addDev").onclick=addDeviceModal;
+  if($("#scanDev")) $("#scanDev").onclick=scanModal;
+  if($("#addRoom")) $("#addRoom").onclick=()=>roomModal(null);
+  if($("#scSave")) $("#scSave").onclick=sceneModal;
+  if($("#scEdit")) $("#scEdit").onclick=()=>{sceneEdit=!sceneEdit;render();};
+  if($("#demoBtn")) $("#demoBtn").onclick=loadDemo;
+  if($("#demoExit")) $("#demoExit").onclick=exitDemo;
+  if($("#nudgeRoom")) $("#nudgeRoom").onclick=()=>roomModal(null);
+  if($("#nudgeScene")) $("#nudgeScene").onclick=sceneModal;
+  if($("#addGuide")) $("#addGuide").onclick=()=>guideModal(null);
+  if($("#addSched")) $("#addSched").onclick=()=>scheduleModal(null);
+  m.querySelectorAll("[data-scedit]").forEach(el=>el.onclick=()=>scheduleModal(el.dataset.scedit));
+  m.querySelectorAll("[data-scarm]").forEach(el=>el.onclick=()=>{
+    const sc=S.schedules.find(x=>x.id===el.dataset.scarm);
+    sc.enabled=sc.enabled===false;store.save();render();
+  });
+  m.querySelectorAll("[data-gtest]").forEach(b=>b.onclick=()=>applyGuide(S.guides.find(g=>g.id===b.dataset.gtest),true));
+  m.querySelectorAll("[data-gedit]").forEach(el=>el.onclick=()=>guideModal(el.dataset.gedit));
+  m.querySelectorAll("[data-garm]").forEach(el=>el.onclick=()=>{
+    const g=S.guides.find(x=>x.id===el.dataset.garm);
+    g.armed=g.armed===false;store.save();render();
+  });
+  m.querySelectorAll("[data-scene]").forEach(el=>el.onclick=e=>{
+    if(e.target.dataset.scdel){S.scenes=S.scenes.filter(s=>s.id!==e.target.dataset.scdel);store.save();render();return;}
+    if(e.target.dataset.scfav){const s=S.scenes.find(x=>x.id===e.target.dataset.scfav);s.fav=!s.fav;store.save();render();return;}
+    if(!sceneEdit) applyScene(S.scenes.find(s=>s.id===el.dataset.scene));
+  });
+  m.querySelectorAll("#homeTabs [data-ht]").forEach(b=>b.onclick=()=>{HT=b.dataset.ht;render();});
+  if($("#listenStop")) $("#listenStop").onclick=()=>{soundStop();render();};
+  if($("#listenOpen")) $("#listenOpen").onclick=soundModal;
+  m.querySelectorAll(".sect.collapsible").forEach(el=>el.onclick=()=>{const k="sec-"+el.dataset.sec;PREF.set(k,PREF.get(k,"closed")==="open"?"closed":"open");render();});
+  m.querySelectorAll("[data-collapse]").forEach(b=>b.onclick=()=>{expandedRoom=null;render();});
+  m.querySelectorAll("[data-room]").forEach(el=>el.onclick=e=>{
+    if(e.target.closest("[data-roomtog]")) return;
+    expandedRoom = expandedRoom===el.dataset.room ? null : el.dataset.room;
+    render();
+    const panel=document.querySelector(".roompanel"); if(panel) setTimeout(()=>panel.scrollIntoView({behavior:"smooth",block:"nearest"}),60);
+  });
+  // sync groups
+  if($("#addGroup")) $("#addGroup").onclick=()=>groupModal(null);
+  if($("#syncAllW")) $("#syncAllW").onclick=()=>{
+    const ids=S.devices.filter(d=>d.kind==="wled"&&d.seg===undefined).map(d=>d.id);
+    if(!ids.length) return toast("No WLED lights to sync",1);
+    const g={id:uid(),name:"All WLED lights",members:ids,inStep:true};
+    S.groups=S.groups||[]; S.groups.push(g); store.save(); render(); groupInStep(g,true);
+    toast("Every WLED light now moves together");
+  };
+  m.querySelectorAll("[data-gredit]").forEach(el=>el.onclick=()=>groupModal(el.dataset.gredit));
+  m.querySelectorAll("[data-grtog]").forEach(el=>el.onclick=()=>{
+    const g=S.groups.find(x=>x.id===el.dataset.grtog), ds=groupDevices(g);
+    const target=!ds.some(d=>L(d).on);
+    const go=()=>{snapshotAll(`${g.name} ${target?"on":"off"}`);ds.forEach(d=>setPower(d,target,true));render();};
+    if(!target && offGuard(ds,go)) return;
+    go();
+  });
+  m.querySelectorAll("[data-grbri]").forEach(el=>el.oninput=()=>{
+    const g=S.groups.find(x=>x.id===el.dataset.grbri);
+    groupApply(g,d=>setBri(d,+el.value));
+    const p=el.parentElement.querySelector(".pct");if(p)p.textContent=Math.round(el.value/255*100)+"%";
+  });
+  m.querySelectorAll("[data-grcol]").forEach(el=>el.onclick=()=>{
+    const g=S.groups.find(x=>x.id===el.dataset.grcol), rgb=hexRgb(el.dataset.hex);
+    groupApply(g,d=>setColor(d,rgb.slice())); render();
+  });
+  m.querySelectorAll("[data-grfx]").forEach(el=>el.onclick=()=>groupEffect(S.groups.find(x=>x.id===el.dataset.grfx),el.dataset.fx));
+  m.querySelectorAll("[data-grfxpick]").forEach(el=>el.onclick=()=>groupFxPicker(S.groups.find(x=>x.id===el.dataset.grfxpick)));
+  m.querySelectorAll("[data-editroom]").forEach(b=>b.onclick=()=>roomModal(b.dataset.editroom));
+  m.querySelectorAll("[data-open]").forEach(el=>el.onclick=()=>openSheet(el.dataset.open));
+  m.querySelectorAll("[data-tog]").forEach(el=>el.onclick=()=>{
+    const d=S.devices.find(x=>x.id===el.dataset.tog);
+    const turningOff=L(d).on;
+    if(turningOff && offGuard([d],()=>setPower(d,false))) return;
+    setPower(d,!L(d).on);
+  });
+  m.querySelectorAll("[data-bri]").forEach(el=>el.oninput=()=>{const d=S.devices.find(x=>x.id===el.dataset.bri);setBri(d,+el.value);const p=el.parentElement.querySelector(".pct");if(p)p.textContent=Math.round(el.value/255*100)+"%";});
+  m.querySelectorAll("[data-roomtog]").forEach(el=>el.onclick=()=>{
+    const r=S.rooms.find(x=>x.id===el.dataset.roomtog),ds=roomDevices(r);
+    const target=!ds.some(d=>L(d).on);
+    const go=()=>{snapshotAll(`${r.name} ${target?"on":"off"}`);ds.forEach(d=>setPower(d,target,true));render();};
+    if(!target && offGuard(ds,go)) return;
+    go();
+  });
+  m.querySelectorAll("[data-roombri]").forEach(el=>el.oninput=()=>{
+    const r=S.rooms.find(x=>x.id===el.dataset.roombri);
+    roomDevices(r).forEach(d=>setBri(d,+el.value));
+    const p=el.parentElement.querySelector(".pct");if(p)p.textContent=Math.round(el.value/255*100)+"%";
+  });
+  m.querySelectorAll("[data-roomtemp]").forEach(el=>el.oninput=()=>{
+    const r=S.rooms.find(x=>x.id===el.dataset.roomtemp);
+    roomDevices(r).forEach(d=>setTemp(d,+el.value));
+  });
+  m.querySelectorAll("[data-roomcol]").forEach(el=>el.onclick=()=>{
+    const r=S.rooms.find(x=>x.id===el.dataset.roomcol),rgb=hexRgb(el.dataset.hex);
+    roomDevices(r).forEach(d=>setColor(d,rgb));render();
+  });
+  if($("#shStart")){
+    const showOn=u=>{$("#shareOff").style.display="none";$("#shareOn").style.display="block";$("#shUrl").textContent=u;};
+    try{const running=LLNative.shareUrl&&LLNative.shareUrl();if(running)showOn(running);}catch(e){}
+    $("#shStart").onclick=()=>{
+      try{
+        const u=LLNative.startShare();
+        if(!u)return toast("Couldn't start — is WiFi connected?",1);
+        showOn(u);
+      }catch(e){toast("Share needs the Android app build v1.2+",1);}
+    };
+    $("#shSend").onclick=()=>{try{LLNative.systemShare("Try my LED controller (same WiFi only): "+$("#shUrl").textContent);}catch(e){}};
+    $("#shStop").onclick=()=>{try{LLNative.stopShare();}catch(e){}render();toast("Sharing stopped");};
+  }
+  document.querySelectorAll("#themeSeg [data-theme]").forEach(b=>b.onclick=()=>{PREF.set("theme",b.dataset.theme);applyTheme();render();});
+  if($("#hapticsChk")) $("#hapticsChk").onchange=e=>PREF.set("haptics",e.target.checked?"on":"off");
+  if($("#hubConnect")) $("#hubConnect").onclick=async()=>{
+    S.hubUrl=$("#hubUrl").value.trim(); if($("#hubToken")) S.hubToken=$("#hubToken").value.trim(); store.save();
+    await detectHub();
+    if(HUB){ HUB_PROFILE=DB.active; toast(`Connected to ${HUB.hub} hub`); store.save(); }
+    else toast("No hub answered at that address",1);
+    render(); syncNative();
+  };
+  if($("#hubSave")) $("#hubSave").onclick=()=>{
+    const cfg={goveeKey:S.goveeKey,mqtt:{host:$("#mqHost").value.trim(),port:+$("#mqPort").value||1883,user:$("#mqUser").value.trim(),pass:$("#mqPass").value,topic:$("#mqTopic").value.trim()||"liquid"}};
+    fetch(hubBase()+"/api/config",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(cfg)})
+      .then(r=>toast(r.ok?"Hub config saved":"Hub rejected config",!r.ok)).catch(()=>toast("Hub unreachable",1));
+  };
+  if(HUB && $("#mqHost")) fetch(hubBase()+"/api/config").then(r=>r.json()).then(c=>{
+    const mq=c.mqtt||{};
+    $("#mqHost").value=mq.host||"";$("#mqPort").value=mq.port||1883;
+    $("#mqUser").value=mq.user||"";$("#mqTopic").value=mq.topic||"liquid";
+  }).catch(()=>{});
+  if($("#locSave")) $("#locSave").onclick=()=>{S.lat=$("#locLat").value.trim();S.lng=$("#locLng").value.trim();S.place="";store.save();toast("Location saved");render();};
+  if($("#locLookup")) $("#locLookup").onclick=async()=>{
+    const zip=$("#locZip").value.trim().replace(/[^0-9]/g,"").slice(0,5);
+    if(zip.length!==5) return toast("Enter a 5-digit ZIP",1);
+    $("#locStatus").textContent="Looking up…";
+    try{
+      const r=await fetch(`https://api.zippopotam.us/us/${zip}`,{signal:AbortSignal.timeout(6000)});
+      if(!r.ok) throw new Error("not found");
+      const j=await r.json(); const pl=(j.places||[])[0]; if(!pl) throw new Error("not found");
+      S.zip=zip; S.lat=(+pl.latitude).toFixed(4); S.lng=(+pl.longitude).toFixed(4);
+      S.place=`${pl["place name"]}, ${pl["state abbreviation"]}`;
+      store.save(); toast(`Location: ${S.place}`); render();
+    }catch(e){ $("#locStatus").textContent="Couldn't look that ZIP up (needs internet once). You can enter coordinates manually below."; }
+  };
+  if($("#gSave")) $("#gSave").onclick=()=>{
+    S.goveeKey=$("#gKey").value.trim();S.goveeProxy=$("#gProxy").value.trim();store.save();
+    if(HUB) fetch(hubBase()+"/api/config",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({goveeKey:S.goveeKey})}).catch(()=>{});
+    toast("Saved");
+  };
+  if($("#gSync")) $("#gSync").onclick=async()=>{
+    S.goveeKey=$("#gKey").value.trim();S.goveeProxy=$("#gProxy").value.trim();store.save();
+    if(!S.goveeKey) return toast("Enter your Govee API key first",1);
+    try{
+      const list=await goveeFetchDevices();let added=0;
+      list.forEach(g=>{if(S.devices.some(d=>d.mac===g.device))return;S.devices.push({id:uid(),kind:"govee",name:g.deviceName||g.sku,sku:g.sku,mac:g.device});added++;});
+      store.save();toast(added?`Imported ${added} Govee device${added>1?"s":""}`:`No new devices (found ${list.length})`);render();
+    }catch(e){toast(/Failed to fetch/.test(e.message)?"Blocked by CORS — deploy the proxy below and paste its URL":"Govee: "+e.message,1);}
+  };
+  if($("#expo")) $("#expo").onclick=()=>{
+    const blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});
+    const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="liquid-lighting-config.json";a.click();
+  };
+  if($("#impo")) $("#impo").onclick=()=>{
+    const inp=document.createElement("input");inp.type="file";inp.accept=".json";
+    inp.onchange=()=>{const rd=new FileReader();
+      rd.onload=()=>{try{S=Object.assign(newProfile(),sanitizeCfg(JSON.parse(rd.result)),{demo:false});DB.profiles[DB.active]=S;store.save();toast("Config imported");render();}catch(e){toast("Bad config file",1);}};
+      rd.readAsText(inp.files[0]);};
+    inp.click();
+  };
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{view={name:b.dataset.tab};sceneEdit=false;render();});
+$("#allOff").onclick=()=>{
+  const doOff=()=>{snapshotAll("All lights off");S.devices.forEach(d=>setPower(d,false,true));render();};
+  if(!offGuard(S.devices,doOff)) doOff();
+};
+
+/* ---------------- polling ---------------- */
+async function poll(){
+  wsEnsure(); // live state via WebSocket where possible
+  for(const d of S.devices.filter(x=>x.kind==="wled"&&!x.demo)){
+    if(WS[d.host]&&WS[d.host].readyState===1) continue; // socket is fresher than polling
+    try{await wledPull(d);}catch(e){L(d).status="err";}
+  }
+  if(!sheetDev) renderLite();
+}
+setInterval(()=>{if(document.visibilityState==="visible")poll();},10000);
+
+/* ---------------- demo comes alive ---------------- */
+// Demo devices running an effect animate their card glow in place, so the demo
+// home visibly breathes, flickers, and color-cycles instead of sitting there.
+function refreshGlow(){
+  document.querySelectorAll("[data-dev]").forEach(el=>{
+    const d=S.devices.find(x=>x.id===el.dataset.dev); if(!d) return;
+    const c=rgbCss(L(d).rgb);
+    el.style.setProperty("--c",c);
+    const sl=el.querySelector("[data-bri]");
+    if(sl) sl.style.setProperty("--track",`linear-gradient(90deg,var(--surface-2),${c})`);
+  });
+  document.querySelectorAll("[data-groupglow]").forEach(el=>{
+    const g=(S.groups||[]).find(x=>x.id===el.dataset.groupglow); if(!g) return;
+    const ds=groupDevices(g), rep=ds.find(x=>L(x).on)||ds[0];
+    if(rep) el.style.setProperty("--c",rgbCss(L(rep).rgb));
+  });
+  document.querySelectorAll("[data-roomglow]").forEach(el=>{
+    const r=S.rooms.find(x=>x.id===el.dataset.roomglow); if(!r) return;
+    const ds=roomDevices(r), rep=ds.find(x=>L(x).on)||ds[0];
+    if(rep) el.style.setProperty("--c",rgbCss(L(rep).rgb));
+  });
+}
+setInterval(()=>{
+  if(!S.demo || document.visibilityState!=="visible") return;
+  let changed=false;
+  S.devices.forEach(d=>{
+    const l=live[d.id];
+    if(!l||!l.on||d.kind!=="wled"||!l.fx) return;
+    const name=(l.effects&&l.effects[l.fx])||"";
+    const [h,s]=rgbToHs(l.rgb);
+    let nh=h, sat=Math.max(s,0.55), val=1;
+    l._ph=(l._ph||Math.random()*6)+0.3;
+    if(/candle|fire/i.test(name)){ nh=25+Math.random()*15; sat=0.9; val=0.7+0.3*Math.random(); }
+    else if(/breathe|twinkle|sparkle|blink/i.test(name)){ val=0.55+0.45*(0.5+0.5*Math.sin(l._ph)); nh=(h+1)%360; }
+    else if(/rainbow|colorloop|party|plasma|flow|noise|colorwaves|chase|meteor|ripple|scan|theater|dancing/i.test(name)){ nh=(h+4+(l.sx||128)/24)%360; }
+    else nh=(h+1.5)%360; // gentle drift for everything else (aurora, pacifica, lake…)
+    l.rgb=hsvToRgb(nh,sat,val);
+    changed=true;
+  });
+  if(changed && !sheetDev) refreshGlow();
+},650);
+
+async function detectHub(){
+  HUB=null;
+  const cands=[];
+  if(S.hubUrl) cands.push(S.hubUrl.replace(/\/$/,""));
+  if(/^https?:/.test(location.origin)) cands.push("");
+  for(const base of cands){
+    try{
+      const r=await fetch(base+"/api/ping",{signal:AbortSignal.timeout(1800)});
+      if(r.ok){ HUB=Object.assign(await r.json(),{base}); return; }
+    }catch(e){}
+  }
+}
+async function detectProfile(){
+  // No hub, several profiles: probe one known WLED per profile and switch to whichever answers.
+  if(HUB || S.demo || Object.keys(DB.profiles).length<2) return;
+  const checks=Object.entries(DB.profiles).map(async([name,p])=>{
+    const w=(p.devices||[]).find(d=>d.kind==="wled"&&!d.demo);
+    if(!w) return null;
+    try{const r=await fetch(`http://${w.host}/json/info`,{signal:AbortSignal.timeout(1600)});if(r.ok)return name;}catch(e){}
+    return null;
+  });
+  const hits=(await Promise.all(checks)).filter(Boolean);
+  if(hits.length && !hits.includes(DB.active)){
+    activate(hits[0]); store.save(); render(); poll();
+    toast(`Network recognized — switched to “${hits[0]}”`);
+  }
+}
+function onboardingScreen(){
+  if(PREF.get("onb","")==="done" || S.devices.length || S.demo) return;
+  const o=$("#onb");
+  o.innerHTML=`
+    <div class="mark"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c-.4 0-.7.2-.9.5C9 6 5.5 10.6 5.5 14a6.5 6.5 0 0 0 13 0c0-3.4-3.5-8-5.6-11a1.1 1.1 0 0 0-.9-.5z"/></svg></div>
+    <h1>Every light in the house.<br>One calm screen.</h1>
+    <p>Liquid Lighting finds WLED controllers on your WiFi by itself. Rooms, scenes, schedules and night guides come after — each one takes about a minute.</p>
+    <div class="steps"><i class="on"></i><i></i><i></i></div>
+    <button class="btn primary" id="onbScan">Find my lights</button>
+    <button class="btn" id="onbDemo">Look at the demo home first</button>
+    <button class="btn" id="onbSkip" style="box-shadow:none;border-color:transparent;color:var(--ink-dim)">I'll add lights by hand</button>`;
+  o.classList.add("open");
+  const done=()=>{PREF.set("onb","done");o.classList.remove("open");};
+  $("#onbScan").onclick=()=>{done();view={name:"lights"};render();scanModal();};
+  $("#onbDemo").onclick=()=>{done();loadDemo();};
+  $("#onbSkip").onclick=()=>{done();view={name:"lights"};render();};
+}
+function nudgeHTML(){
+  if(S.demo||!S.devices.length) return "";
+  if(!S.rooms.length) return `<div class="card" style="border-style:dashed"><div class="row1"><div class="title"><h3>Next: put lights in rooms</h3><div class="meta">Rooms give you one switch and one dimmer per space, and keep this page calm.</div></div><button class="btn small primary" id="nudgeRoom">Make a room</button></div></div>`;
+  if(!S.scenes.length) return `<div class="card" style="border-style:dashed"><div class="row1"><div class="title"><h3>Next: save a scene</h3><div class="meta">Set the lights how you like them, then save it — one tap brings it back, and schedules can call it.</div></div><button class="btn small primary" id="nudgeScene">Save scene</button></div></div>`;
+  return "";
+}
+(async function init(){
+  render(); // paint immediately from local config
+  onboardingScreen();
+  await detectHub();
+  if(HUB && !S.demo){
+    try{
+      const r=await fetch(hubBase()+"/api/appconfig",{signal:AbortSignal.timeout(3000)});
+      const remote=await r.json();
+      if(remote && Array.isArray(remote.devices) && remote.devices.length){
+        S=Object.assign(newProfile(),sanitizeCfg(remote),{demo:false});
+        DB.profiles[DB.active]=S;
+        HUB_PROFILE=DB.active;
+        try{localStorage.setItem(KEY,JSON.stringify(DB));}catch(e){}
+      }else if(S.devices.length){
+        HUB_PROFILE=DB.active;
+        store.save(); // seed the hub with this browser's config
+      }else{
+        HUB_PROFILE=DB.active;
+      }
+    }catch(e){}
+  }
+  if(S.demo) seedDemoLive();
+  render();poll();
+  syncNative();
+  detectProfile();
+})();
+</script>
+</body>
+</html>

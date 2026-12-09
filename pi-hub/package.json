@@ -1,0 +1,13 @@
+{
+  "name": "liquid-lighting-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Liquid Lighting hub — serves the app, Govee LAN/cloud relay, E1.31 sACN DMX, MQTT",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.0",
+    "mqtt": "^5.10.0"
+  }
+}

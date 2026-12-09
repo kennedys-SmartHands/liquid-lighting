@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:background="@drawable/widget_bg"
+    android:padding="8dp" android:gravity="center_vertical">
+    <TextView android:id="@+id/btn_off" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+        android:layout_margin="3dp" android:gravity="center" android:text="All off" android:textStyle="bold"
+        android:textColor="#FFFFFF" android:textSize="14sp" android:background="@drawable/widget_btn_dark"/>
+    <TextView android:id="@+id/btn_s1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+        android:layout_margin="3dp" android:gravity="center" android:text="Scene" android:textStyle="bold"
+        android:textColor="#1F1C18" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" android:background="@drawable/widget_btn"/>
+    <TextView android:id="@+id/btn_s2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+        android:layout_margin="3dp" android:gravity="center" android:text="Scene" android:textStyle="bold"
+        android:textColor="#1F1C18" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" android:background="@drawable/widget_btn"/>
+    <TextView android:id="@+id/btn_s3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+        android:layout_margin="3dp" android:gravity="center" android:text="Scene" android:textStyle="bold"
+        android:textColor="#1F1C18" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" android:background="@drawable/widget_btn"/>
+</LinearLayout>

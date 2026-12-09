@@ -1,0 +1,13 @@
+node_modules/
+pi-hub/data/
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.gradle/
+build/
+*.apk
+*.aab
+.env
+.pio/
+.DS_Store
