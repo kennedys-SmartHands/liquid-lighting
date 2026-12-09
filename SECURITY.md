@@ -9,6 +9,10 @@ Liquid Lighting is meant for trusted home networks. Report issues privately via 
 - Imported or hub-synced config is sanitized before use, and the page has a Content-Security-Policy.
 - Android: WebView loads only the bundled page, file access is disabled, the native bridge is exposed only to that page, backups are off, and the share server (port 8765, only while sharing) caps concurrent connections and times out slow clients.
 
+## Home Assistant and Hue
+- The HA token and Hue key are stored in plain text in `pi-hub/data/config.json` on the hub (git-ignored). Protect the hub with `LL_TOKEN` and keep it off the internet. Use a dedicated HA token you can revoke.
+- The hub only calls private-network hosts for HA and Hue. Hue bridges use a self-signed certificate, so that connection is not verified.
+
 ## Known limitations
 - ESP32 firmware calls the Govee cloud with `setInsecure()` (no certificate verification). Anyone able to intercept your traffic could capture the Govee key. Prefer Govee LAN control, or pin a CA in `firmware/src/main.cpp`.
 - Traffic to WLED, the hubs and MQTT is plain HTTP/unencrypted, normal for WLED on a LAN.

@@ -65,6 +65,11 @@ main{flex:1;padding:2px 16px 110px;animation:fade .18s ease-out}
 .hero .whisper{font-size:13.5px;color:var(--ink-dim);margin-top:4px}
 .sect{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}
 .sect h2{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-dim)}
+.mini{border:0;background:none;color:var(--ink);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}
+.rowhead{display:flex;justify-content:flex-end;margin:0 2px 6px}
+.chip.ha{color:#1f6f7a;background:rgba(62,118,126,.16)}
+.chip.hue{color:#7a4f9a;background:rgba(122,79,154,.16)}
+#sheet.onoff .quick,#sheet.onoff #pane-color-plain{display:none}
 .sect .mini{border:0;background:none;color:var(--ink);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}
 .scenes{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}
 .scenes::-webkit-scrollbar{display:none}
@@ -420,6 +425,7 @@ function demoConfig(){
     D("ln3","dmx","Pool Deck Wash",{universe:1,start:1,count:6}),
     D("of1","wled","Desk Strip",{host:"192.168.4.40"}),
     D("of2","govee","Monitor Glow",{sku:"H6047",mac:"A4:C1:38:12:F0:3E"}),
+    D("of3","ha","Desk Lamp (Smart Plug)",{entity:"switch.office_desk_lamp",caps:{bri:false,color:false,ct:false}}),
     D("bd1","govee","Headboard Glow",{sku:"H6159",mac:"A4:C1:38:9A:55:D1"}),
     D("bd2","wled","Cove Strip",{host:"192.168.4.50"}),
     D("gm1","wled","Ceiling Grid",{host:"192.168.4.60"}),
@@ -434,7 +440,7 @@ function demoConfig(){
   const rooms=[
     {id:"r-lv",name:"Living Room",members:["lv1","lv2","lv3"],img:PX(16217490)},
     {id:"r-ln",name:"Lanai",members:["ln1","ln2","ln3"],img:PX(19465364)},
-    {id:"r-of",name:"Office",members:["of1","of2"],img:PX(19836698)},
+    {id:"r-of",name:"Office",members:["of1","of2","of3"],img:PX(19836698)},
     {id:"r-bd",name:"Bedroom",members:["bd1","bd2"],img:PX(8357320)},
     {id:"r-gm",name:"Game Room",members:["gm1","gm2"],img:PX(13071304)},
     {id:"r-kt",name:"Kitchen",members:["kt1","kt2"],img:PX(7005452)},
@@ -488,7 +494,7 @@ function seedDemoLive(){
   const seed={
     lv1:{on:true,bri:170,rgb:[124,92,255],fx:2},lv2:{on:true,bri:120,rgb:[80,120,255],fx:0},lv3:{on:false,bri:120,rgb:[255,170,110]},
     ln1:{on:true,bri:210,rgb:[255,140,60],fx:21},ln2:{on:true,bri:180,rgb:[255,200,130]},ln3:{on:true,bri:200,rgb:[60,160,255]},
-    of1:{on:true,bri:255,rgb:[235,244,255],fx:0},of2:{on:false,bri:200,rgb:[220,235,255]},
+    of1:{on:true,bri:255,rgb:[235,244,255],fx:0},of2:{on:false,bri:200,rgb:[220,235,255]},of3:{on:true,bri:255,rgb:[255,214,160]},
     bd1:{on:false,bri:60,rgb:[255,170,110]},bd2:{on:false,bri:50,rgb:[255,150,90],fx:18},
     gm1:{on:true,bri:230,rgb:[87,230,168],fx:16},gm2:{on:true,bri:240,rgb:[193,92,255]},
     kt1:{on:true,bri:190,rgb:[255,235,205],fx:0},kt2:{on:false,bri:140,rgb:[255,220,180],fx:0},
@@ -559,7 +565,24 @@ async function goveeFetchDevices(){
   return ((await r.json()).data)||[];
 }
 let goveeQueue = Promise.resolve();
+function bridgeControl(d,type,instance,value){
+  if(d.demo) return Promise.resolve();
+  if(!HUB||HUB.hub!=="pi"){L(d).status="err";toast(`${d.name}: needs the Pi hub with Home Assistant / Hue set up in Setup`,1);return Promise.resolve();}
+  let cmd,val;
+  if(instance==="powerSwitch"){cmd="on";val=!!value;}
+  else if(instance==="brightness"){cmd="bri";val=value;}
+  else if(instance==="colorRgb"){cmd="rgb";val=[(value>>16)&255,(value>>8)&255,value&255];}
+  else if(instance==="colorTemperatureK"){cmd="kelvin";val=value;}
+  else return Promise.resolve();
+  const c=d.caps;
+  if(c&&((cmd==="bri"&&!c.bri)||(cmd==="rgb"&&!c.color)||(cmd==="kelvin"&&!c.ct))) return Promise.resolve();
+  const body=d.kind==="ha"?{entity:d.entity,cmd,value:val}:{id:d.hueId,cmd,value:val};
+  return fetch(hubBase()+(d.kind==="ha"?"/api/ha":"/api/hue"),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(6000)})
+    .then(r=>{L(d).status=r.ok?"live":"err";if(!r.ok)return r.json().then(j=>toast(`${d.name}: ${j.error||r.status}`,1)).catch(()=>{});})
+    .catch(()=>{L(d).status="err";toast(`${d.name}: hub unreachable`,1);});
+}
 function goveeControl(d,type,instance,value){
+  if(d.kind==="ha"||d.kind==="hue") return bridgeControl(d,type,instance,value);
   if(d.demo){L(d).status="live";return Promise.resolve();}
   if(HUB){ // hub relays over Govee LAN when possible, cloud otherwise
     let body;
@@ -771,7 +794,7 @@ function deviceRowHTML(d){
     <div class="row1">
       <span class="dot ${l.status==="live"?"live":off?"err":""}"></span>
       <div class="title" data-open="${d.id}">
-        <h3>${esc(d.name)}</h3><div class="meta mono">${d.kind==="wled"?esc(d.host)+(d.seg!==undefined?` · S${d.seg}`:""):d.kind==="dmx"?`U${d.universe} ch${d.start} ×${d.count||1}`:esc(d.sku||"")}${off?' · <span style="color:var(--danger)">offline</span>':l.status==="live"?" · online":""}</div>
+        <h3>${esc(d.name)}</h3><div class="meta mono">${d.kind==="wled"?esc(d.host)+(d.seg!==undefined?` · S${d.seg}`:""):d.kind==="dmx"?`U${d.universe} ch${d.start} ×${d.count||1}`:d.kind==="ha"?esc(d.entity||""):d.kind==="hue"?`Hue #${esc(d.hueId||"")}`:esc(d.sku||"")}${off?' · <span style="color:var(--danger)">offline</span>':l.status==="live"?" · online":""}</div>
       </div>
       <span class="chip ${d.kind}">${d.kind}</span>
       <div class="tog ${l.on?"on":""}" style="--c:${c}" data-tog="${d.id}"></div>
@@ -1049,6 +1072,25 @@ function viewSetup(){
     </div>
     <div class="note">Fake rooms, lights, and scenes with photos — fully interactive, never touches the network. Your real setup is backed up and restored on exit.</div>
   </div>
+  <div class="sect"><h2>Home Assistant (plugs, Smart Life / Tuya)</h2></div>
+  <div class="card">
+    <div class="field"><label>Home Assistant URL</label><input id="haUrl" type="text" value="${esc((S.ha&&S.ha.url)||"")}" placeholder="http://homeassistant.local:8123"></div>
+    <div class="field"><label>Long-lived access token</label><input id="haTok" type="password" autocomplete="off" placeholder="HA profile → Security → Long-lived tokens (stored on the hub only)"></div>
+    <div class="mrow" style="justify-content:flex-start">
+      <button class="btn primary" id="haSave">Save to hub</button>
+      <button class="btn" id="haSync">Import plugs &amp; lights</button>
+    </div>
+    <div class="note">Needs the Pi hub. The token is stored on the hub and never in this app or the synced config. Your Smart Life / Tuya devices show up here once the Tuya integration is added to Home Assistant.</div>
+  </div>
+  <div class="sect"><h2>Philips Hue</h2></div>
+  <div class="card">
+    <div class="field"><label>Bridge IP address</label><input id="hueIp" type="text" value="${esc((S.hue&&S.hue.bridge)||"")}" placeholder="192.168.1.20"></div>
+    <div class="mrow" style="justify-content:flex-start">
+      <button class="btn primary" id="huePair">Pair bridge</button>
+      <button class="btn" id="hueSync">Import Hue lights</button>
+    </div>
+    <div class="note">Press the round link button on the bridge, then tap <b>Pair bridge</b> within 30 seconds. Needs the Pi hub; the pairing key is stored on the hub only.</div>
+  </div>
   <div class="sect"><h2>Govee account</h2></div>
   <div class="card">
     <div class="field"><label>Govee API key</label><input id="gKey" type="text" value="${esc(S.goveeKey)}" placeholder="Govee Home app → profile → Apply for API Key"></div>
@@ -1177,6 +1219,8 @@ function openSheet(id,silent){
   if(!silent){ sheetTab="color"; bump(d); }
   const l=L(d);
   const isW = d.kind==="wled";
+  const onoff=!!(d.caps&&!d.caps.bri&&!d.caps.color&&!d.caps.ct);
+  $("#sheet").classList.toggle("onoff",onoff);
   document.documentElement.style.setProperty("--glow",rgbCss(l.rgb));
   const colorPane=`
     <div id="wheelBox"><canvas id="wheel" width="240" height="240"></canvas></div>
@@ -1192,7 +1236,7 @@ function openSheet(id,silent){
   $("#sheet").innerHTML=`
     <div class="handle"><div class="grip"></div></div>
     <h2>${esc(d.name)}</h2>
-    <div class="meta mono">${isW?esc(d.host)+(d.seg!==undefined?` · segment ${d.seg}`:""):d.kind==="dmx"?`sACN · universe ${d.universe} · ch ${d.start} · ${d.count||1} px`:esc((d.sku||"")+"  "+(d.mac||""))}</div>
+    <div class="meta mono">${isW?esc(d.host)+(d.seg!==undefined?` · segment ${d.seg}`:""):d.kind==="dmx"?`sACN · universe ${d.universe} · ch ${d.start} · ${d.count||1} px`:d.kind==="ha"?esc(d.entity||""):d.kind==="hue"?`Philips Hue · light ${esc(d.hueId||"")}`:esc((d.sku||"")+"  "+(d.mac||""))}</div>
     ${isW?`<div class="peekrow"><span class="peekLbl">Live</span><canvas id="peek" height="14"></canvas></div>`:""}
     <div class="quick">
       <div class="qrow"><span class="ql">Bright</span><input type="range" min="0" max="255" value="${l.bri}" id="qBri" style="--track:linear-gradient(90deg,var(--surface-2),${rgbCss(l.rgb)})"><span class="pct" id="qBriV">${Math.round(l.bri/255*100)}%</span></div>
@@ -1225,7 +1269,8 @@ function openSheet(id,silent){
       <div class="note">Presets are stored on this controller (color, effect, palette, speed, brightness) — they work from WLED's own panel too. Tap ⋯ to rename, overwrite, or delete. For whole-house looks across every light, use Scenes on Home.</div>
       <div class="pslist" id="psList"></div>
     </div>`
-    :colorPane}
+    :`<div id="pane-color-plain">${colorPane}</div>`}
+    ${onoff?`<button class="btn primary" id="plugToggle" style="width:100%;margin-top:6px">${l.on?"Turn off":"Turn on"}</button><div class="note">This is an on/off outlet, so there are no color or brightness controls.</div>`:""}
     <div class="mrow">
       <button class="btn danger" id="delDev">Remove</button>
       <button class="btn" id="editDev">Edit</button>
@@ -1234,6 +1279,7 @@ function openSheet(id,silent){
     ${isW&&d.seg===undefined?`<div class="adv">Advanced: <a href="#" id="advSeg">split into segments</a> · <a href="http://${esc(d.host)}/" target="_blank" rel="noopener">open WLED panel</a></div>`:""}`;
   $("#sheetWrap").classList.add("open");
   $("#sheet").style.transform="";
+  if($("#plugToggle")) $("#plugToggle").onclick=e=>{setPower(d,!L(d).on,true);e.target.textContent=L(d).on?"Turn off":"Turn on";renderLite();};
   if($("#advSeg")) $("#advSeg").onclick=e=>{e.preventDefault();closeSheet();segmentsModal(d.id);};
   // color slot selection
   let slot=0;
@@ -2171,10 +2217,23 @@ function modal(html){$("#mbox").innerHTML=html;$("#modal").classList.add("open")
 function closeModal(){$("#modal").classList.remove("open");}
 $("#modal").addEventListener("click",e=>{if(e.target.id==="modal"){scanAbort=true;closeModal();}});
 
+function pickImport(title,items){
+  if(!items.length) return toast("Nothing to import",1);
+  modal(`<h3>${esc(title)}</h3>
+    <input class="search" id="piSearch" placeholder="Search ${items.length}…" style="margin-top:0">
+    <div id="piList" style="max-height:48vh;overflow:auto;margin-top:8px">${items.map((it,i)=>`<label class="checkline" data-pi="${i}"><input type="checkbox" data-i="${i}" ${it.exists?"disabled":""}><span>${esc(it.label)}</span><span class="meta mono" style="margin-left:auto">${it.exists?"added":esc(it.sub)}</span></label>`).join("")}</div>
+    <div class="mrow"><button class="btn" id="piCancel">Cancel</button><button class="btn primary" id="piAdd">Add selected</button></div>`);
+  $("#piCancel").onclick=closeModal;
+  $("#piSearch").oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("#piList .checkline").forEach(el=>{const it=items[+el.dataset.pi];el.style.display=(it.label+" "+it.sub).toLowerCase().includes(q)?"":"none";});};
+  $("#piAdd").onclick=()=>{
+    let n=0;document.querySelectorAll("#piList input:checked").forEach(c=>{S.devices.push(items[+c.dataset.i].make());n++;});
+    store.save();closeModal();render();toast(n?`Added ${n} device${n>1?"s":""}`:"Nothing selected");
+  };
+}
 function addDeviceModal(){
   modal(`
     <h3>Add a light</h3>
-    <div class="seg"><button class="active" data-k="wled">WLED</button><button data-k="govee">Govee</button><button data-k="dmx">DMX</button></div>
+    <div class="seg"><button class="active" data-k="wled">WLED</button><button data-k="govee">Govee</button><button data-k="dmx">DMX</button><button data-k="ha">Plug</button><button data-k="hue">Hue</button></div>
     <div id="wledForm">
       <div class="field"><label>Name</label><input id="fName" placeholder="Lanai strip"></div>
       <div class="field"><label>IP or hostname</label><input id="fHost" placeholder="192.168.1.50"></div>
@@ -2182,6 +2241,12 @@ function addDeviceModal(){
     </div>
     <div id="goveeForm" style="display:none">
       <div class="note" style="margin:0">Govee lights import from your account: set the API key in <b>Setup</b>, then tap <b>Import Govee devices</b> there.</div>
+    </div>
+    <div id="haForm" style="display:none">
+      <div class="note" style="margin:0">Smart plugs and lights from <b>Home Assistant</b> (Smart Life / Tuya, Zigbee, Bluetooth bridges, anything HA has) import from <b>Setup → Home Assistant</b>.${HUB&&HUB.hub==="pi"?"":" <b>Needs the Pi hub.</b>"}</div>
+    </div>
+    <div id="hueForm" style="display:none">
+      <div class="note" style="margin:0">Philips Hue lights import from your bridge: pair it in <b>Setup → Philips Hue</b>.${HUB&&HUB.hub==="pi"?"":" <b>Needs the Pi hub.</b>"}</div>
     </div>
     <div id="dmxForm" style="display:none">
       <div class="field"><label>Name</label><input id="dName" placeholder="Patio wash"></div>
@@ -2198,7 +2263,9 @@ function addDeviceModal(){
     $("#wledForm").style.display=kind==="wled"?"block":"none";
     $("#goveeForm").style.display=kind==="govee"?"block":"none";
     $("#dmxForm").style.display=kind==="dmx"?"block":"none";
-    $("#mAdd").style.display=kind==="govee"?"none":"";
+    $("#haForm").style.display=kind==="ha"?"block":"none";
+    $("#hueForm").style.display=kind==="hue"?"block":"none";
+    $("#mAdd").style.display=(kind==="govee"||kind==="ha"||kind==="hue")?"none":"";
   });
   $("#mCancel").onclick=closeModal;
   $("#mAdd").onclick=()=>{
@@ -2483,6 +2550,33 @@ function bindMain(){
       list.forEach(g=>{if(S.devices.some(d=>d.mac===g.device))return;S.devices.push({id:uid(),kind:"govee",name:g.deviceName||g.sku,sku:g.sku,mac:g.device});added++;});
       store.save();toast(added?`Imported ${added} Govee device${added>1?"s":""}`:`No new devices (found ${list.length})`);render();
     }catch(e){toast(/Failed to fetch/.test(e.message)?"Blocked by CORS — deploy the proxy below and paste its URL":"Govee: "+e.message,1);}
+  };
+  const needPi=()=>{if(!HUB||HUB.hub!=="pi"){toast("Home Assistant and Hue need the Pi hub",1);return true;}return false;};
+  const hubJson=async(path,opt)=>{const r=await fetch(hubBase()+path,Object.assign({signal:AbortSignal.timeout(12000)},opt));const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));return j;};
+  const post=b=>({method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
+  if($("#haSave")) $("#haSave").onclick=async()=>{
+    if(needPi()) return;
+    S.ha={url:$("#haUrl").value.trim()};store.save();
+    try{await hubJson("/api/config",post({ha:{url:S.ha.url,token:$("#haTok").value.trim()||"(set)"}}));toast("Saved to hub");}catch(e){toast("Home Assistant: "+e.message,1);}
+  };
+  if($("#haSync")) $("#haSync").onclick=async()=>{
+    if(needPi()) return;
+    try{
+      const j=await hubJson("/api/ha/entities");
+      pickImport("Import from Home Assistant",(j.entities||[]).map(e=>({key:e.entity_id,label:e.name,sub:e.entity_id,exists:S.devices.some(d=>d.kind==="ha"&&d.entity===e.entity_id),make:()=>({id:uid(),kind:"ha",name:e.name,entity:e.entity_id,caps:{bri:e.bri,color:e.color,ct:e.ct}})})));
+    }catch(e){toast("Home Assistant: "+e.message,1);}
+  };
+  if($("#huePair")) $("#huePair").onclick=async()=>{
+    if(needPi()) return;
+    S.hue={bridge:$("#hueIp").value.trim()};store.save();
+    try{await hubJson("/api/hue/pair",post({bridge:S.hue.bridge}));toast("Hue bridge paired");}catch(e){toast("Hue: "+e.message,1);}
+  };
+  if($("#hueSync")) $("#hueSync").onclick=async()=>{
+    if(needPi()) return;
+    try{
+      const j=await hubJson("/api/hue/lights");
+      pickImport("Import from Hue",(j.lights||[]).map(h=>({key:h.id,label:h.name,sub:"Hue light "+h.id,exists:S.devices.some(d=>d.kind==="hue"&&d.hueId===h.id),make:()=>({id:uid(),kind:"hue",name:h.name,hueId:h.id,caps:{bri:h.bri,color:h.color,ct:h.ct}})})));
+    }catch(e){toast("Hue: "+e.message,1);}
   };
   if($("#expo")) $("#expo").onclick=()=>{
     const blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});

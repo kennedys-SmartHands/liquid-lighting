@@ -8,6 +8,7 @@ const dgram = require("dgram");
 const fs = require("fs");
 const path = require("path");
 const os = require("os");
+const crypto = require("crypto");
 
 const PORT = process.env.PORT || 80;
 const VERSION = "1.0.0";
@@ -111,6 +112,87 @@ async function goveeCloudControl(sku, device, cmd, value) {
   return { ok: r.ok, code: r.status };
 }
 
+
+/* ---------------- Home Assistant + Philips Hue ---------------- */
+const https = require("https");
+const hueAgent = new https.Agent({ rejectUnauthorized: false }); // Hue bridges present a self-signed certificate
+
+// Only LAN hosts: private IPv4, *.local, or a bare hostname. Keeps the hub from being aimed at arbitrary servers.
+function lanHost(h) {
+  h = String(h || "").trim().toLowerCase();
+  if (!/^[a-z0-9.-]{1,253}$/.test(h)) return false;
+  const m = h.match(/^(\d+)\.(\d+)\.(\d+)\.(\d+)$/);
+  if (m) { const [a, b] = [+m[1], +m[2]]; return a === 10 || (a === 192 && b === 168) || (a === 172 && b >= 16 && b <= 31); }
+  return h.endsWith(".local") || !h.includes(".");
+}
+function cleanHaUrl(u) {
+  try {
+    const x = new URL(String(u || "").trim());
+    if (!/^https?:$/.test(x.protocol) || !lanHost(x.hostname)) return "";
+    return x.origin;
+  } catch { return ""; }
+}
+const HA_ENTITY = /^(switch|light|input_boolean)\.[a-z0-9_]{1,100}$/;
+async function haFetch(pathname, opt = {}) {
+  if (!cfg.ha || !cfg.ha.url || !cfg.ha.token) throw new Error("Home Assistant is not set up on the hub");
+  const r = await fetch(cfg.ha.url + pathname, Object.assign({
+    headers: { Authorization: "Bearer " + cfg.ha.token, "Content-Type": "application/json" },
+    signal: AbortSignal.timeout(6000)
+  }, opt));
+  if (r.status === 401) throw new Error("Home Assistant rejected the token");
+  if (!r.ok) throw new Error("Home Assistant HTTP " + r.status);
+  return r;
+}
+async function haControl(entity, cmd, value) {
+  if (!HA_ENTITY.test(String(entity))) throw new Error("bad entity");
+  const domain = entity.split(".")[0];
+  const call = (service, data) => haFetch(`/api/services/${domain}/${service}`, { method: "POST", body: JSON.stringify(Object.assign({ entity_id: entity }, data || {})) });
+  if (cmd === "on") return call(value ? "turn_on" : "turn_off");
+  if (domain !== "light") return;                        // plugs and switches have no other controls
+  if (cmd === "bri")    return call("turn_on", { brightness_pct: Math.max(1, Math.min(100, value | 0)) });
+  if (cmd === "rgb" && Array.isArray(value) && value.length === 3) return call("turn_on", { rgb_color: value.map(v => Math.max(0, Math.min(255, v | 0))) });
+  if (cmd === "kelvin") return call("turn_on", { color_temp_kelvin: Math.max(1500, Math.min(9000, value | 0)) });
+  throw new Error("bad cmd");
+}
+
+function hueReq(method, pathname, body) {
+  return new Promise((resolve, reject) => {
+    const bridge = cfg.hue && cfg.hue.bridge;
+    if (!bridge || !lanHost(bridge)) return reject(new Error("set the Hue bridge address first"));
+    const data = body ? JSON.stringify(body) : null;
+    const req = https.request({ host: bridge, port: 443, path: pathname, method, agent: hueAgent, timeout: 4000,
+      headers: data ? { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(data) } : {} }, res => {
+      let buf = ""; res.on("data", c => { buf += c; if (buf.length > 1e6) req.destroy(); });
+      res.on("end", () => { try { resolve(JSON.parse(buf)); } catch { reject(new Error("bad reply from Hue bridge")); } });
+    });
+    req.on("timeout", () => req.destroy(new Error("Hue bridge did not answer")));
+    req.on("error", reject);
+    if (data) req.write(data);
+    req.end();
+  });
+}
+function rgbToHueSat([r, g, b]) {
+  r /= 255; g /= 255; b /= 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+  let h = 0;
+  if (d) h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  h = (h * 60 + 360) % 360;
+  return { hue: Math.round(h / 360 * 65535), sat: Math.round((max ? d / max : 0) * 254) };
+}
+async function hueControl(id, cmd, value) {
+  if (!/^\d{1,4}$/.test(String(id))) throw new Error("bad light id");
+  if (!cfg.hue || !cfg.hue.key) throw new Error("pair the Hue bridge first");
+  let st;
+  if (cmd === "on") st = { on: !!value };
+  else if (cmd === "bri") st = { on: true, bri: Math.max(1, Math.min(254, Math.round((value | 0) / 100 * 254))) };
+  else if (cmd === "rgb" && Array.isArray(value) && value.length === 3) st = Object.assign({ on: true }, rgbToHueSat(value.map(v => Math.max(0, Math.min(255, v | 0)))));
+  else if (cmd === "kelvin") st = { on: true, ct: Math.max(153, Math.min(500, Math.round(1e6 / Math.max(1500, value | 0)))) };
+  else throw new Error("bad cmd");
+  const out = await hueReq("PUT", `/api/${encodeURIComponent(cfg.hue.key)}/lights/${id}/state`, st);
+  const err = Array.isArray(out) && out.find(x => x.error);
+  if (err) throw new Error("Hue: " + err.error.description);
+}
+
 /* ---------------- app-config execution (MQTT / /api/scene) ---------------- */
 async function applyToDevice(dev, patch) {
   const { on, bri, rgb } = patch;
@@ -138,6 +220,14 @@ async function applyToDevice(dev, patch) {
         await goveeCloudControl(dev.sku, dev.mac, "brightness", Math.round(bri / 255 * 100));
       if (rgb && !goveeLanControl(dev.mac, "color", { r: rgb[0], g: rgb[1], b: rgb[2] }))
         await goveeCloudControl(dev.sku, dev.mac, "color", { r: rgb[0], g: rgb[1], b: rgb[2] });
+    }
+  } else if (dev.kind === "ha" || dev.kind === "hue") {
+    const run = (cmd, v) => (dev.kind === "ha" ? haControl(dev.entity, cmd, v) : hueControl(dev.hueId, cmd, v)).catch(e => console.log(dev.name + ":", e.message));
+    const c = dev.caps || {};
+    if (on !== undefined) await run("on", on);
+    if (on !== false) {
+      if (bri !== undefined && c.bri !== false) await run("bri", Math.max(1, Math.round(bri / 255 * 100)));
+      if (rgb && c.color !== false) await run("rgb", rgb);
     }
   } else if (dev.kind === "dmx") {
     const scale = bri !== undefined ? bri / 255 : 1;
@@ -351,13 +441,68 @@ appSrv.get("/api/discover", async (_, res) => {
   res.json({ wled, govee });
 });
 
-appSrv.get("/api/config", (_, res) => res.json({ goveeKey: cfg.goveeKey ? "(set)" : "", mqtt: { ...cfg.mqtt, pass: undefined } }));
+appSrv.get("/api/config", (_, res) => res.json({
+  goveeKey: cfg.goveeKey ? "(set)" : "",
+  mqtt: { ...cfg.mqtt, pass: undefined },
+  ha: { url: (cfg.ha && cfg.ha.url) || "", token: cfg.ha && cfg.ha.token ? "(set)" : "" },
+  hue: { bridge: (cfg.hue && cfg.hue.bridge) || "", paired: !!(cfg.hue && cfg.hue.key) }
+}));
 appSrv.post("/api/config", (req, res) => {
   const b = req.body || {};
   if (b.goveeKey !== undefined && b.goveeKey !== "(set)") cfg.goveeKey = b.goveeKey;
   if (b.mqtt) { cfg.mqtt = Object.assign(cfg.mqtt, b.mqtt); mqttConnect(); }
+  if (b.ha) {
+    const url = cleanHaUrl(b.ha.url);
+    if (!url) return res.status(400).json({ error: "Home Assistant URL must be http(s) on your local network" });
+    cfg.ha = Object.assign({ token: "" }, cfg.ha, { url });
+    if (b.ha.token && b.ha.token !== "(set)") cfg.ha.token = String(b.ha.token).trim();
+  }
   writeJson("config.json", cfg);
   res.json({ ok: true });
+});
+
+appSrv.get("/api/ha/entities", async (_, res) => {
+  try {
+    const states = await (await haFetch("/api/states")).json();
+    const entities = states.filter(s => /^(switch|light)\./.test(s.entity_id)).map(s => {
+      const a = s.attributes || {}, modes = a.supported_color_modes || [], light = s.entity_id.startsWith("light.");
+      const color = light && modes.some(m => ["hs", "xy", "rgb", "rgbw", "rgbww"].includes(m));
+      return { entity_id: s.entity_id, name: a.friendly_name || s.entity_id, domain: s.entity_id.split(".")[0],
+        bri: light && modes.some(m => m !== "onoff"), color, ct: light && (color || modes.includes("color_temp")) };
+    }).sort((x, y) => x.name.localeCompare(y.name));
+    res.json({ entities });
+  } catch (e) { res.status(502).json({ error: e.message }); }
+});
+appSrv.post("/api/ha", async (req, res) => {
+  const { entity, cmd, value } = req.body || {};
+  try { await haControl(entity, cmd, value); res.json({ ok: true }); } catch (e) { res.status(502).json({ error: e.message }); }
+});
+
+appSrv.post("/api/hue/pair", async (req, res) => {
+  const bridge = String((req.body || {}).bridge || "").trim();
+  if (!lanHost(bridge)) return res.status(400).json({ error: "enter the bridge's local IP address" });
+  cfg.hue = Object.assign({}, cfg.hue, { bridge });
+  try {
+    const out = await hueReq("POST", "/api", { devicetype: "liquid-lighting#hub" });
+    const ok = Array.isArray(out) && out.find(x => x.success);
+    if (!ok) return res.status(409).json({ error: "press the link button on the bridge, then pair again within 30 seconds" });
+    cfg.hue.key = ok.success.username;
+    writeJson("config.json", cfg);
+    res.json({ ok: true });
+  } catch (e) { res.status(502).json({ error: e.message }); }
+});
+appSrv.get("/api/hue/lights", async (_, res) => {
+  try {
+    if (!cfg.hue || !cfg.hue.key) throw new Error("pair the Hue bridge first");
+    const out = await hueReq("GET", `/api/${encodeURIComponent(cfg.hue.key)}/lights`);
+    if (Array.isArray(out)) throw new Error((out[0] && out[0].error && out[0].error.description) || "Hue error");
+    const lights = Object.entries(out).map(([id, l]) => ({ id, name: l.name, bri: "bri" in (l.state || {}), color: "xy" in (l.state || {}) || "hue" in (l.state || {}), ct: "ct" in (l.state || {}) }));
+    res.json({ lights });
+  } catch (e) { res.status(502).json({ error: e.message }); }
+});
+appSrv.post("/api/hue", async (req, res) => {
+  const { id, cmd, value } = req.body || {};
+  try { await hueControl(id, cmd, value); res.json({ ok: true }); } catch (e) { res.status(502).json({ error: e.message }); }
 });
 
 appSrv.get("/api/appconfig", (_, res) => res.json(readJson("app.json") || {}));

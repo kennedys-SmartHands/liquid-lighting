@@ -47,6 +47,13 @@ For boot persistence, copy `liquid-lighting.service` to `/etc/systemd/system/`, 
 
   State on `liquid/state` (retained, every 30 s), availability on `liquid/status`. Because the hub executes commands itself from the stored config, automations work with every phone off.
 
+## Smart plugs, Tuya / Smart Life, and Philips Hue (Pi hub)
+
+- **Home Assistant** (recommended for plugs): in Setup → Home Assistant, enter your HA URL and a long-lived access token, then *Import plugs & lights*. Anything HA exposes as a `switch` or `light` can be added, which covers Smart Life / Tuya outlets (via HA's Tuya integration), Zigbee, and devices behind Bluetooth bridges. On/off-only outlets get a simple on/off sheet; dimmable and color lights get the full controls.
+- **Philips Hue**: in Setup → Philips Hue, enter the bridge IP, press the link button on the bridge, tap *Pair bridge*, then *Import Hue lights*.
+- Tokens and keys live on the hub only. They are not stored in the app or in the synced config. The hub only talks to hosts on your local network.
+- ESP32 firmware does not support these yet; use the Pi hub for plugs and Hue.
+
 ## Choosing a hub
 
 ESP32: ~$6, half a watt, boots in a second, zero maintenance, no OS. Pi Zero 2 W: easier to debug, no flashing toolchain, room to grow into Home Assistant later. The API is identical — start with either, switch anytime (export the config from the app, import on the other).
